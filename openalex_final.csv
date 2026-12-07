@@ -1,0 +1,1001 @@
+id,nome,ano_premio,categoria,openalex_id,nome_openalex,nome_igual,citacoes_total,artigos_total,artigos_ate_premio
+1,Wilhelm Conrad Röntgen,1901,Physics,A5051508476,Sven Höfling,False,,,
+160,Jacobus Henricus van 't Hoff,1901,Chemistry,A5103732149,J. H. van‘t Hoff,False,874.0,54.0,35.0
+569,Sully Prudhomme,1901,Literature,A5045834146,Sully Prudhomme,True,8.0,50.0,6.0
+462,Jean Henry Dunant,1901,Peace,A5029109640,Jean-Henry Dunant,False,3.0,2.0,1.0
+463,Frédéric Passy,1901,Peace,A5030861560,Frédéric Passy,True,39.0,26.0,13.0
+293,Emil Adolf von Behring,1901,Physiology or Medicine,A5078034702,Emil Adolf von Behring,True,2.0,1.0,0.0
+3,Pieter Zeeman,1902,Physics,A5086631495,P. Zeeman,False,1632.0,91.0,13.0
+464,Élie Ducommun,1902,Peace,A5067284437,Elie Ducommun,False,1.0,24.0,1.0
+2,Hendrik Antoon Lorentz,1902,Physics,A5112216175,H. A. Lorentz,False,4271.0,128.0,21.0
+294,Ronald Ross,1902,Physiology or Medicine,A5109150041,Ronald K. Ross,False,,,
+5,Pierre Curie,1903,Physics,A5089675982,Pierre Curie,True,2111.0,66.0,8.0
+4,Antoine Henri Becquerel,1903,Physics,A5034393061,A H Bécquerel,False,389.0,5.0,3.0
+295,Niels Ryberg Finsen,1903,Physiology or Medicine,A5031112475,Niels R. Finsen,False,140.0,9.0,4.0
+162,Svante August Arrhenius,1903,Chemistry,A5079191490,Svante A. Arrhenius,False,11088.0,188.0,50.0
+163,Sir William Ramsay,1904,Chemistry,A5070966976,William Ramsay,False,1810.0,385.0,241.0
+573,Frédéric Mistral,1904,Literature,A5025063962,Frédéric Mistral,True,70.0,72.0,9.0
+574,José Echegaray y Eizaguirre,1904,Literature,A5039208411,José Echegaray y Eizaguirre,True,6.0,16.0,0.0
+296,Ivan Petrovich Pavlov,1904,Physiology or Medicine,A5027265834,Ivan Petrovich Pavlov,True,3708.0,56.0,1.0
+297,Robert Koch,1905,Physiology or Medicine,A5061679142,Robert L. Koch,False,,,
+575,Henryk Sienkiewicz,1905,Literature,A5004253634,Paweł Sienkiewicz,False,,,
+298,Camillo Golgi,1906,Physiology or Medicine,A5067739653,Camillo Golgi,True,35.0,6.0,3.0
+299,Santiago Ramón y Cajal,1906,Physiology or Medicine,A5088341849,Santiago Ramón y Cajal,True,20343.0,570.0,0.0
+576,Giosuè Carducci,1906,Literature,A5049007484,Giosuè Carducci,True,61.0,77.0,17.0
+165,Henri Moissan,1906,Chemistry,A5076091880,Henri Moissan,True,102.0,52.0,48.0
+10,Joseph John Thomson,1906,Physics,A5109162332,Joseph John Thomson,True,4478.0,166.0,53.0
+166,Eduard Buchner,1907,Chemistry,A5110023642,Eduard Buchner,True,1980.0,100.0,70.0
+472,Louis Renault,1907,Peace,A5018844251,Louis Renault,True,4039.0,91.0,0.0
+11,Albert Abraham Michelson,1907,Physics,A5110645705,Albert Abraham Michelson,True,1814.0,36.0,26.0
+300,Charles Louis Alphonse Laveran,1907,Physiology or Medicine,A5098096434,C. L. Alphonse Laveran,False,51.0,1.0,0.0
+577,Rudyard Kipling,1907,Literature,A5018205165,Rudyard Kipling,True,1794.0,956.0,72.0
+471,Ernesto Teodoro Moneta,1907,Peace,A5028328359,Ernesto Teodoro Moneta,True,7.0,4.0,1.0
+474,Fredrik Bajer,1908,Peace,A5070368354,Fredrik Bajer,True,5.0,18.0,9.0
+302,Paul Ehrlich,1908,Physiology or Medicine,A5053182264,Paul R. Ehrlich,False,,,
+167,Ernest Rutherford,1908,Chemistry,A5113946075,E. Rutherford,False,9429.0,325.0,110.0
+578,Rudolf Christoph Eucken,1908,Literature,A5024260092,Rudolf Christof Eucken,False,287.0,369.0,72.0
+12,Gabriel Lippmann,1908,Physics,A5030691541,Gabriel Jonas Lippmann,False,479.0,43.0,16.0
+579,Selma Ottilia Lovisa Lagerlöf,1909,Literature,A5075987860,Selma Lagerlöf,False,148.0,111.0,8.0
+13,Guglielmo Marconi,1909,Physics,A5019491388,D. Pasciuto,False,,,
+475,Auguste Marie François Beernaert,1909,Peace,A5072899873,Auguste Marie François Beernaert,True,26.0,4.0,1.0
+168,Wilhelm Ostwald,1909,Chemistry,A5044295858,Wilhelm Ostwald,True,2306.0,179.0,67.0
+303,Emil Theodor Kocher,1909,Physiology or Medicine,A5085905551,Emil Theodor Kocher,True,128.0,21.0,1.0
+169,Otto Wallach,1910,Chemistry,A5066998776,O. Wallach,False,3645.0,335.0,252.0
+580,Paul Johann Ludwig Heyse,1910,Literature,A5077878627,Paul Johann Ludwig von Heyse Pau Heyse,False,0.0,1.0,1.0
+15,Johannes Diderik van der Waals,1910,Physics,A5026360614,J. D. van der Waals,False,2753.0,58.0,14.0
+304,Albrecht Kossel,1910,Physiology or Medicine,A5022288876,Albrecht H. Kossel,False,1199.0,18.0,0.0
+478,Tobias Michael Carel Asser,1911,Peace,A5158307049,Tobias Michael Carel. Asser,False,0.0,1.0,0.0
+16,Wilhelm Wien,1911,Physics,A5129817744,btb Verlag (TB),False,,,
+305,Allvar Gullstrand,1911,Physiology or Medicine,A5066444378,Allvar Gullstrand,True,543.0,36.0,17.0
+479,Alfred Hermann Fried,1911,Peace,A5081712058,Alfred Hermann Fried,True,159.0,70.0,15.0
+480,Elihu Root,1912,Peace,A5074805349,Elihu Root,True,736.0,118.0,41.0
+173,Paul Sabatier,1912,Chemistry,A5100879699,Paul Sabatier,True,32952.0,113.0,0.0
+306,Alexis Carrel,1912,Physiology or Medicine,A5112098647,Alexis Carrel,True,7764.0,190.0,59.0
+172,Victor Grignard,1912,Chemistry,A5033019988,Victor Grignard,True,10.0,14.0,0.0
+583,Rabindranath Tagore,1913,Literature,A5110441905,Rabindranath Tagore,True,983.0,462.0,12.0
+307,Charles Robert Richet,1913,Physiology or Medicine,A5018358489,Charles Robert Richet,True,253.0,96.0,42.0
+174,Alfred Werner,1913,Chemistry,A5103440636,Jochen Alfred Werner,False,,,
+18,Heike Kamerlingh Onnes,1913,Physics,A5058521007,Heike Kamerlingh Onnes,True,779.0,181.0,100.0
+481,Henri La Fontaine,1913,Peace,A5023791624,Henri La Fontaine,True,34.0,16.0,3.0
+175,Theodore William Richards,1914,Chemistry,A5112362648,Theodore William Richards,True,864.0,165.0,153.0
+308,Robert Bárány,1914,Physiology or Medicine,A5011170461,Robert Bárány,True,220.0,22.0,8.0
+19,Max von Laue,1914,Physics,A5049289942,Thomas Vogt,False,,,
+21,William Lawrence Bragg,1915,Physics,A5111593587,William Lawrence Bragg,True,13759.0,240.0,13.0
+20,Sir William Henry Bragg,1915,Physics,A5111593587,William Lawrence Bragg,False,,,
+584,Romain Rolland,1915,Literature,A5066377726,Romain Rolland Golgher,False,,,
+176,Richard Martin Willstätter,1915,Chemistry,A5026203400,Richard Willstätter,False,10567.0,468.0,224.0
+585,Carl Gustaf Verner von Heidenstam,1916,Literature,A5038266538,Carl Gustaf Verner von Heidenstam,True,0.0,2.0,0.0
+22,Charles Glover Barkla,1917,Physics,A5023621480,Charles Glover Barkla,True,946.0,81.0,58.0
+587,Henrik Pontoppidan,1917,Literature,A5053590493,Niels Henrik Pontoppidan,False,,,
+177,Fritz Haber,1918,Chemistry,A5109860916,Robert Schlögl,False,,,
+24,Johannes Stark,1919,Physics,A5041416871,J. Stark,False,1544.0,227.0,145.0
+309,Jules Bordet,1919,Physiology or Medicine,A5109263654,Jules Jean Baptiste Vincent Bordet,False,3553.0,138.0,75.0
+483,Thomas Woodrow Wilson,1919,Peace,A5026186080,Thomas Woodrow Wilson,True,0.0,6.0,1.0
+25,Charles Edouard Guillaume,1920,Physics,A5111371325,Charles Edouard Guillaume,True,87.0,10.0,8.0
+484,Léon Victor Auguste Bourgeois,1920,Peace,A5019034479,Léon Bourgeois,False,59.0,113.0,63.0
+178,Walther Hermann Nernst,1920,Chemistry,A5041162507,Walther Nernst,False,5584.0,249.0,144.0
+310,Schack August Steenberg Krogh,1920,Physiology or Medicine,A5098549773,August Krogh,False,291.0,1.0,0.0
+590,Anatole France,1921,Literature,A5090150936,Anatole Lécuyer,False,,,
+179,Frederick Soddy,1921,Chemistry,A5053765594,Frederick Soddy,True,2058.0,240.0,160.0
+486,Christian Lous Lange,1921,Peace,A5043313447,Christian L. Lange,False,33.0,10.0,6.0
+26,Albert Einstein,1921,Physics,A5109805546,Albert Einstein,True,98702.0,1378.0,148.0
+27,Niels Henrik David Bohr,1922,Physics,A5110436352,Niels Henrik David Bohr,True,23169.0,331.0,29.0
+180,Francis William Aston,1922,Chemistry,A5090137942,Francis William Aston,True,2611.0,156.0,52.0
+311,Archibald Vivian Hill,1922,Physiology or Medicine,A5112089062,Archibald Vivian Hill,True,26617.0,331.0,44.0
+592,Jacinto Benavente,1922,Literature,A5005160807,Jacinto Benavente,True,15.0,59.0,14.0
+487,Fridtjof Nansen,1922,Peace,A5086828702,Fridtjof Nansen,True,962.0,266.0,73.0
+313,Frederick Grant Banting,1923,Physiology or Medicine,A5108800127,Frederick G. Banting,False,41.0,5.0,2.0
+593,William Butler Yeats,1923,Literature,A5009799660,William Butler Yeats,True,2976.0,565.0,67.0
+28,Robert Andrews Millikan,1923,Physics,A5111890695,Robert Andrews Millikan,True,5139.0,194.0,92.0
+314,John James Rickard Macleod,1923,Physiology or Medicine,A5103633627,J. J. R. Macleod,False,2050.0,157.0,85.0
+181,Fritz Pregl,1923,Chemistry,A5112197388,Fritƶ Pregl,False,685.0,84.0,45.0
+594,Władysław Stanisław Reymont,1924,Literature,A5150332776,Władysław Stanisław Reymont,True,48.0,75.0,7.0
+29,Karl Manne Georg Siegbahn,1924,Physics,A5111992777,Karl Manne Georg Siegbahn,True,210.0,3.0,0.0
+315,Willem Einthoven,1924,Physiology or Medicine,A5013691349,Willem Einthoven,True,2279.0,61.0,45.0
+488,Sir Austen Chamberlain,1925,Peace,A5109553529,Austen Chamberlain,False,128.0,28.0,2.0
+30,James Franck,1925,Physics,A5091585630,Kathryn Levin,False,,,
+596,George Bernard Shaw,1925,Literature,A5009018290,George Bernard Shaw,True,2902.0,886.0,709.0
+182,Richard Adolf Zsigmondy,1925,Chemistry,A5023483563,Ríchard Zsigmondy,False,1881.0,114.0,76.0
+489,Charles Gates Dawes,1925,Peace,A5108084124,Charles Gates Dawes,True,24.0,21.0,3.0
+183,The (Theodor) Svedberg,1926,Chemistry,A5049911591,The Svedberg,False,2857.0,105.0,37.0
+490,Aristide Briand,1926,Peace,A5148272444,Aristide Briand,True,57.0,17.0,1.0
+32,Jean Baptiste Perrin,1926,Physics,A5049483971,Jean‐Baptiste Perrin,False,,,
+491,Gustav Stresemann,1926,Peace,A5010609808,Gustav Stresemann,True,197.0,44.0,4.0
+597,Grazia Deledda,1926,Literature,A5000390506,Grazia Deledda,True,37.0,53.0,5.0
+493,Ludwig Quidde,1927,Peace,A5098060376,Ludwig Quidde,True,11.0,20.0,4.0
+34,Charles Thomson Rees Wilson,1927,Physics,A5103532205,Charles Thomson Rees Wilson,True,3402.0,39.0,27.0
+317,Julius Wagner-Jauregg,1927,Physiology or Medicine,A5021858981,Julius Wagner-Jauregg,True,99.0,28.0,5.0
+600,Henri Bergson,1927,Literature,A5014584349,Henri Bergson,True,6602.0,265.0,51.0
+492,Ferdinand Buisson,1927,Peace,A5036947059,Ferdinand Buisson,True,107.0,172.0,121.0
+33,Arthur Holly Compton,1927,Physics,A5047440561,Arthur Holly Compton,True,6041.0,190.0,63.0
+35,Owen Willans Richardson,1928,Physics,A5104048855,Owen Willans Richardson,True,2169.0,187.0,132.0
+601,Sigrid Undset,1928,Literature,A5053748191,Sigrid Undset,True,17.0,150.0,7.0
+187,Hans Karl August Simon von Euler-Chelpin,1929,Chemistry,A5148252235,Hans Karl August Simon von Euler-Chelpin,True,0.0,1.0,0.0
+320,Sir Frederick Gowland Hopkins,1929,Physiology or Medicine,A5058687221,Frederick Gowland Hopkins,False,4821.0,140.0,75.0
+494,Frank Billings Kellogg,1929,Peace,A5110855561,Frank B. Kellogg,False,50.0,37.0,32.0
+602,Thomas Mann,1929,Literature,A5041669148,Thomas Mann,True,2313.0,631.0,25.0
+186,Arthur Harden,1929,Chemistry,A5113762277,Arthur Harden,True,1387.0,95.0,79.0
+603,Sinclair Lewis,1930,Literature,A5048476708,Sinclair Lewis,True,216.0,80.0,10.0
+37,Sir Chandrasekhara Venkata Raman,1930,Physics,A5108634248,Chandrasekhara Venkata Raman,False,9483.0,549.0,152.0
+188,Hans Fischer,1930,Chemistry,A5111485167,Hans Fischer,True,9967.0,812.0,195.0
+321,Karl Landsteiner,1930,Physiology or Medicine,A5015297458,Karl Landsteiner,True,13750.0,288.0,81.0
+189,Carl Bosch,1931,Chemistry,A5081605710,Carl Bosch,True,29.0,5.0,0.0
+190,Friedrich Bergius,1931,Chemistry,A5063574367,Friedrich Bergius,True,490.0,19.0,11.0
+496,Jane Addams,1931,Peace,A5017271559,Jane Addams,True,1702.0,145.0,49.0
+604,Erik Axel Karlfeldt,1931,Literature,A5084665532,Erik Axel Karlfeldt,True,7.0,25.0,2.0
+322,Otto Heinrich Warburg,1931,Physiology or Medicine,A5081458871,Otto Heinrich Warburg,True,34967.0,316.0,132.0
+497,Nicholas Murray Butler,1931,Peace,A5061277836,Nicholas Murray Butler,True,156.0,364.0,154.0
+323,Sir Charles Scott Sherrington,1932,Physiology or Medicine,A5010255332,Catherine Sherrington,False,,,
+191,Irving Langmuir,1932,Chemistry,A5112358123,Irving Langmuir,True,70265.0,233.0,147.0
+324,Edgar Douglas Adrian,1932,Physiology or Medicine,A5051584702,E. D. Adrian,False,14838.0,191.0,61.0
+38,Werner Karl Heisenberg,1932,Physics,A5109058842,Werner Karl Heisenberg,True,34541.0,621.0,45.0
+605,John Galsworthy,1932,Literature,A5065906478,John Galsworthy,True,165.0,242.0,113.0
+325,Thomas Hunt Morgan,1933,Physiology or Medicine,A5103458617,Thomas Hunt Morgan,True,13319.0,458.0,239.0
+40,Paul Adrien Maurice Dirac,1933,Physics,A5078382819,P. A. M. Dirac,False,56581.0,294.0,45.0
+39,Erwin Schrödinger,1933,Physics,A5001002446,Erwin Schrödinger,True,25960.0,282.0,45.0
+326,George Hoyt Whipple,1934,Physiology or Medicine,A5045033585,George Hoyt Whipple,True,8476.0,334.0,163.0
+607,Luigi Pirandello,1934,Literature,A5062165862,Luigi Pirandello,True,417.0,302.0,42.0
+327,George Richards Minot,1934,Physiology or Medicine,A5113268786,George Richards Minot,True,2852.0,110.0,65.0
+192,Harold Clayton Urey,1934,Chemistry,A5089754331,Harold Clayton Urey,True,21377.0,336.0,63.0
+499,Arthur Henderson,1934,Peace,A5028828461,Amanda Jane Henderson,False,,,
+194,Irène Joliot-Curie,1935,Chemistry,A5036145844,Irène Joliot-Curie,True,16.0,26.0,4.0
+41,James Chadwick,1935,Physics,A5042900711,James Chadwick,True,4416.0,91.0,40.0
+500,Carl von Ossietzky,1935,Peace,A5056258816,Svend‐Age Biehs,False,,,
+193,Frédéric Joliot,1935,Chemistry,A5067500746,F. Joliot,False,973.0,78.0,22.0
+329,Hans Spemann,1935,Physiology or Medicine,A5021930742,Hans Spemann,True,4948.0,79.0,28.0
+501,Carlos Saavedra Lamas,1936,Peace,A5072087119,Carlos Saavedra Lamas,True,19.0,13.0,3.0
+42,Victor Franz Hess,1936,Physics,A5048356098,Victor Francis Hess,False,1849.0,96.0,40.0
+43,Carl David Anderson,1936,Physics,A5109894033,Carl D. Anderson,False,4135.0,47.0,17.0
+330,Sir Henry Hallett Dale,1936,Physiology or Medicine,A5059720021,Sir Henry Hallett Dale,True,140.0,7.0,0.0
+331,Otto Loewi,1936,Physiology or Medicine,A5007361971,O. Loewi,False,3769.0,124.0,99.0
+45,George Paget Thomson,1937,Physics,A5113975792,George Paget Thomson,True,1731.0,141.0,57.0
+609,Roger Martin du Gard,1937,Literature,A5085718400,Roger Martin du Gard,True,306.0,94.0,5.0
+44,Clinton Joseph Davisson,1937,Physics,A5043851040,Clinton J. Davisson,False,3000.0,43.0,35.0
+196,Walter Norman Haworth,1937,Chemistry,A5110767057,Walter Norman Haworth,True,2043.0,98.0,90.0
+502,"Edgar Algernon Robert Gascoyne-Cecil, 1st Viscount Cecil of Chelwood",1937,Peace,A5082876472,Edgar Algernon Robert Cecil,False,7.0,9.0,1.0
+197,Paul Karrer,1937,Chemistry,A5112818375,Paul Karrer,True,18010.0,996.0,395.0
+46,Enrico Fermi,1938,Physics,A5053459131,Enrico Fermi,True,25509.0,186.0,61.0
+198,Richard Kuhn,1938,Chemistry,A5069864999,Richard Kühn,False,19877.0,861.0,367.0
+610,Pearl Buck,1938,Literature,A5082303258,Pearl S. Buck,False,350.0,182.0,12.0
+200,Leopold Ruzicka,1939,Chemistry,A5037272113,L. Růžička,False,11911.0,546.0,272.0
+47,Ernest Orlando Lawrence,1939,Physics,A5111854489,Ernest Orlando Lawrence,True,2679.0,104.0,56.0
+613,Frans Eemil Sillanpää,1939,Literature,A5011367018,Frans Eemil Sillanpää,True,1.0,18.0,1.0
+334,Gerhard Domagk,1939,Physiology or Medicine,A5108393610,Gerhard Domagk,True,3059.0,130.0,23.0
+201,George de Hevesy,1943,Chemistry,A5113495627,Georg von Hevesy,False,5170.0,359.0,230.0
+48,Otto Stern,1943,Physics,A5113947643,Otto Stern,True,9074.0,59.0,45.0
+336,Edward Adelbert Doisy,1943,Physiology or Medicine,A5111368343,Edward A. Doisy,False,5990.0,195.0,103.0
+337,Joseph Erlanger,1944,Physiology or Medicine,A5016962982,Joseph Erlanger,True,4313.0,119.0,96.0
+49,Isidor Isaac Rabi,1944,Physics,A5068549714,Isidor Isaac Rabi,True,9313.0,109.0,39.0
+202,Otto Hahn,1944,Chemistry,A5004354277,Geert K. Moortgat,False,,,
+338,Herbert Spencer Gasser,1944,Physiology or Medicine,A5006416610,Herbert S. Gasser,False,6073.0,96.0,69.0
+614,Johannes Vilhelm Jensen,1944,Literature,A5076430457,Johannes V. Jensen,False,15.0,20.0,9.0
+50,Wolfgang Pauli,1945,Physics,A5112153934,Wolfgang Ernst Friederich Pauli,False,18634.0,686.0,71.0
+203,Artturi Ilmari Virtanen,1945,Chemistry,A5103498219,Artturi Ilmari Virtanen,True,12507.0,469.0,70.0
+505,Cordell Hull,1945,Peace,A5011229845,Cordell Hull,True,364.0,140.0,56.0
+615,Gabriela Mistral,1945,Literature,A5083758140,Gabriela Mistral,True,392.0,185.0,43.0
+339,Sir Alexander Fleming,1945,Physiology or Medicine,A5108481774,Alexander Fleming,False,7362.0,99.0,71.0
+340,Ernst Boris Chain,1945,Physiology or Medicine,A5108629317,Ernst Boris Chain,True,11417.0,229.0,36.0
+205,John Howard Northrop,1946,Chemistry,A5041451813,John Howard Northrop,True,5.0,1.0,0.0
+507,John Raleigh Mott,1946,Peace,A5011655178,John Raleigh Mott,True,137.0,112.0,47.0
+206,Wendell Meredith Stanley,1946,Chemistry,A5027448493,W. M. Stanley,False,5285.0,173.0,99.0
+342,Hermann Joseph Muller,1946,Physiology or Medicine,A5109133313,Hermann Joseph Muller,True,17215.0,213.0,95.0
+204,James Batcheller Sumner,1946,Chemistry,A5013711522,James B. Sumner,False,6625.0,144.0,89.0
+617,Hermann Hesse,1946,Literature,A5069567141,Hermann Hesse,True,408.0,507.0,41.0
+51,Percy Williams Bridgman,1946,Physics,A5035442844,Percy Williams Bridgman,True,19277.0,489.0,211.0
+506,Emily Greene Balch,1946,Peace,A5085802770,Emily Greene Balch,True,133.0,29.0,16.0
+207,Sir Robert Robinson,1947,Chemistry,A5067434209,Sir Robert Robinson,True,5.0,1.0,0.0
+618,André Paul Guillaume Gide,1947,Literature,A5088024323,André Paul Guillaume Gide,True,24.0,1.0,1.0
+345,Bernardo Alberto Houssay,1947,Physiology or Medicine,A5112052280,Bernardo Alberto Houssay,True,2079.0,150.0,89.0
+619,Thomas Stearns Eliot,1948,Literature,A5047010764,Thomas Stearns Eliot,True,5856.0,386.0,47.0
+53,Patrick Maynard Stuart Blackett,1948,Physics,A5040927725,P. M. S. Blackett,False,2831.0,165.0,60.0
+208,Arne Wilhelm Kaurin Tiselius,1948,Chemistry,A5020892563,Arne Tiselius,False,8309.0,96.0,47.0
+346,Paul Hermann Müller,1948,Physiology or Medicine,A5129398447,"Müller, Carl Hermann; Schmidhuber, Heinrich; Stelzner, Alfred Wilhelm; Cotta, Bernhard von; Kreßner, Paul Martin; Neubert, Friedrich Eduard; Weiss, Christian Ernst; Kluge, Carl Emil; Jenzsch, Gustav; Richter, Robert Julius; Sachsen. Oberbergamt",False,,,
+620,William Faulkner,1949,Literature,A5078081637,Bill Faulkner,False,,,
+347,Walter Rudolf Hess,1949,Physiology or Medicine,A5037586791,W. R. Hess,False,352.0,8.0,6.0
+209,William Francis Giauque,1949,Chemistry,A5033850368,William F. Giauque,False,8766.0,193.0,76.0
+348,António Caetano de Abreu Freire Egas Moniz,1949,Physiology or Medicine,A5090479084,António Caetano de Abreu Freire Egas Moniz,True,2.0,1.0,0.0
+54,Hideki Yukawa,1949,Physics,A5110090983,Hideki Yukawa,True,1716.0,90.0,19.0
+511,Ralph Bunche,1950,Peace,A5040131013,Ralph J. Bunche,False,356.0,146.0,27.0
+351,Philip Showalter Hench,1950,Physiology or Medicine,A5080055556,Philip S. Hench,False,4019.0,81.0,64.0
+621,Earl (Bertrand Arthur William) Russell,1950,Literature,A5010408725,Earl Bertrand Arthur William Russell,False,1.0,1.0,0.0
+211,Kurt Alder,1950,Chemistry,A5057232011,Kurt Alder,True,8460.0,165.0,81.0
+55,Cecil Frank Powell,1950,Physics,A5002865454,Cecil Frank Powell,True,3297.0,106.0,43.0
+350,Tadeus Reichstein,1950,Physiology or Medicine,A5066359670,T. Reichstein,False,18980.0,687.0,294.0
+349,Edward Calvin Kendall,1950,Physiology or Medicine,A5103333722,Edward Calvin Kendall,True,4136.0,116.0,96.0
+210,Otto Paul Hermann Diels,1950,Chemistry,A5027048127,Otto Diels,False,6263.0,196.0,188.0
+212,Edwin Mattison McMillan,1951,Chemistry,A5108662232,Edwin M. McMillan,False,2658.0,96.0,50.0
+512,Léon Jouhaux,1951,Peace,A5040840542,Léon Jouhaux,True,17.0,20.0,15.0
+213,Glenn Theodore Seaborg,1951,Chemistry,A5005622777,Glenn Theodore Seaborg,True,14467.0,942.0,162.0
+352,Max Theiler,1951,Physiology or Medicine,A5043974167,Max Theiler,True,2611.0,67.0,34.0
+622,Pär Fabian Lagerkvist,1951,Literature,A5023096269,Pär Lagerkvist,False,12.0,56.0,2.0
+623,François Mauriac,1952,Literature,A5049676129,François Mauriac,True,284.0,230.0,99.0
+215,Richard Laurence Millington Synge,1952,Chemistry,A5110043456,Richard Laurence Millington Synge,True,255.0,24.0,5.0
+58,Felix Bloch,1952,Physics,A5109920266,Felix Bloch,True,28649.0,97.0,48.0
+59,Edward Mills Purcell,1952,Physics,A5070727013,Edward M. Purcell,False,42317.0,244.0,26.0
+513,Albert Schweitzer,1952,Peace,A5001554864,Albert Schweitzer,True,1101.0,274.0,69.0
+353,Selman Abraham Waksman,1952,Physiology or Medicine,A5013043074,Selman A. Waksman,False,18280.0,506.0,344.0
+214,Archer John Porter Martin,1952,Chemistry,A5076905510,Archer John Porter Martin,True,403.0,14.0,7.0
+60,Frits Zernike,1953,Physics,A5067247920,F. Zernike,False,6571.0,75.0,27.0
+355,Fritz Albert Lipmann,1953,Physiology or Medicine,A5075443787,Fritz Albert Lipmann,True,23468.0,300.0,96.0
+514,George Catlett Marshall,1953,Peace,A5062264271,George Catlett Marshall,True,760.0,61.0,12.0
+216,Hermann Staudinger,1953,Chemistry,A5109985870,Hermann Staudinger,True,17575.0,484.0,425.0
+354,Hans Adolf Krebs,1953,Physiology or Medicine,A5113454028,Hans Adolf Krebs,True,35242.0,275.0,94.0
+61,Max Born,1954,Physics,A5104357209,Max Born,True,52989.0,796.0,369.0
+357,Thomas Huckle Weller,1954,Physiology or Medicine,A5150117565,Thomas Huckle Weller,True,0.0,2.0,0.0
+62,Walther Bothe,1954,Physics,A5108426522,W. Bothe,False,2691.0,184.0,164.0
+356,John Franklin Enders,1954,Physiology or Medicine,A5103579514,John F. Enders,False,8127.0,177.0,84.0
+217,Linus Carl Pauling,1954,Chemistry,A5018806471,Linus Carl Pauling,True,70553.0,892.0,327.0
+64,Polykarp Kusch,1955,Physics,A5019169301,Polykarp Kusch,True,6251.0,110.0,55.0
+63,Willis Eugene Lamb,1955,Physics,A5076195943,Willis E. Lamb,False,13498.0,166.0,30.0
+218,Vincent du Vigneaud,1955,Chemistry,A5049650244,Vincent du Vigneaud,True,16698.0,385.0,249.0
+219,Sir Cyril Norman Hinshelwood,1956,Chemistry,A5033359230,Cyril Norman Hinshelwood,False,6020.0,479.0,371.0
+65,William Bradford Shockley,1956,Physics,A5043077347,W. Shockley,False,58311.0,186.0,79.0
+67,Walter Houser Brattain,1956,Physics,A5027643641,Walter Houser Brattain,True,5507.0,67.0,30.0
+66,John Bardeen,1956,Physics,A5109871396,J. Bardeen,False,46843.0,168.0,48.0
+627,Juan Ramón Jiménez,1956,Literature,A5074262237,Juan‐Ramón Jiménez,False,1698.0,139.0,0.0
+362,Dickinson W. Richards,1956,Physiology or Medicine,A5003482340,Dickinson W. Richards,True,7772.0,136.0,86.0
+220,Nikolay Nikolaevich Semenov,1956,Chemistry,A5103960338,Nikolay Nikolaevich Semenov,True,0.0,2.0,0.0
+361,Werner Forssmann,1956,Physiology or Medicine,A5074450749,Werner Forssmann,True,792.0,18.0,3.0
+68,Chen Ning Yang,1957,Physics,A5101822713,Chen Ning Yang,True,14476.0,244.0,3.0
+363,Daniel Bovet,1957,Physiology or Medicine,A5042775842,Daniel Bovet,True,1982.0,157.0,88.0
+516,Lester Bowles Pearson,1957,Peace,A5109151905,Lester B. Pearson,False,374.0,116.0,21.0
+628,Albert Camus,1957,Literature,A5080489883,Albert Camus,True,2702.0,332.0,57.0
+364,George Wells Beadle,1958,Physiology or Medicine,A5052135945,George Wells Beadle,True,9605.0,184.0,128.0
+517,Georges Pire,1958,Peace,A5108189591,Grégory Pire,False,278.0,25.0,4.0
+222,Frederick Sanger,1958,Chemistry,A5114007683,Frederick Sanger,True,123327.0,109.0,32.0
+365,Edward Lawrie Tatum,1958,Physiology or Medicine,A5063122237,Edward Lawrie Tatum,True,11518.0,200.0,110.0
+629,Boris Leonidovich Pasternak,1958,Literature,A5057323054,Boris Leonidovich Pasternak,True,252.0,175.0,14.0
+366,Joshua Lederberg,1958,Physiology or Medicine,A5060761413,Joshua Lederberg,True,22529.0,4525.0,1152.0
+518,Philip J. Noel-Baker,1959,Peace,A5111213724,Philip Baker,False,10.0,10.0,4.0
+72,Emilio Gino Segrè,1959,Physics,A5029816247,EMILIO GINO SEGRÈ,True,0.0,1.0,0.0
+73,Owen Chamberlain,1959,Physics,A5042538706,O. Chamberlain,False,4203.0,252.0,75.0
+223,Jaroslav Heyrovsky,1959,Chemistry,A5006208227,J. Heyrovský,False,2080.0,167.0,80.0
+368,Arthur Kornberg,1959,Physiology or Medicine,A5111736971,Arthur Kornberg,True,57593.0,571.0,128.0
+367,Severo Ochoa,1959,Physiology or Medicine,A5104366377,Severo Ochoa,True,17779.0,241.0,106.0
+630,Salvatore Quasimodo,1959,Literature,A5014554234,Salvatore Quasimodo,True,35.0,47.0,6.0
+369,Sir Frank Macfarlane Burnet,1960,Physiology or Medicine,A5033647643,Sir Macfarlane Burnet,False,155.0,18.0,8.0
+74,Donald Arthur Glaser,1960,Physics,A5079370543,DONALD ARTHUR GLASER,True,1.0,1.0,0.0
+370,Peter Brian Medawar,1960,Physiology or Medicine,A5112071111,Peter Brian Medawar,True,20546.0,408.0,103.0
+224,Willard Frank Libby,1960,Chemistry,A5034422732,W. F. Libby,False,10058.0,349.0,143.0
+631,Saint-John Perse,1960,Literature,A5023509041,Saint‐John Perse,False,47.0,71.0,9.0
+76,Rudolf Ludwig Mössbauer,1961,Physics,A5041516104,Rudolf L. Mössbauer,False,7867.0,155.0,4.0
+371,Georg von Békésy,1961,Physiology or Medicine,A5002557532,Georg von Békésy,True,6289.0,120.0,66.0
+225,Melvin Calvin,1961,Chemistry,A5108469716,Melvin Calvin,True,16309.0,458.0,165.0
+633,Ivo Andrić,1961,Literature,A5055832657,Ivo Andrić,True,455.0,125.0,5.0
+75,Robert Hofstadter,1961,Physics,A5014383473,R. Hofstadter,False,13736.0,443.0,89.0
+226,Max Ferdinand Perutz,1962,Chemistry,A5110082880,Max Ferdinand Perutz,True,34664.0,409.0,81.0
+77,Lev Davidovich Landau,1962,Physics,A5109036612,Lev Davidovich Landau,True,30509.0,288.0,74.0
+374,Maurice Hugh Frederick Wilkins,1962,Physiology or Medicine,A5110085423,M. H. F. Wilkins,False,8901.0,105.0,51.0
+373,James Dewey Watson,1962,Physiology or Medicine,A5101495056,James Dewey Watson,True,20145.0,28.0,2.0
+372,Francis Harry Compton Crick,1962,Physiology or Medicine,A5109884453,Francis Harry Compton Crick,True,62728.0,197.0,61.0
+634,John Steinbeck,1962,Literature,A5068225405,John Steinbeck,True,930.0,242.0,69.0
+227,John Cowdery Kendrew,1962,Chemistry,A5051150473,John Cowdery Kendrew,True,8710.0,121.0,42.0
+80,J. Hans D. Jensen,1963,Physics,A5033192767,J. Hans D. Jensen,True,2954.0,36.0,25.0
+228,Karl Ziegler,1963,Chemistry,A5061196658,K. Ziegler,False,8742.0,166.0,159.0
+377,Andrew Fielding Huxley,1963,Physiology or Medicine,A5113698511,Andrew Fielding Huxley,True,60522.0,154.0,37.0
+635,Giorgos Seferis,1963,Literature,A5028023121,Giorgos Seferis,True,1.0,10.0,1.0
+78,Eugene Paul Wigner,1963,Physics,A5006868097,Eugene Paul Wigner,True,74114.0,591.0,159.0
+229,Giulio Natta,1963,Chemistry,A5004409289,Giulio Natta,True,14669.0,323.0,124.0
+375,Sir John Carew Eccles,1963,Physiology or Medicine,A5108408497,John Carew Eccles,False,20517.0,439.0,51.0
+376,Alan Lloyd Hodgkin,1963,Physiology or Medicine,A5030452986,Alan Lloyd Hodgkin,True,67560.0,123.0,53.0
+524,Martin Luther King Jr.,1964,Peace,A5008191138,Martín Luther King,False,3294.0,139.0,13.0
+379,Feodor Lynen,1964,Physiology or Medicine,A5107094688,Feodor Lynen,True,5051.0,114.0,49.0
+230,Dorothy Crowfoot Hodgkin,1964,Chemistry,A5109169384,Dorothy Crowfoot Hodgkin,True,6116.0,107.0,37.0
+637,Jean-Paul Sartre,1964,Literature,A5108478515,Jean‐Paul Sartre,False,7931.0,381.0,81.0
+378,Konrad Bloch,1964,Physiology or Medicine,A5079501364,Konrad Ernst Bloch,False,25278.0,641.0,54.0
+81,Charles Hard Townes,1964,Physics,A5041614657,Charles Hard Townes,True,29363.0,612.0,140.0
+380,François Jacob,1965,Physiology or Medicine,A5108348962,François Jacob,True,31528.0,240.0,39.0
+381,André Lwoff,1965,Physiology or Medicine,A5046682441,Andre Michel Lwoff,False,4168.0,184.0,136.0
+84,Sin-Itiro Tomonaga,1965,Physics,A5113843719,Sin‐itiro Tomonaga,False,2896.0,41.0,30.0
+85,Julian Schwinger,1965,Physics,A5088438810,Julian Seymour Schwinger,False,50501.0,515.0,108.0
+638,Mikhail Aleksandrovich Sholokhov,1965,Literature,A5032545429,Mikhail Aleksandrovich Sholokhov,True,19.0,52.0,28.0
+86,Richard P. Feynman,1965,Physics,A5037710835,Richard P. Feynman,True,76922.0,432.0,86.0
+382,Jacques Monod,1965,Physiology or Medicine,A5057454601,Jacques Monod,True,34698.0,184.0,80.0
+231,Robert Burns Woodward,1965,Chemistry,A5020822146,Robert Burns Woodward,True,29157.0,218.0,129.0
+383,Peyton Rous,1966,Physiology or Medicine,A5040080492,Peyton Rous,True,9585.0,213.0,197.0
+639,Shmuel Yosef Agnon,1966,Literature,A5025525905,Shmúel Yosef Agnón,False,21.0,37.0,4.0
+87,Alfred Kastler,1966,Physics,A5108712478,Alfred Kastler,True,2316.0,117.0,57.0
+384,Charles Brenton Huggins,1966,Physiology or Medicine,A5111513007,Charles Huggins,False,14826.0,207.0,144.0
+232,Robert S. Mulliken,1966,Chemistry,A5088324238,Robert Sanderson Mulliken,False,47327.0,334.0,221.0
+640,Nelly Sachs,1966,Literature,A5061192717,Nelly Sachs,True,124.0,52.0,12.0
+234,Ronald George Wreyford Norrish,1967,Chemistry,A5061978447,Ronald George Wreyford Norrish,True,5906.0,256.0,238.0
+386,Haldan Keffer Hartline,1967,Physiology or Medicine,A5006716330,H. K. Hartline,False,5726.0,59.0,49.0
+641,Miguel Angel Asturias,1967,Literature,A5048806609,Miguel Ángel Asturias,False,296.0,85.0,19.0
+385,Ragnar Granit,1967,Physiology or Medicine,A5109098348,Raǵnar Granit,False,8980.0,224.0,163.0
+88,Hans Albrecht Bethe,1967,Physics,A5075738642,Hans Albrecht Bethe,True,63026.0,599.0,223.0
+387,George Wald,1967,Physiology or Medicine,A5063158693,George Wald,True,27110.0,224.0,162.0
+235,George Porter,1967,Chemistry,A5082600490,George Porter,True,15654.0,346.0,123.0
+233,Manfred Eigen,1967,Chemistry,A5086771096,Manfred Eigen,True,29636.0,309.0,89.0
+236,Lars Onsager,1968,Chemistry,A5060039934,Lars Onsager,True,52898.0,72.0,43.0
+390,Marshall W. Nirenberg,1968,Physiology or Medicine,A5025743622,Marshall W. Nirenberg,True,21294.0,317.0,104.0
+642,Yasunari Kawabata,1968,Literature,A5051078028,Yasunari Kawabata,True,1306.0,122.0,0.0
+526,René Cassin,1968,Peace,A5087256821,René Cassin,True,334.0,47.0,18.0
+388,Robert W. Holley,1968,Physiology or Medicine,A5035909625,Robert W. Holley,True,9263.0,113.0,71.0
+89,Luis Walter Alvarez,1968,Physics,A5109666481,Luis Álvarez-Sala Walter,False,,,
+389,Har Gobind Khorana,1968,Physiology or Medicine,A5010548317,H. G. Khorana,False,44433.0,538.0,162.0
+238,Odd Hassel,1969,Chemistry,A5034143666,Odd Hassel,True,6397.0,211.0,202.0
+391,Max Delbrück,1969,Physiology or Medicine,A5110213709,M. Delbrück,False,10000.0,51.0,37.0
+393,Salvador E. Luria,1969,Physiology or Medicine,A5065465782,Salvador E. Luria,True,10103.0,199.0,122.0
+643,Samuel Beckett,1969,Literature,A5113734452,Samuel Beckett,True,3599.0,369.0,80.0
+392,Alfred D. Hershey,1969,Physiology or Medicine,A5053625847,Andrew D. Hershey,False,21254.0,402.0,67.0
+237,Derek H. R. Barton,1969,Chemistry,A5016045140,Derek H. R. Barton,True,38708.0,1158.0,274.0
+677,Ragnar Frisch,1969,Economic Sciences,A5063813970,Ragnar Frisch,True,5316.0,182.0,147.0
+678,Jan Tinbergen,1969,Economic Sciences,A5091241744,Jan Tinbergen,True,6165.0,428.0,170.0
+90,Murray Gell-Mann,1969,Physics,A5017032627,Murray Gell‐Mann,False,46680.0,334.0,107.0
+395,Ulf von Euler,1970,Physiology or Medicine,A5111425086,Ulf S. von Euler,False,19501.0,355.0,304.0
+396,Julius Axelrod,1970,Physiology or Medicine,A5103384109,Julius Axelrod,True,70783.0,616.0,294.0
+91,Hannes Olof Gösta Alfvén,1970,Physics,A5110126522,Hannes Alfvén,False,7921.0,302.0,131.0
+679,Paul A. Samuelson,1970,Economic Sciences,A5064999142,Paul Anthony Samuelson,False,67364.0,858.0,249.0
+239,Luis F. Leloir,1970,Chemistry,A5109570430,Luis Federico Leloir,False,14811.0,223.0,105.0
+397,"Earl W. Sutherland, Jr.",1971,Physiology or Medicine,A5112711352,Earl W. Sutherland,False,29967.0,159.0,105.0
+645,Pablo Neruda,1971,Literature,A5087423299,Pablo Neruda,True,572.0,351.0,97.0
+93,Dennis Gabor,1971,Physics,A5044944912,Деннис Габор,False,29624.0,186.0,124.0
+240,Gerhard Herzberg,1971,Chemistry,A5049036967,G. Herzberg,False,31641.0,305.0,204.0
+680,Simon Kuznets,1971,Economic Sciences,A5042907566,Simon Kuznets,True,12813.0,480.0,397.0
+529,Willy Brandt,1971,Peace,A5109272465,Willy Brandt,True,1122.0,205.0,44.0
+243,William H. Stein,1972,Chemistry,A5016638160,William H. Stein,True,41573.0,119.0,109.0
+242,Stanford Moore,1972,Chemistry,A5103345101,Stanford Moore,True,44455.0,107.0,83.0
+96,John Robert Schrieffer,1972,Physics,A5065234398,J. R. Schrieffer,False,57547.0,298.0,59.0
+399,Rodney R. Porter,1972,Physiology or Medicine,A5103427668,Rodney Robert Porter,False,2417.0,29.0,9.0
+95,Leon Neil Cooper,1972,Physics,A5109971261,Leon N. Cooper,False,38131.0,356.0,51.0
+647,Heinrich Böll,1972,Literature,A5063028116,Heinrich Böll,True,326.0,243.0,76.0
+681,John R. Hicks,1972,Economic Sciences,A5080093716,John Richard Hicks,False,19453.0,323.0,148.0
+398,Gerald M. Edelman,1972,Physiology or Medicine,A5111917213,Gerald M. Edelman,True,71106.0,570.0,82.0
+682,Kenneth J. Arrow,1972,Economic Sciences,A5111373420,Kenneth Joseph Arrow,False,108980.0,930.0,159.0
+241,Christian B. Anfinsen,1972,Chemistry,A5111464295,Christian B. Anfinsen,True,31835.0,316.0,214.0
+99,Brian David Josephson,1973,Physics,A5101426062,Brian D. Josephson,False,10101.0,126.0,16.0
+400,Karl von Frisch,1973,Physiology or Medicine,A5001831229,Karl von Frisch,True,6666.0,387.0,272.0
+401,Konrad Lorenz,1973,Physiology or Medicine,A5072331162,Konrad Zacharias Lorenz,False,12571.0,282.0,68.0
+98,Ivar Giaever,1973,Physics,A5074066171,Ivar Giæver,False,12647.0,147.0,30.0
+531,Le Duc Tho ,1973,Peace,A5112601243,Tho Le-Duc,False,,,
+244,Ernst Otto Fischer,1973,Chemistry,A5112083926,Ernst Otto Fischer,True,19009.0,592.0,300.0
+245,Geoffrey Wilkinson,1973,Chemistry,A5107195870,Geoffrey Wilkinson,True,13217.0,332.0,56.0
+530,Henry Alfred Kissinger,1973,Peace,A5142701805,Henry Alfred Kissinger,True,0.0,2.0,0.0
+97,Leo Esaki,1973,Physics,A5086299514,L. Esaki,False,25826.0,280.0,56.0
+648,Patrick White,1973,Literature,A5087936641,Patrick Thomas White,False,,,
+402,Nikolaas Tinbergen,1973,Physiology or Medicine,A5113577450,Nikolaas Tinbergen,True,12074.0,101.0,79.0
+650,Harry Martinson,1974,Literature,A5083652245,Harry Martinson,True,26.0,30.0,11.0
+101,Antony Hewish,1974,Physics,A5043581834,Antony Hewish,True,6753.0,167.0,70.0
+404,Christian de Duve,1974,Physiology or Medicine,A5111551991,C. De Duve,False,35637.0,477.0,138.0
+649,Eyvind Johnson,1974,Literature,A5006947388,Eyvind Johnson,True,7.0,17.0,16.0
+684,Gunnar Myrdal,1974,Economic Sciences,A5032864059,Gunnar Myrdal,True,8044.0,516.0,180.0
+533,Eisaku Satō,1974,Peace,A5069743601,Eisaku Sato,False,256.0,3.0,0.0
+246,Paul J. Flory,1974,Chemistry,A5058114693,Paul J. Flory,True,100585.0,441.0,309.0
+532,Seán MacBride,1974,Peace,A5049853200,Seán MacBride‐Stewart,False,,,
+685,Friedrich August von Hayek,1974,Economic Sciences,A5010904858,Friedrich August von Hayek,True,21733.0,399.0,130.0
+403,Albert Claude,1974,Physiology or Medicine,A5078351935,Claude Boccara,False,,,
+405,George E. Palade,1974,Physiology or Medicine,A5113604582,George E. Palade,True,58898.0,273.0,110.0
+100,Sir Martin Ryle,1974,Physics,A5096232385,Sir Martin Ryle,True,0.0,1.0,1.0
+406,David Baltimore,1975,Physiology or Medicine,A5042763205,David Baltimore,True,198482.0,1160.0,124.0
+651,Eugenio Montale,1975,Literature,A5086661563,Eugenio Móntale,False,288.0,117.0,22.0
+686,Leonid Vitaliyevich Kantorovich,1975,Economic Sciences,A5081825615,Leonid V. Kantorovich,False,6322.0,136.0,41.0
+407,Renato Dulbecco,1975,Physiology or Medicine,A5112826065,Renato Dulbecco,True,16824.0,241.0,124.0
+104,Leo James Rainwater,1975,Physics,A5003099718,L.J. Rainwater,False,535.0,44.0,34.0
+687,Tjalling C. Koopmans,1975,Economic Sciences,A5057129707,Timo Koopmans,False,24955.0,126.0,98.0
+103,Ben Roy Mottelson,1975,Physics,A5026419837,Ben R. Mottelson,False,9223.0,128.0,40.0
+248,Vladimir Prelog,1975,Chemistry,A5059650171,V. Prelog,False,17185.0,365.0,326.0
+247,John Warcup Cornforth,1975,Chemistry,A5079161700,J. W. Cornforth,False,6832.0,177.0,133.0
+102,Aage Niels Bohr,1975,Physics,A5103347189,Aage Bohr,False,4489.0,66.0,30.0
+249,William N. Lipscomb,1976,Chemistry,A5110136758,William N. Lipscomb,True,39607.0,715.0,360.0
+106,Samuel Chao Chung Ting,1976,Physics,A5000492107,Samuel Chao Chung Ting,True,0.0,1.0,0.0
+105,Burton Richter,1976,Physics,A5111475116,B. Richter,False,14736.0,758.0,94.0
+410,D. Carleton Gajdusek,1976,Physiology or Medicine,A5111936437,Daniel Carleton Gajdusek,False,43418.0,733.0,189.0
+688,Milton Friedman,1976,Economic Sciences,A5112784443,Milton Friedman,True,64299.0,643.0,295.0
+652,Saul Bellow,1976,Literature,A5085362437,Saul Bellow,True,1357.0,160.0,42.0
+536,Mairead Corrigan,1976,Peace,A5103164950,Mairéad Corrigan,False,325.0,34.0,0.0
+409,Baruch S. Blumberg,1976,Physiology or Medicine,A5030590633,Baruch S. Blumberg,True,15600.0,377.0,155.0
+535,Elizabeth Williams,1976,Peace,A5076408431,Elizabeth T. Williams,False,,,
+107,Philip Warren Anderson,1977,Physics,A5075284674,Philip Warren Anderson,True,136903.0,675.0,157.0
+690,James E. Meade,1977,Economic Sciences,A5108672539,James Edward Meade,False,6273.0,355.0,162.0
+109,John Hasbrouck Van Vleck,1977,Physics,A5039188573,John Hasbrouck Van Vleck,True,22765.0,181.0,172.0
+412,Andrew V. Schally,1977,Physiology or Medicine,A5068739269,Andrew Victor Schally,False,75043.0,1866.0,559.0
+653,Vicente Aleixandre,1977,Literature,A5047549255,Vicente Aleixandre Benites-Zapata,False,,,
+689,Bertil Ohlin,1977,Economic Sciences,A5052310707,Bertil Gotthard Ohlin,False,2426.0,93.0,75.0
+411,Roger Guillemin,1977,Physiology or Medicine,A5061993952,Roger Guillemin,True,41106.0,432.0,213.0
+413,Rosalyn Yalow,1977,Physiology or Medicine,A5053147774,Rosalyn S. Yalow,False,24092.0,345.0,185.0
+111,Arno Allan Penzias,1978,Physics,A5109860341,Arno Allan Penzias,True,8660.0,146.0,87.0
+414,Werner Arber,1978,Physiology or Medicine,A5032554900,Werner Arber,True,9141.0,256.0,76.0
+416,Hamilton O. Smith,1978,Physiology or Medicine,A5076771387,Hamilton O. Smith,True,102158.0,197.0,34.0
+654,Isaac Bashevis Singer,1978,Literature,A5020525261,Isaac Bashevis Singer,True,310.0,176.0,60.0
+251,Peter D. Mitchell,1978,Chemistry,A5020193109,Peter D. Mitchell,True,26435.0,150.0,103.0
+691,Herbert A. Simon,1978,Economic Sciences,A5108357701,Herbert Alexander Simon,False,165945.0,839.0,333.0
+539,Menachem Begin,1978,Peace,A5015890156,Menachem Begin,True,45.0,8.0,3.0
+415,Daniel Nathans,1978,Physiology or Medicine,A5046735421,Daniel Nathans,True,21872.0,171.0,91.0
+112,Robert Woodrow Wilson,1978,Physics,A5028123846,R. W. Wilson,False,12687.0,229.0,72.0
+113,Sheldon Lee Glashow,1979,Physics,A5071631119,Sheldon L. Glashow,False,47365.0,383.0,120.0
+418,Godfrey N. Hounsfield,1979,Physiology or Medicine,A5108463138,Godfrey Newbold Hounsfield,False,6384.0,14.0,9.0
+417,Allan M. Cormack,1979,Physiology or Medicine,A5029051742,Allan Martins Cormack,False,4255.0,63.0,35.0
+692,Theodore W. Schultz,1979,Economic Sciences,A5023928854,Theodore W. Schultz,True,10215.0,262.0,197.0
+114,Abdus Salam,1979,Physics,A5101859682,Abdus Salam,True,28928.0,507.0,227.0
+693,Sir Arthur Lewis,1979,Economic Sciences,A5077147476,Sir William Arthur Lewis,False,6.0,2.0,0.0
+115,Steven Weinberg,1979,Physics,A5043632498,Steven Weinberg,True,130510.0,680.0,157.0
+252,Herbert C. Brown,1979,Chemistry,A5113728728,Herbert Charles Brown,False,64081.0,1252.0,742.0
+253,Georg Wittig,1979,Chemistry,A5086359715,Georg Wittig,True,16891.0,303.0,279.0
+540,Mother Teresa,1979,Peace,A5101756547,P. Das,False,,,
+655,Odysseus Elytis,1979,Literature,A5089688465,Odysseus Elytis,True,11.0,71.0,23.0
+255,Walter Gilbert,1980,Chemistry,A5111554935,Walter Gilbert,True,59460.0,182.0,50.0
+117,Val Logsdon Fitch,1980,Physics,A5112731354,Val L. Fitch,False,5271.0,102.0,48.0
+116,James Watson Cronin,1980,Physics,A5103977169,J. W. Cronin,False,32639.0,443.0,74.0
+657,Czesław Miłosz,1980,Literature,A5046347216,Czesław Miłosz,True,906.0,253.0,59.0
+694,Lawrence R. Klein,1980,Economic Sciences,A5110540363,Lawrence R. Klein,True,6914.0,459.0,190.0
+419,Baruj Benacerraf,1980,Physiology or Medicine,A5001497872,Baruj Benacerraf,True,34964.0,726.0,506.0
+254,Paul Berg,1980,Chemistry,A5110714596,Paul R. Berg,False,46350.0,316.0,181.0
+541,Adolfo Pérez Esquivel,1980,Peace,A5004453636,Adolfo Pérez Esquivel,True,27.0,59.0,2.0
+421,George D. Snell,1980,Physiology or Medicine,A5082173129,George D. Snell,True,8048.0,187.0,156.0
+420,Jean Dausset,1980,Physiology or Medicine,A5111852671,Jean B. Dausset,False,25323.0,852.0,518.0
+422,Roger W. Sperry,1981,Physiology or Medicine,A5113693560,Roger W Sperry,False,21504.0,174.0,126.0
+423,David H. Hubel,1981,Physiology or Medicine,A5109168228,David Hunter Hubel,False,85805.0,165.0,69.0
+658,Elias Canetti,1981,Literature,A5054596552,Elias Canetti,True,803.0,114.0,43.0
+118,Nicolaas Bloembergen,1981,Physics,A5034196416,N. Bloembergen,False,44713.0,411.0,249.0
+120,Kai M. Siegbahn,1981,Physics,A5017996890,Kai Siegbahn,False,16263.0,298.0,223.0
+257,Kenichi Fukui,1981,Chemistry,A5103182830,Kenichi Fukui,True,29973.0,762.0,362.0
+258,Roald Hoffmann,1981,Chemistry,A5001331359,Roald Hoffmann,True,84976.0,998.0,195.0
+695,James Tobin,1981,Economic Sciences,A5110034148,James F. Tobin,False,,,
+424,Torsten N. Wiesel,1981,Physiology or Medicine,A5108520299,Torsten Nils Wiesel,False,36286.0,81.0,34.0
+696,George J. Stigler,1982,Economic Sciences,A5024744620,George Joseph Stigler,False,51749.0,406.0,288.0
+544,Alfonso García Robles,1982,Peace,A5047647368,Alfonso García Robles,True,17.0,24.0,11.0
+543,Alva Myrdal,1982,Peace,A5042969200,Alva Reimer Myrdal,False,621.0,62.0,39.0
+659,Gabriel García Márquez,1982,Literature,A5044649354,Gabriel García Márquez,True,981.0,277.0,57.0
+121,Kenneth G. Wilson,1982,Physics,A5106764096,Kenneth G. Wilson,True,44911.0,141.0,58.0
+426,Bengt I. Samuelsson,1982,Physiology or Medicine,A5150427337,Bengt I. Samuelsson,True,0.0,1.0,0.0
+427,John R. Vane,1982,Physiology or Medicine,A5059382959,John Robert Vane,False,89176.0,562.0,256.0
+259,Aaron Klug,1982,Chemistry,A5044619533,A. Klug,False,52164.0,314.0,148.0
+123,William Alfred Fowler,1983,Physics,A5110183614,William Alfred Fowler,True,25831.0,299.0,238.0
+545,Lech Wałęsa,1983,Peace,A5037417442,Lech Walesa Oliveira Soares,False,,,
+260,Henry Taube,1983,Chemistry,A5090797597,Henry Taube,True,21969.0,439.0,315.0
+697,Gerard Debreu,1983,Economic Sciences,A5011499857,Gérard Debreu,False,24534.0,126.0,47.0
+122,Subrahmanyan Chandrasekhar,1983,Physics,A5110168523,Subrahmanyan Chandrasekhar,True,46656.0,468.0,306.0
+428,Barbara McClintock,1983,Physiology or Medicine,A5029209905,Barbara McClintock,True,16673.0,149.0,134.0
+660,William Golding,1983,Literature,A5032154996,William Golding,True,202.0,32.0,16.0
+125,Simon van der Meer,1984,Physics,A5014887350,С. ван дер Меер,False,3987.0,76.0,52.0
+546,Desmond Mpilo Tutu,1984,Peace,A5113962866,Desmond Tutu,False,975.0,114.0,12.0
+431,César Milstein,1984,Physiology or Medicine,A5108412595,César Milstein,True,57414.0,330.0,201.0
+429,Niels K. Jerne,1984,Physiology or Medicine,A5083456626,Niels Kaj Jerne,False,13227.0,89.0,76.0
+124,Carlo Rubbia,1984,Physics,A5105889392,Carlo Rubbia,True,3003.0,136.0,16.0
+261,Robert Bruce Merrifield,1984,Chemistry,A5104652915,Robert Bruce Merrifield,True,31725.0,254.0,136.0
+661,Jaroslav Seifert,1984,Literature,A5110762376,Jaroslav Seifert,True,43.0,93.0,43.0
+698,Richard Stone,1984,Economic Sciences,A5071023119,Richard Maury Stone,False,,,
+662,Claude Simon,1985,Literature,A5111770380,C. Simon,False,,,
+432,Michael S. Brown,1985,Physiology or Medicine,A5079762911,Michael S. Brown,True,141262.0,437.0,154.0
+699,Franco Modigliani,1985,Economic Sciences,A5056079096,Franco Modigliani,True,52743.0,310.0,146.0
+263,Jerome Karle,1985,Chemistry,A5112270334,Jerome Karle,True,6589.0,216.0,143.0
+126,Klaus von Klitzing,1985,Physics,A5029910389,Klaus von Klitzing,True,36079.0,614.0,55.0
+262,Herbert A. Hauptman,1985,Chemistry,A5084474101,Herbert A. Hauptman,True,3693.0,222.0,122.0
+433,Joseph L. Goldstein,1985,Physiology or Medicine,A5058164552,Joseph L. Goldstein,True,178101.0,624.0,246.0
+548,Elie Wiesel,1986,Peace,A5007199583,Élie Wiesel,False,1223.0,344.0,76.0
+129,Heinrich Rohrer,1986,Physics,A5108397582,Heinrich Rohrer,True,23576.0,149.0,75.0
+128,Gerd Binnig,1986,Physics,A5071169826,Gerd K. Binnig,False,48986.0,180.0,53.0
+266,John C. Polanyi,1986,Chemistry,A5027531932,John Charles Polanyi,False,15135.0,379.0,187.0
+663,Wole Soyinka,1986,Literature,A5083631890,Wolé Soyinka,False,3097.0,286.0,58.0
+264,Dudley R. Herschbach,1986,Chemistry,A5000346379,Dudley R. Herschbach,True,20743.0,423.0,181.0
+434,Stanley Cohen,1986,Physiology or Medicine,A5037623968,Stanley N. Cohen,False,50452.0,396.0,178.0
+127,Ernst Ruska,1986,Physics,A5078172315,Ernst Ruska,True,3084.0,72.0,60.0
+700,James M. Buchanan Jr.,1986,Economic Sciences,A5031196760,James McGill Buchanan,False,31322.0,581.0,237.0
+435,Rita Levi-Montalcini,1986,Physiology or Medicine,A5059952422,Rita Levi‐Montalcini,False,23884.0,248.0,131.0
+265,Yuan T. Lee,1986,Chemistry,A5089443280,Yuan T. Lee,True,10462.0,250.0,35.0
+267,Donald J. Cram,1987,Chemistry,A5113579649,Donald J. Cram,True,34941.0,455.0,353.0
+130,J. Georg Bednorz,1987,Physics,A5112801181,Johannes Georg Bednorz,False,31483.0,158.0,45.0
+701,Robert M. Solow,1987,Economic Sciences,A5001761955,Robert M. Solow,True,81430.0,567.0,183.0
+549,Oscar Arias Sánchez,1987,Peace,A5011391801,Óscar Arias Sánchez,False,128.0,38.0,12.0
+269,Charles J. Pedersen,1987,Chemistry,A5063677220,Charles J. Pedersen,True,13232.0,27.0,18.0
+436,Susumu Tonegawa,1987,Physiology or Medicine,A5038557565,Susumu Tonegawa,True,101849.0,457.0,85.0
+664,Joseph Brodsky,1987,Literature,A5039513084,Joseph Brodsky,True,654.0,125.0,26.0
+268,Jean-Marie Lehn,1987,Chemistry,A5059296399,Jean‐Maríe Lehn,False,121028.0,2205.0,307.0
+131,K. Alexander Müller,1987,Physics,A5074587465,K. A. Müller,False,167.0,12.0,0.0
+272,Hartmut Michel,1988,Chemistry,A5065696174,Hartmut Michel,True,34762.0,537.0,56.0
+271,Robert Huber,1988,Chemistry,A5101832860,Robert Huber,True,92270.0,731.0,111.0
+438,Gertrude B. Elion,1988,Physiology or Medicine,A5012121429,Gertrude B. Elion,True,18953.0,234.0,195.0
+134,Jack Steinberger,1988,Physics,A5110517027,J. Steinberger,False,1744.0,196.0,62.0
+132,Leon M. Lederman,1988,Physics,A5046315734,Leon M. Lederman,True,12677.0,422.0,206.0
+437,Sir James W. Black,1988,Physiology or Medicine,A5110411584,James Whyte Black,False,8931.0,169.0,67.0
+133,Melvin Schwartz,1988,Physics,A5109328652,Melvin M. Schwartz,False,12970.0,158.0,55.0
+702,Maurice Allais,1988,Economic Sciences,A5112491055,Maurice Allais,True,2080.0,146.0,68.0
+439,George H. Hitchings,1988,Physiology or Medicine,A5044855710,George H. Hitchings,True,11187.0,236.0,228.0
+665,Naguib Mahfouz,1988,Literature,A5109991607,Naguib Pasha Mahfouz,False,481.0,8.0,8.0
+270,Johann Deisenhofer,1988,Chemistry,A5033642634,J. Deisenhofer,False,38301.0,267.0,51.0
+135,Norman F. Ramsey,1989,Physics,A5068702687,Norman F. Ramsey,True,19084.0,423.0,255.0
+274,Thomas R. Cech,1989,Chemistry,A5017573996,Thomas R. Cech,True,66010.0,496.0,98.0
+666,Camilo José Cela,1989,Literature,A5113602286,Camilo J. Cela‐Conde,False,,,
+703,Trygve Haavelmo,1989,Economic Sciences,A5058790920,Trygve Haavelmo,True,3836.0,56.0,44.0
+441,Harold E. Varmus,1989,Physiology or Medicine,A5023586836,Harold E. Varmus,True,83277.0,683.0,290.0
+273,Sidney Altman,1989,Chemistry,A5003873129,Sidney Altman,True,17961.0,239.0,91.0
+137,Wolfgang Paul,1989,Physics,A5070929934,Wolfgang Paul,True,12479.0,284.0,7.0
+136,Hans G. Dehmelt,1989,Physics,A5054282961,Hans G. Dehmelt,True,12300.0,173.0,119.0
+440,J. Michael Bishop,1989,Physiology or Medicine,A5089138950,J. Michael Bishop,True,65484.0,479.0,277.0
+138,Jerome I. Friedman,1990,Physics,A5108251783,J. Friedman,False,27025.0,824.0,88.0
+140,Richard E. Taylor,1990,Physics,A5009098444,Richard E. Taylor,True,3556.0,142.0,1.0
+706,William F. Sharpe,1990,Economic Sciences,A5111539706,William F. Sharpe,True,53875.0,146.0,76.0
+442,Joseph E. Murray,1990,Physiology or Medicine,A5027213857,John J.V. McMurray,False,,,
+139,Henry W. Kendall,1990,Physics,A5020205138,Henry W. Kendall,True,9391.0,719.0,111.0
+275,Elias James Corey,1990,Chemistry,A5062182194,Elias James Corey,True,115265.0,1218.0,665.0
+704,Harry M. Markowitz,1990,Economic Sciences,A5010260112,Harry M. Markowitz,True,51887.0,212.0,65.0
+443,E. Donnall Thomas,1990,Physiology or Medicine,A5112839492,E. Donnall Thomas,True,22530.0,156.0,138.0
+552,Mikhail Sergeyevich Gorbachev,1990,Peace,A5108553999,Mikhail S. Gorbachev,False,489.0,69.0,42.0
+667,Octavio Paz,1990,Literature,A5005061637,Octavio Paz,True,2820.0,508.0,284.0
+705,Merton H. Miller,1990,Economic Sciences,A5043446656,Merton H. Miller,True,50516.0,134.0,58.0
+668,Nadine Gordimer,1991,Literature,A5006055363,Nadine Gordimer,True,1329.0,211.0,68.0
+444,Erwin Neher,1991,Physiology or Medicine,A5027089376,Erwin Neher,True,77136.0,392.0,108.0
+445,Bert Sakmann,1991,Physiology or Medicine,A5082041058,Bert J. Sakmann,False,109894.0,404.0,101.0
+553,Aung San Suu Kyi,1991,Peace,A5066532182,Aung San Suu Kyi,True,150.0,34.0,6.0
+707,Ronald H. Coase,1991,Economic Sciences,A5048382598,Ronald H. Coase,True,67664.0,182.0,76.0
+276,Richard R. Ernst,1991,Chemistry,A5103547741,Richard R. Ernst,True,57931.0,397.0,246.0
+141,Pierre-Gilles de Gennes,1991,Physics,A5113527785,Pierre Gilles de Gennes,False,93163.0,631.0,269.0
+669,Derek Walcott,1992,Literature,A5029384144,Derek Walcott,True,1601.0,112.0,38.0
+708,Gary S. Becker,1992,Economic Sciences,A5086017096,Gary Stanley Becker,False,164279.0,326.0,134.0
+277,Rudolph A. Marcus,1992,Chemistry,A5051289041,R. A. Marcus,False,57034.0,425.0,250.0
+142,Georges Charpak,1992,Physics,A5003649130,Georges Charpak,True,11441.0,714.0,279.0
+446,Edmond H. Fischer,1992,Physiology or Medicine,A5038922448,Edmond H. Fischer,True,26041.0,245.0,190.0
+554,Rigoberta Menchú Tum,1992,Peace,A5051412744,Rigoberta Menchú Tum,True,16.0,32.0,1.0
+447,Edwin G. Krebs,1992,Physiology or Medicine,A5110020206,Edwin G. Krebs,True,58083.0,369.0,289.0
+449,Phillip A. Sharp,1993,Physiology or Medicine,A5022945869,Phillip A. Sharp,True,137818.0,578.0,258.0
+143,Russell A. Hulse,1993,Physics,A5015145579,Russell A Hulse,False,7460.0,132.0,118.0
+710,Douglass C. North,1993,Economic Sciences,A5111418782,Douglass C. North,True,117878.0,377.0,164.0
+556,Frederik Willem de Klerk,1993,Peace,A5079060453,F. W. de Klerk,False,49.0,24.0,3.0
+709,Robert W. Fogel,1993,Economic Sciences,A5073039513,Robert W. Fogel,True,9623.0,246.0,98.0
+144,Joseph H. Taylor Jr.,1993,Physics,A5112769462,Joseph H. Taylor,False,22729.0,253.0,180.0
+448,Richard J. Roberts,1993,Physiology or Medicine,A5091034547,Richard John Roberts,False,43356.0,474.0,119.0
+279,Michael Smith,1993,Chemistry,A5101453839,Michael J. Smith,False,25577.0,297.0,166.0
+278,Kary B. Mullis,1993,Chemistry,A5073738482,Kary B. Mullis,True,52696.0,48.0,32.0
+670,Toni Morrison,1993,Literature,A5083034486,Toni Morrison,True,4271.0,154.0,28.0
+146,Clifford G. Shull,1994,Physics,A5058128161,C. G. Shull,False,7621.0,115.0,106.0
+145,Bertram N. Brockhouse,1994,Physics,A5039701235,B. N. Brockhouse,False,6633.0,91.0,83.0
+559,Yitzhak Rabin,1994,Peace,A5031413152,Yitzhak Rabin,True,8400.0,211.0,85.0
+450,Alfred G. Gilman,1994,Physiology or Medicine,A5054552947,Alfred G. Gilman,True,66796.0,271.0,167.0
+712,John F. Nash Jr.,1994,Economic Sciences,A5112787212,John Forbes Nash,False,32136.0,78.0,41.0
+557,Yasser Arafat,1994,Peace,A5082676108,Yasser Arafat Payne,False,,,
+713,Reinhard Selten,1994,Economic Sciences,A5005483577,Reinhard Selten,True,23133.0,306.0,122.0
+711,John C. Harsanyi,1994,Economic Sciences,A5110737716,John C. Harsanyi,True,27507.0,218.0,157.0
+671,Kenzaburo Oe,1994,Literature,A5071876088,Kenzaburō Ōe,False,343.0,92.0,34.0
+558,Shimon Peres,1994,Peace,A5064081662,Shimon Peres,True,266.0,55.0,9.0
+451,Martin Rodbell,1994,Physiology or Medicine,A5025375601,Martin Rodbell,True,23813.0,164.0,148.0
+280,George A. Olah,1994,Chemistry,A5071446330,George Andrew Olah,False,71042.0,1693.0,880.0
+453,Christiane Nüsslein-Volhard,1995,Physiology or Medicine,A5072765144,Christiane Nüsslein‐Volhard,False,55891.0,220.0,63.0
+672,Seamus Heaney,1995,Literature,A5006348128,Seamus Heaney,True,2797.0,218.0,88.0
+281,Paul J. Crutzen,1995,Chemistry,A5109231427,Paul J. Crutzen,True,127263.0,534.0,203.0
+148,Frederick Reines,1995,Physics,A5072325608,Frederick Reines,True,25165.0,393.0,348.0
+454,Eric F. Wieschaus,1995,Physiology or Medicine,A5083154783,Eric F. Wieschaus,True,35368.0,232.0,69.0
+560,Joseph Rotblat,1995,Peace,A5013750956,Joseph Rotblat,True,2442.0,267.0,184.0
+714,Robert E. Lucas Jr.,1995,Economic Sciences,A5108663808,Robert E. Lucas,False,94843.0,117.0,59.0
+282,Mario J. Molina,1995,Chemistry,A5103473790,Mario Jose Molina,False,40539.0,450.0,93.0
+452,Edward B. Lewis,1995,Physiology or Medicine,A5112790416,E. B. Lewis,False,10648.0,124.0,62.0
+147,Martin L. Perl,1995,Physics,A5110436516,M. L. Perl,False,49765.0,850.0,90.0
+283,F. Sherwood Rowland,1995,Chemistry,A5112419224,F. S. Rowland,False,23676.0,414.0,262.0
+563,José Ramos-Horta,1996,Peace,A5042775557,José Ramos‐Horta,False,266.0,43.0,3.0
+716,William Vickrey,1996,Economic Sciences,A5112061971,William S. Vickrey,False,14852.0,135.0,89.0
+151,Robert C. Richardson,1996,Physics,A5065382176,Robert C. Richardson,True,1544.0,109.0,0.0
+286,Richard E. Smalley,1996,Chemistry,A5015746014,R. E. Smalley,False,135949.0,450.0,199.0
+673,Wisława Szymborska,1996,Literature,A5057708242,Wisława Szymborska,True,194.0,115.0,17.0
+562,Carlos Filipe Ximenes Belo,1996,Peace,A5065626344,Carlos Filipe Ximenes Belo,True,31.0,14.0,0.0
+455,Peter C. Doherty,1996,Physiology or Medicine,A5074692390,Peter C. Doherty,True,48965.0,746.0,247.0
+284,Robert F. Curl Jr.,1996,Chemistry,A5050630131,Robert F. Curl,False,39026.0,427.0,267.0
+715,James A. Mirrlees,1996,Economic Sciences,A5086338495,James A. Mirrlees,True,16849.0,146.0,72.0
+285,Sir Harold W. Kroto,1996,Chemistry,A5050518847,Harold Walter Kroto,False,53173.0,539.0,277.0
+456,Rolf M. Zinkernagel,1996,Physiology or Medicine,A5113991567,Rolf M. Zinkernagel,True,72544.0,519.0,306.0
+150,Douglas D. Osheroff,1996,Physics,A5023092855,D. D. Osheroff,False,5429.0,131.0,77.0
+149,David M. Lee,1996,Physics,A5100423797,David M. Lee,True,9940.0,246.0,24.0
+152,Steven Chu,1997,Physics,A5001967033,Steven Chu,True,83649.0,506.0,130.0
+153,Claude Cohen-Tannoudji,1997,Physics,A5015209954,Claude N. Cohen-Tannoudji,False,23875.0,820.0,233.0
+718,Myron S. Scholes,1997,Economic Sciences,A5080649765,Myron S. Scholes,True,51792.0,85.0,48.0
+565,Jody Williams,1997,Peace,A5052187798,Jody Williams,True,287.0,33.0,8.0
+717,Robert C. Merton,1997,Economic Sciences,A5109857703,Robert C. Merton,True,84554.0,315.0,107.0
+288,John E. Walker,1997,Chemistry,A5007387177,John E. Walker,True,50643.0,452.0,169.0
+154,William D. Phillips,1997,Physics,A5082692852,William D. Phillips,True,26510.0,444.0,206.0
+289,Jens C. Skou,1997,Chemistry,A5110862710,Jens Chr. Skou,False,11925.0,98.0,86.0
+457,Stanley B. Prusiner,1997,Physiology or Medicine,A5066991343,Stanley B. Prusiner,True,109571.0,867.0,418.0
+674,Dario Fo,1997,Literature,A5025324875,Dario Fo,True,254.0,139.0,45.0
+287,Paul D. Boyer,1997,Chemistry,A5112866860,Paul David Boyer,False,22376.0,391.0,341.0
+290,Walter Kohn,1998,Chemistry,A5015070406,Walter Kohn,True,183571.0,236.0,203.0
+719,Amartya Sen,1998,Economic Sciences,A5101501222,Amartya Kumar Sen,False,141642.0,1436.0,534.0
+458,Robert F. Furchgott,1998,Physiology or Medicine,A5010310471,Robert F. Furchgott,True,32027.0,121.0,103.0
+460,Ferid Murad,1998,Physiology or Medicine,A5113484200,Ferid Murad,True,42221.0,449.0,273.0
+157,Daniel C. Tsui,1998,Physics,A5110862535,Daniel C. Tsui,True,35832.0,708.0,410.0
+291,John A. Pople,1998,Chemistry,A5038387078,John Anthony Pople,False,229216.0,500.0,454.0
+155,Robert B. Laughlin,1998,Physics,A5051731365,R. B. Laughlin,False,22870.0,179.0,94.0
+566,John Hume,1998,Peace,A5029673424,D. J. Hume,False,,,
+675,José Saramago,1998,Literature,A5072273438,José Saramago,True,1009.0,213.0,73.0
+156,Horst L. Störmer,1998,Physics,A5111474378,Horst L. Stormer,False,66755.0,328.0,189.0
+459,Louis J. Ignarro,1998,Physiology or Medicine,A5113501898,Louis Joseph Ignarro,False,40807.0,356.0,174.0
+567,David Trimble,1998,Peace,A5082472721,David W. Trimble,False,495.0,13.0,5.0
+720,Robert A. Mundell,1999,Economic Sciences,A5057193099,Robert Alexander Mundell,False,14847.0,191.0,100.0
+159,Martinus J.G. Veltman,1999,Physics,A5087850537,Martinus J. G. Veltman,False,19512.0,171.0,122.0
+158,Gerardus 't Hooft,1999,Physics,A5059474142,Gerard ’t Hooft,False,67704.0,610.0,228.0
+676,Günter Grass,1999,Literature,A5008323705,Günter Grass,True,704.0,250.0,169.0
+461,Günter Blobel,1999,Physiology or Medicine,A5081060821,Günter Blobel,True,75937.0,442.0,328.0
+292,Ahmed H. Zewail,1999,Chemistry,A5077807260,Ahmed H. Zewail,True,54568.0,777.0,426.0
+729,Alan J. Heeger,2000,Chemistry,A5087631107,Alan J. Heeger,True,218389.0,1396.0,898.0
+730,Alan G. MacDiarmid,2000,Chemistry,A5108238128,Alan Graham MacDiarmid,False,72287.0,611.0,526.0
+726,Zhores I. Alferov,2000,Physics,A5069623037,Жорес Иванович Алферов,False,1091.0,113.0,54.0
+722,Arvid Carlsson,2000,Physiology or Medicine,A5110564232,Arvid Carlsson,True,40302.0,538.0,465.0
+723,Paul Greengard,2000,Physiology or Medicine,A5052825834,Paul Greengard,True,151646.0,1150.0,732.0
+724,Eric R. Kandel,2000,Physiology or Medicine,A5034071817,Eric R. Kandel,True,136834.0,835.0,410.0
+733,Daniel L. McFadden,2000,Economic Sciences,A5014196604,Daniel L. McFadden,True,64502.0,383.0,163.0
+734,Gao Xingjian,2000,Literature,A5109961876,Xingjian Gao,False,,,
+732,James J. Heckman,2000,Economic Sciences,A5058726534,James J. Heckman,True,210770.0,1664.0,226.0
+727,Herbert Kroemer,2000,Physics,A5055558095,H. Kroemer,False,16028.0,362.0,315.0
+725,Kim Dae-jung,2000,Peace,A5030455706,Dae Jung Kim,False,,,
+728,Jack S. Kilby,2000,Physics,A5025589417,J. S. Kilby,False,721.0,20.0,12.0
+731,Hideki Shirakawa,2000,Chemistry,A5113680723,Hideki Shirakawa,True,26124.0,367.0,289.0
+745,A. Michael Spence,2001,Economic Sciences,A5112600814,A. Michael Spence,True,8643.0,42.0,29.0
+739,Wolfgang Ketterle,2001,Physics,A5040820196,Wolfgang Ketterle,True,63219.0,575.0,144.0
+742,Ryoji Noyori,2001,Chemistry,A5054350731,Ryōji Noyori,False,72325.0,547.0,424.0
+744,George A. Akerlof,2001,Economic Sciences,A5081873388,George A. Akerlof,True,78781.0,200.0,88.0
+738,Eric A. Cornell,2001,Physics,A5004950660,Eric Cornell,False,38525.0,377.0,115.0
+735,Leland H. Hartwell,2001,Physiology or Medicine,A5112821745,Leland H. Hartwell,True,39398.0,124.0,113.0
+746,Joseph E. Stiglitz,2001,Economic Sciences,A5074218217,Joseph Eugène Stiglitz,False,207252.0,2101.0,570.0
+743,K. Barry Sharpless,2001,Chemistry,A5077401880,Karl Barry Sharpless,False,121696.0,578.0,285.0
+736,Tim Hunt,2001,Physiology or Medicine,A5046551180,Tim Hunt,True,27074.0,228.0,164.0
+741,William S. Knowles,2001,Chemistry,A5048820883,William S. Knowles,True,6979.0,38.0,30.0
+740,Carl E. Wieman,2001,Physics,A5006656464,Carl Wieman,False,55991.0,740.0,225.0
+761,Imre Kertész,2002,Literature,A5045241647,Imre Kertész,True,316.0,94.0,27.0
+750,Sydney Brenner,2002,Physiology or Medicine,A5111910776,Sydney Brenner,True,73259.0,616.0,396.0
+760,Vernon L. Smith,2002,Economic Sciences,A5084218206,Vernon L. S. Smith,False,23012.0,447.0,193.0
+759,Daniel Kahneman,2002,Economic Sciences,A5111995000,Daniel J. Kahneman,False,384419.0,356.0,196.0
+754,Masatoshi Koshiba,2002,Physics,A5107839752,Masatoshi Koshiba,True,42533.0,289.0,197.0
+757,Koichi Tanaka,2002,Chemistry,A5009335876,Koichi Tanaka,True,21033.0,515.0,246.0
+758,Kurt Wüthrich,2002,Chemistry,A5000254356,Kurt Wüthrich,True,115277.0,1433.0,715.0
+755,Riccardo Giacconi,2002,Physics,A5090764693,R. Giacconi,False,18143.0,440.0,362.0
+753,Raymond Davis Jr.,2002,Physics,A5109188168,Raymond E. Davis,False,,,
+756,John B. Fenn,2002,Chemistry,A5041577693,John B. Fenn,True,25708.0,141.0,129.0
+752,John E. Sulston,2002,Physiology or Medicine,A5018043809,John Sulston,False,57794.0,121.0,80.0
+751,H. Robert Horvitz,2002,Physiology or Medicine,A5075093223,Howard Robert Horvitz,False,92418.0,372.0,192.0
+767,Vitaly Lazarevich Ginzburg,2003,Physics,A5107701637,Vitaly Lazarevich Ginzburg,True,6232.0,340.0,312.0
+764,Paul C. Lauterbur,2003,Physiology or Medicine,A5077010419,Paul C. Lauterbur,True,15386.0,170.0,135.0
+765,Sir Peter Mansfield,2003,Physiology or Medicine,A5053266229,Sir Peter Mansfield,True,223.0,4.0,1.0
+768,Anthony J. Leggett,2003,Physics,A5112769527,Anthony J. Leggett,True,39283.0,243.0,159.0
+772,Clive W.J. Granger,2003,Economic Sciences,A5105834520,Clive W. J. Granger,False,156117.0,474.0,360.0
+769,Peter Agre,2003,Chemistry,A5017989879,Peter C. Agre,False,48319.0,278.0,195.0
+773,Shirin Ebadi,2003,Peace,A5053878206,Shirin Ebadi,True,184.0,43.0,7.0
+770,Roderick MacKinnon,2003,Chemistry,A5025045433,Roderick MacKinnon,True,62666.0,355.0,92.0
+771,Robert F. Engle III,2003,Economic Sciences,A5047040699,Robert F. Engle,False,160180.0,535.0,238.0
+763,John M. Coetzee,2003,Literature,A5108768723,John Maxwell Coetzee,False,3216.0,142.0,68.0
+782,Elfriede Jelinek,2004,Literature,A5008220925,Elfriede Jelinek,True,250.0,110.0,51.0
+776,David J. Gross,2004,Physics,A5101843635,David J. Gross,True,52001.0,329.0,216.0
+779,Aaron Ciechanover,2004,Chemistry,A5087180436,Aaron J. Ciechanover,False,76201.0,438.0,155.0
+783,Wangari Muta Maathai,2004,Peace,A5032948333,Wangari Maathai,False,923.0,96.0,32.0
+780,Avram Hershko,2004,Chemistry,A5035630459,Avram Hershko,True,34665.0,137.0,92.0
+786,Finn E. Kydland,2004,Economic Sciences,A5044158066,Finn E. Kydland,True,27007.0,194.0,97.0
+778,Frank Wilczek,2004,Physics,A5091196459,Frank A. Wilczek,False,98211.0,729.0,406.0
+787,Edward C. Prescott,2004,Economic Sciences,A5071001706,Edward C. Prescott,True,63705.0,244.0,153.0
+777,H. David Politzer,2004,Physics,A5032993578,H. David Politzer,True,18036.0,96.0,85.0
+781,Irwin Rose,2004,Chemistry,A5012477217,Irwin Rose Alencar de Menezes,False,,,
+775,Linda B. Buck,2004,Physiology or Medicine,A5041469934,Linda B. Buck,True,22468.0,86.0,50.0
+774,Richard Axel,2004,Physiology or Medicine,A5023563090,Richard Axel,True,60323.0,257.0,176.0
+796,Richard R. Schrock,2005,Chemistry,A5079660000,Richard R. Schrock,True,68385.0,1176.0,527.0
+792,John L. Hall,2005,Physics,A5009444030,J. L. Hall,False,28579.0,429.0,369.0
+799,Robert J. Aumann,2005,Economic Sciences,A5007700318,Robert J. Aumann,True,28241.0,239.0,128.0
+801,Harold Pinter,2005,Literature,A5074364899,Harold Pinter,True,407.0,162.0,131.0
+791,Roy J. Glauber,2005,Physics,A5049446469,Roy J. Glauber,True,32304.0,203.0,111.0
+790,J. Robin Warren,2005,Physiology or Medicine,A5061658933,Robin Warren,False,25.0,6.0,0.0
+795,Robert H. Grubbs,2005,Chemistry,A5078597191,Robert Howard Grubbs,False,117530.0,1160.0,534.0
+793,Theodor W. Hänsch,2005,Physics,A5027139918,Theodor W. Hänsch,True,85984.0,1052.0,519.0
+800,Thomas C. Schelling,2005,Economic Sciences,A5109910346,Thomas C. Schelling,True,28840.0,269.0,178.0
+794,Yves Chauvin,2005,Chemistry,A5106409475,Yves Chauvin,True,7298.0,119.0,93.0
+798,Mohamed ElBaradei,2005,Peace,A5019819692,Mohamed M. ElBaradei,False,464.0,56.0,26.0
+789,Barry J. Marshall,2005,Physiology or Medicine,A5058569055,Barry James Marshall,False,22064.0,335.0,165.0
+808,Orhan Pamuk,2006,Literature,A5091123405,Orhan Pamuk,True,631.0,107.0,54.0
+806,Roger D. Kornberg,2006,Chemistry,A5049465163,Roger D. Kornberg,True,57231.0,428.0,236.0
+805,George F. Smoot,2006,Physics,A5106522067,George F. Smoot,True,101537.0,882.0,521.0
+802,Andrew Z. Fire,2006,Physiology or Medicine,A5057231025,Andrew Z. Fire,True,62127.0,332.0,91.0
+804,John C. Mather,2006,Physics,A5103986577,John C. Mather,True,36205.0,397.0,285.0
+803,Craig C. Mello,2006,Physiology or Medicine,A5029315886,Craig C. Mello,True,49371.0,142.0,48.0
+807,Edmund S. Phelps,2006,Economic Sciences,A5114040311,Edmund Stopher Phelps,False,22639.0,463.0,282.0
+809,Muhammad Yunus,2006,Peace,A5103829972,Muhammad B. Yunus,False,23815.0,85.0,66.0
+822,Roger B. Myerson,2007,Economic Sciences,A5065795188,Roger B. Myerson,True,31583.0,185.0,110.0
+811,Mario R. Capecchi,2007,Physiology or Medicine,A5065080973,Mario R. Capecchi,True,45882.0,404.0,158.0
+817,Doris Lessing,2007,Literature,A5006525307,Doris May Lessing,False,950.0,188.0,163.0
+821,Eric S. Maskin,2007,Economic Sciences,A5110532426,Eric S. Maskin,True,32113.0,294.0,180.0
+820,Leonid Hurwicz,2007,Economic Sciences,A5014445268,Leonid Hurwicz,True,5145.0,136.0,108.0
+816,Gerhard Ertl,2007,Chemistry,A5010170160,G. Ertl,False,70375.0,815.0,736.0
+814,Albert Fert,2007,Physics,A5055262951,Albert Fert,True,81145.0,641.0,356.0
+812,Sir Martin J. Evans,2007,Physiology or Medicine,A5103273153,Martin John Evans,False,27113.0,150.0,123.0
+815,Peter Grünberg,2007,Physics,A5029618808,P. Grünberg,False,15484.0,192.0,163.0
+813,Oliver Smithies,2007,Physiology or Medicine,A5070335657,Oliver Smithies,True,74672.0,381.0,302.0
+829,Osamu Shimomura,2008,Chemistry,A5085164052,Osamu Shimomura,True,13579.0,226.0,168.0
+824,Françoise Barré-Sinoussi,2008,Physiology or Medicine,A5107827488,Françoise Barré‐Sinoussi,False,33065.0,447.0,275.0
+827,Makoto Kobayashi,2008,Physics,A5001727973,Makoto Kobayashi,True,15520.0,332.0,189.0
+833,Martti Ahtisaari,2008,Peace,A5038997916,Martti Ahtisaari,True,65.0,21.0,7.0
+834,Paul Krugman,2008,Economic Sciences,A5032113724,Paúl Krugman,False,115124.0,863.0,465.0
+823,Harald zur Hausen,2008,Physiology or Medicine,A5076220155,Harald zur Hausen,True,48687.0,517.0,441.0
+832,Jean-Marie Gustave Le Clézio,2008,Literature,A5018901670,Le Clézio,False,283.0,27.0,18.0
+831,Roger Y. Tsien,2008,Chemistry,A5109193097,Roger Y. Tsien,True,162172.0,460.0,283.0
+825,Luc Montagnier,2008,Physiology or Medicine,A5016871448,Luc Montagnier,True,41332.0,469.0,407.0
+828,Toshihide Maskawa,2008,Physics,A5071580792,Toshihide Maskawa,True,14512.0,93.0,32.0
+830,Martin Chalfie,2008,Chemistry,A5074638214,Martin Chalfie,True,27852.0,177.0,87.0
+826,Yoichiro Nambu,2008,Physics,A5053860646,Y. Nambu,False,25349.0,203.0,178.0
+841,Venkatraman Ramakrishnan,2009,Chemistry,A5086176987,Venki Ramakrishnan,False,34617.0,484.0,198.0
+842,Thomas A. Steitz,2009,Chemistry,A5005980770,Thomas A. Steitz,True,66571.0,751.0,406.0
+836,Carol W. Greider,2009,Physiology or Medicine,A5041730448,Carol W. Greider,True,50027.0,157.0,103.0
+837,Jack W. Szostak,2009,Physiology or Medicine,A5023274897,Jack W. Szostak,True,65921.0,603.0,220.0
+843,Ada E. Yonath,2009,Chemistry,A5016847667,Ada Yonath,False,14222.0,341.0,209.0
+847,Oliver E. Williamson,2009,Economic Sciences,A5073888216,Oliver E. Williamson,True,127026.0,326.0,244.0
+839,Willard S. Boyle,2009,Physics,A5078466641,Willard S. Boyle,True,29.0,5.0,5.0
+840,George E. Smith,2009,Physics,A5048212308,George Smith,False,13453.0,619.0,362.0
+844,Herta Müller,2009,Literature,A5077347977,Marina E. H. Müller,False,,,
+846,Elinor Ostrom,2009,Economic Sciences,A5003087402,Elinor Ostrom,True,186104.0,745.0,367.0
+835,Elizabeth H. Blackburn,2009,Physiology or Medicine,A5064437582,Elizabeth Helen Blackburn,False,68281.0,457.0,229.0
+856,Peter A. Diamond,2010,Economic Sciences,A5003684208,Peter A. Diamond,True,31781.0,410.0,277.0
+848,Robert G. Edwards,2010,Physiology or Medicine,A5076630534,Robert G. Edwards,True,17219.0,362.0,205.0
+851,Richard F. Heck,2010,Chemistry,A5113728961,Richard F. Heck,True,19082.0,138.0,134.0
+855,Liu Xiaobo,2010,Peace,A5100664479,Xiaobo Liu,False,,,
+857,Dale T. Mortensen,2010,Economic Sciences,A5013217678,Dale T. Mortensen,True,20498.0,187.0,113.0
+853,Akira Suzuki,2010,Chemistry,A5006300612,Akira Suzuki,True,40864.0,1252.0,852.0
+850,Konstantin Novoselov,2010,Physics,A5072248970,Kostya S. Novoselov,False,392741.0,903.0,136.0
+849,Andre Geim,2010,Physics,A5058357018,Andre K. Geim,False,382915.0,554.0,232.0
+854,Mario Vargas Llosa,2010,Literature,A5072199998,Mario Vargas Llosa,True,1610.0,460.0,377.0
+852,Ei-ichi Negishi,2010,Chemistry,A5049086283,Ei‐ichi Negishi,False,29533.0,503.0,463.0
+858,Christopher A. Pissarides,2010,Economic Sciences,A5003364674,Christopher A. Pissarides,True,28131.0,370.0,224.0
+869,Ellen Johnson Sirleaf,2011,Peace,A5022306174,Ellen Johnson Sirleaf,True,692.0,30.0,11.0
+863,Ralph M. Steinman,2011,Physiology or Medicine,A5113434905,Ralph M. Steinman,True,140647.0,521.0,454.0
+862,Jules A. Hoffmann,2011,Physiology or Medicine,A5103182486,Jules A. Hoffmann,True,55064.0,290.0,238.0
+870,Leymah Gbowee,2011,Peace,A5008005735,Leymah Gbowee,True,409.0,17.0,2.0
+866,Adam G. Riess,2011,Physics,A5017158718,Adam G. Riess,True,127792.0,700.0,353.0
+864,Saul Perlmutter,2011,Physics,A5030135192,S. Perlmutter,False,69427.0,941.0,521.0
+872,Thomas J. Sargent,2011,Economic Sciences,A5002088217,Thomas J. Sargent,True,44710.0,818.0,392.0
+865,Brian P. Schmidt,2011,Physics,A5023063594,Brian P. Schmidt,True,59602.0,505.0,280.0
+861,Bruce A. Beutler,2011,Physiology or Medicine,A5059140393,Bruce Beutler,False,92326.0,572.0,361.0
+873,Christopher A. Sims,2011,Economic Sciences,A5003198220,Christopher A. Sims,True,58272.0,280.0,177.0
+868,Tomas Tranströmer,2011,Literature,A5052233450,Tomas Tranströmer,True,154.0,61.0,38.0
+871,Tawakkol Karman,2011,Peace,A5055048058,Tawakkol Karman,True,11.0,12.0,0.0
+867,Dan Shechtman,2011,Chemistry,A5112641125,Dan Shechtman,True,1999.0,68.0,31.0
+875,Shinya Yamanaka,2012,Physiology or Medicine,A5081862387,Shinya Yamanaka,True,125714.0,413.0,233.0
+876,Serge Haroche,2012,Physics,A5108398851,S. Haroche,False,39306.0,510.0,331.0
+882,Alvin E. Roth,2012,Economic Sciences,A5075977298,Alvin E. Roth,True,47996.0,592.0,295.0
+883,Lloyd S. Shapley,2012,Economic Sciences,A5016437768,Lloyd S. Shapley,True,44157.0,204.0,178.0
+874,Sir John B. Gurdon,2012,Physiology or Medicine,A5059632675,John Bertrand Gurdon,False,30054.0,401.0,329.0
+880,Mo Yan,2012,Literature,A5101024576,Yan Mo,False,,,
+879,Brian K. Kobilka,2012,Chemistry,A5079682203,Brian K. Kobilka,True,89943.0,581.0,263.0
+877,David J. Wineland,2012,Physics,A5001536933,David J. Wineland,True,49950.0,453.0,362.0
+878,Robert J. Lefkowitz,2012,Chemistry,A5080672788,Robert J. Lefkowitz,True,180313.0,1007.0,856.0
+886,Thomas C. Südhof,2013,Physiology or Medicine,A5111931611,Thomas Christian Südhof,False,163820.0,849.0,538.0
+889,Martin Karplus,2013,Chemistry,A5076499540,Martin Karplus,True,172953.0,972.0,883.0
+891,Arieh Warshel,2013,Chemistry,A5088665303,Arieh Warshel,True,66384.0,577.0,438.0
+890,Michael Levitt,2013,Chemistry,A5019080704,Michael Levitt,True,38620.0,382.0,230.0
+884,James E. Rothman,2013,Physiology or Medicine,A5107942278,James Edward Rothman,False,48515.0,219.0,153.0
+894,Eugene F. Fama,2013,Economic Sciences,A5091820687,Eugene F. Fama,True,302324.0,213.0,147.0
+887,François Englert,2013,Physics,A5109059719,François Englert,True,10851.0,159.0,125.0
+892,Alice Munro,2013,Literature,A5001505553,Alice Munro,True,518.0,90.0,65.0
+885,Randy W. Schekman,2013,Physiology or Medicine,A5016859611,Randy W. Schekman,True,61005.0,453.0,325.0
+895,Lars Peter Hansen,2013,Economic Sciences,A5071003992,Lars Peter Hansen,True,47885.0,384.0,227.0
+896,Robert J. Shiller,2013,Economic Sciences,A5051645674,Robert J. Shiller,True,61745.0,462.0,353.0
+941,Rainer Weiss,2017,Physics,A5104507258,R. Weiss,False,33411.0,206.0,79.0
+946,Richard Henderson,2017,Chemistry,A5073357045,Richard A. Henderson,False,36670.0,454.0,399.0
+943,Kip S. Thorne,2017,Physics,A5107924638,Kip S. Thorne,True,71643.0,181.0,178.0
+947,Kazuo Ishiguro,2017,Literature,A5031589186,Kazuo Ishiguro,True,1253.0,85.0,80.0
+945,Joachim Frank,2017,Chemistry,A5042892654,Joachim Frank,True,47279.0,902.0,623.0
+968,William D. Nordhaus,2018,Economic Sciences,A5040379196,William D. Nordhaus,True,52349.0,410.0,366.0
+961,Gérard Mourou,2018,Physics,A5057252770,Gerard A. Mourou,False,45549.0,921.0,839.0
+979,Olga Tokarczuk,2018,Literature,A5085285435,Olga Tokarczuk,True,482.0,75.0,20.0
+958,James P. Allison,2018,Physiology or Medicine,A5047117233,James Patrick Allison,False,132300.0,948.0,474.0
+964,George P. Smith,2018,Chemistry,A5013184354,George Davey Smith,False,,,
+966,Denis Mukwege,2018,Peace,A5025801729,Denis Mukengere Mukwege,False,1943.0,106.0,32.0
+959,Tasuku Honjo,2018,Physiology or Medicine,A5019039647,Tasuku Honjo,True,106701.0,690.0,619.0
+960,Arthur Ashkin,2018,Physics,A5045721355,Arthur Ashkin,True,40610.0,139.0,136.0
+969,Paul M. Romer,2018,Economic Sciences,A5048969969,Paul Michael Romer,False,84946.0,129.0,102.0
+963,Frances H. Arnold,2018,Chemistry,A5043841592,Frances H. Arnold,True,80552.0,859.0,684.0
+965,Sir Gregory P. Winter,2018,Chemistry,A5113550627,Greg P. Winter,False,42453.0,259.0,231.0
+962,Donna Strickland,2018,Physics,A5019063503,Donna T. Strickland,False,10555.0,114.0,92.0
+978,Akira Yoshino,2019,Chemistry,A5103185273,Akira Yoshino,True,3021.0,119.0,109.0
+980,Peter Handke,2019,Literature,A5028294361,Peter Handke,True,363.0,280.0,252.0
+973,James Peebles,2019,Physics,A5069474685,P. J. E. Peebles,False,50922.0,440.0,358.0
+984,Michael Kremer,2019,Economic Sciences,A5035113852,Michael R. Kremer,False,40214.0,608.0,331.0
+975,Didier Queloz,2019,Physics,A5023914308,Didier P. Queloz,False,69568.0,1575.0,824.0
+977,M. Stanley Whittingham,2019,Chemistry,A5023061999,M. Stanley Whittingham,True,49646.0,566.0,476.0
+983,Esther Duflo,2019,Economic Sciences,A5015565298,Esther Duflo,True,96134.0,665.0,359.0
+972,Gregg L. Semenza,2019,Physiology or Medicine,A5051276665,Gregg L. Semenza,True,184237.0,708.0,498.0
+974,Michel Mayor,2019,Physics,A5006919346,Michel Mayor,True,72734.0,1459.0,1022.0
+982,Abhijit Banerjee,2019,Economic Sciences,A5048028100,Abhijit Banerjee,True,66792.0,567.0,319.0
+970,William G. Kaelin Jr,2019,Physiology or Medicine,A5088456751,William G. Kaelin,False,80747.0,485.0,333.0
+976,John B. Goodenough,2019,Chemistry,A5088016695,John Bannister Goodenough,False,184985.0,1287.0,1177.0
+996,Robert B. Wilson,2020,Economic Sciences,A5103241693,Robert B Wilson,False,21787.0,263.0,209.0
+989,Reinhard Genzel,2020,Physics,A5032049136,R. Genzel,False,100418.0,1624.0,1214.0
+993,Louise Glück,2020,Literature,A5055596471,Louise Glück,True,212.0,63.0,53.0
+990,Andrea Ghez,2020,Physics,A5077199483,A. M. Ghez,False,22298.0,532.0,423.0
+986,Michael Houghton,2020,Physiology or Medicine,A5090612228,Michael Houghton,True,47313.0,312.0,290.0
+995,Paul R. Milgrom,2020,Economic Sciences,A5054280613,Paul Milgrom,False,78350.0,287.0,207.0
+991,Emmanuelle Charpentier,2020,Chemistry,A5074743574,Emmanuelle Charpentier,True,55219.0,138.0,108.0
+987,Charles M. Rice,2020,Physiology or Medicine,A5019683467,Charles M. Rice,True,117749.0,703.0,537.0
+985,Harvey J. Alter,2020,Physiology or Medicine,A5105717171,Harvey J. Alter,True,35655.0,336.0,313.0
+992,Jennifer A. Doudna,2020,Chemistry,A5067184382,Jennifer A. Doudna,True,134494.0,735.0,475.0
+988,Roger Penrose,2020,Physics,A5014894861,Roger Penrose,True,58553.0,413.0,376.0
+998,Ardem Patapoutian,2021,Physiology or Medicine,A5066449841,Ardem Patapoutian,True,51811.0,183.0,138.0
+1004,Abdulrazak Gurnah,2021,Literature,A5050494371,Abdulrazak Gurnah,True,566.0,73.0,43.0
+1000,Klaus Hasselmann,2021,Physics,A5112219120,Klaus Hasselmann,True,29914.0,263.0,261.0
+1008,Joshua D. Angrist,2021,Economic Sciences,A5109581806,Joshua D. Angrist,True,81409.0,483.0,299.0
+1009,Guido W. Imbens,2021,Economic Sciences,A5052726702,Guido W. Imbens,True,106254.0,467.0,300.0
+1001,Giorgio Parisi,2021,Physics,A5052777339,Giorgio Parisi,True,87479.0,1342.0,1064.0
+999,Syukuro Manabe,2021,Physics,A5045338372,Syukuro Manabe,True,30233.0,168.0,158.0
+997,David Julius,2021,Physiology or Medicine,A5014886042,David J. Julius,False,81799.0,268.0,200.0
+1003,David W.C. MacMillan,2021,Chemistry,A5025805979,David W. C. MacMillan,False,89026.0,398.0,299.0
+1007,David Card,2021,Economic Sciences,A5090324651,David Card,True,73813.0,504.0,435.0
+1005,Maria Ressa,2021,Peace,A5045432687,Maria Ressa,True,140.0,4.0,2.0
+1002,Benjamin List,2021,Chemistry,A5040055598,Benjamin List,True,52121.0,1848.0,1514.0
+1018,Ales Bialiatski ,2022,Peace,A5120670746,Ales Bialiatski,True,0.0,2.0,0.0
+1016,Morten Meldal,2022,Chemistry,A5008925360,Morten Meldal,True,27637.0,403.0,382.0
+1012,Alain Aspect,2022,Physics,A5046427077,Alain Aspect,True,34417.0,677.0,627.0
+1017,Annie Ernaux,2022,Literature,A5052328190,Annie Ernaux,True,989.0,73.0,61.0
+1022,Douglas W. Diamond,2022,Economic Sciences,A5007338517,Douglas W. Diamond,True,51671.0,103.0,75.0
+1011,Svante Pääbo,2022,Physiology or Medicine,A5012216367,Svante Pääbo,True,115354.0,517.0,448.0
+1021,Ben S. Bernanke,2022,Economic Sciences,A5054650430,Ben Bernanke,False,81472.0,817.0,699.0
+1014,Anton Zeilinger,2022,Physics,A5001105113,Anton Zeilinger,True,102598.0,740.0,665.0
+1015,Carolyn R. Bertozzi,2022,Chemistry,A5088409133,Carolyn Ruth Bertozzi,False,98348.0,896.0,761.0
+1023,Philip H. Dybvig,2022,Economic Sciences,A5022665670,Philip H. Dybvig,True,17676.0,115.0,84.0
+1013,John F. Clauser,2022,Physics,A5084511570,John F. Clauser,True,18698.0,97.0,95.0
+1034,Claudia Goldin,2023,Economic Sciences,A5000387389,Claudia Dale Goldin,False,36167.0,346.0,315.0
+1028,Anne L’Huillier,2023,Physics,A5087194862,Anne L’Huillier,True,32412.0,490.0,418.0
+1033,Narges Mohammadi,2023,Peace,A5102375044,Narges Mohammadi,True,1227.0,72.0,54.0
+1032,Jon Fosse,2023,Literature,A5023568771,Jon Fosse,True,13.0,20.0,16.0
+1029,Moungi G. Bawendi,2023,Chemistry,A5108389294,Moungi G. Bawendi,True,146223.0,704.0,618.0
+1027,Ferenc Krausz,2023,Physics,A5049801219,Ferenc Krausz,True,75002.0,971.0,930.0
+1026,Pierre Agostini,2023,Physics,A5054821424,Pierre Agostini,True,22021.0,321.0,295.0
+1030,Louis E. Brus,2023,Chemistry,A5012651049,Louis E. Brus,True,77291.0,385.0,375.0
+1024,Katalin Karikó,2023,Physiology or Medicine,A5030598859,Katalin Karikó,True,28885.0,153.0,140.0
+1031,Aleksey Yekimov ,2023,Chemistry,A5079006741,Aleksey Yekimov,True,11.0,1.0,1.0
+1025,Drew Weissman,2023,Physiology or Medicine,A5068253145,Drew Weissman,True,49330.0,400.0,243.0
+1037,John J. Hopfield,2024,Physics,A5001584643,J. J. Hopfield,False,76282.0,285.0,277.0
+1041,John Jumper,2024,Chemistry,A5059179935,John Jumper,True,106842.0,53.0,49.0
+1036,Gary Ruvkun,2024,Physiology or Medicine,A5066998461,Gary Ruvkun,True,64794.0,284.0,258.0
+1042,Han Kang,2024,Literature,A5113581170,Han K. Kang,False,8385.0,143.0,141.0
+1046,James A. Robinson,2024,Economic Sciences,A5014156593,James A. Robinson,True,73798.0,366.0,339.0
+1038,Geoffrey Hinton,2024,Physics,A5108093963,Geoffrey E. Hinton,False,694918.0,516.0,395.0
+1035,Victor Ambros,2024,Physiology or Medicine,A5067882558,Victor Ambros,True,61429.0,200.0,134.0
+1040,Demis Hassabis,2024,Chemistry,A5005349213,Demis Hassabis,True,303349.0,169.0,144.0
+1044,Daron Acemoglu,2024,Economic Sciences,A5012301204,Daron Acemoğlu,False,199657.0,1292.0,843.0
+1039,David Baker,2024,Chemistry,A5053192926,David A. Baker,False,157053.0,2352.0,1852.0
+1055,Omar M. Yaghi,2025,Chemistry,A5044268160,Omar M. Yaghi,True,274844.0,1051.0,1007.0
+1054,Richard Robson,2025,Chemistry,A5086734482,Richard Robson,True,21385.0,615.0,615.0
+1050,John Clarke,2025,Physics,A5010797318,John Clarke,True,39084.0,602.0,581.0
+1059,Philippe Aghion,2025,Economic Sciences,A5084984675,Philippe Aghion,True,97874.0,751.0,626.0
+1056,László Krasznahorkai,2025,Literature,A5085017596,László Krasznahorkai,True,21.0,44.0,30.0
+1060,Peter Howitt,2025,Economic Sciences,A5053865318,Peter W. Howitt,False,39568.0,260.0,205.0
+1052,John M. Martinis,2025,Physics,A5043106778,John M. Martinis,True,71747.0,604.0,580.0
+1058,Joel Mokyr,2025,Economic Sciences,A5110900731,Joel Mokyr,True,11780.0,389.0,377.0
+1049,Shimon Sakaguchi,2025,Physiology or Medicine,A5025764166,Shimon Sakaguchi,True,112127.0,589.0,516.0
+1047,Mary E. Brunkow,2025,Physiology or Medicine,A5072638080,Mary E. Brunkow,True,14555.0,43.0,38.0
+1053,Susumu Kitagawa,2025,Chemistry,A5028281315,Susumu Kitagawa,True,108093.0,1431.0,1394.0
+1048,Frederick J. Ramsdell,2025,Physiology or Medicine,A5108393528,F J Ramsdell,False,1829.0,8.0,7.0
+1051,Michel H. Devoret,2025,Physics,A5089631322,Michel Devoret,False,73208.0,619.0,582.0
+1067,Anne Carson,2026,Literature,A5043021076,Carolee Anne Carson,False,,,
+1066,Kenso Soai,2026,Chemistry,A5058976206,Kenso Soai,True,17108.0,359.0,346.0
+1061,Karl Deisseroth,2026,Physiology or Medicine,A5014360828,Karl A. Deisseroth,False,149488.0,701.0,615.0
+1065,Henri B. Kagan,2026,Chemistry,A5049578590,Henri Boris Kagan,False,26856.0,307.0,300.0
+1063,Georg Nagel,2026,Physiology or Medicine,A5003921354,Georg Nagel,True,21115.0,149.0,119.0
+1062,Peter Hegemann,2026,Physiology or Medicine,A5032787107,Peter Hegemann,True,33923.0,394.0,373.0
+1069,Robert E. Hall,2026,Economic Sciences,A5086784344,Robert Ernest Hall,False,72217.0,496.0,425.0
+1064,Francis Halzen,2026,Physics,A5023747159,Francis L. Halzen,False,54897.0,1261.0,1253.0
+1070,Michael Woodford,2026,Economic Sciences,A5072791098,Michael R. Woodford,False,45416.0,389.0,383.0
+571,Christian Matthias Theodor Mommsen,1902,Literature,,,False,,,
+161,Hermann Emil Fischer,1902,Chemistry,,,False,,,
+465,Charles Albert Gobat,1902,Peace,,,False,,,
+572,Bjørnstjerne Martinus Bjørnson,1903,Literature,,,False,,,
+466,William Randal Cremer,1903,Peace,,,False,,,
+6,"Marie Curie, née Skłodowska",1903,Physics,,,False,,,
+8,Lord Rayleigh (John William Strutt),1904,Physics,,,False,,,
+164,Johann Friedrich Wilhelm Adolf von Baeyer,1905,Chemistry,,,False,,,
+9,Philipp Eduard Anton von Lenard,1905,Physics,,,False,,,
+468,"Baroness Bertha Sophie Felicita von Suttner, née Countess Kinsky von Chinic und Tettau",1905,Peace,,,False,,,
+470,Theodore Roosevelt Jr.,1906,Peace,,,False,,,
+473,Klas Pontus Arnoldson,1908,Peace,,,False,,,
+301,Ilya Ilyich Mechnikov,1908,Physiology or Medicine,,,False,,,
+14,Karl Ferdinand Braun,1909,Physics,,,False,,,
+476,"Paul Henri Benjamin Balluet d'Estournelles de Constant, Baron de Constant de Rebecque",1909,Peace,,,False,,,
+581,Count Maurice (Mooris) Polidore Marie Bernhard Maeterlinck,1911,Literature,,,False,,,
+17,Nils Gustaf Dalén,1912,Physics,,,False,,,
+582,Gerhart Johann Robert Hauptmann,1912,Literature,,,False,,,
+586,Karl Adolph Gjellerup,1917,Literature,,,False,,,
+23,Max Karl Ernst Ludwig Planck,1918,Physics,,,False,,,
+588,Carl Friedrich Georg Spitteler,1919,Literature,,,False,,,
+589,Knut Pedersen Hamsun,1920,Literature,,,False,,,
+485,Karl Hjalmar Branting,1921,Peace,,,False,,,
+312,Otto Fritz Meyerhof,1922,Physiology or Medicine,,,False,,,
+31,Gustav Ludwig Hertz,1925,Physics,,,False,,,
+316,Johannes Andreas Grib Fibiger,1926,Physiology or Medicine,,,False,,,
+184,Heinrich Otto Wieland,1927,Chemistry,,,False,,,
+318,Charles Jules Henri Nicolle,1928,Physiology or Medicine,,,False,,,
+185,Adolf Otto Reinhold Windaus,1928,Chemistry,,,False,,,
+36,Prince Louis-Victor Pierre Raymond de Broglie,1929,Physics,,,False,,,
+319,Christiaan Eijkman,1929,Physiology or Medicine,,,False,,,
+495,Lars Olof Jonathan (Nathan) Söderblom,1930,Peace,,,False,,,
+498,Sir Norman Angell (Ralph Lane),1933,Peace,,,False,,,
+606,Ivan Alekseyevich Bunin,1933,Literature,,,False,,,
+328,William Parry Murphy,1934,Physiology or Medicine,,,False,,,
+608,Eugene Gladstone O'Neill,1936,Literature,,,False,,,
+195,Petrus (Peter) Josephus Wilhelmus Debye,1936,Chemistry,,,False,,,
+332,Albert von Szent-Györgyi Nagyrápolt,1937,Physiology or Medicine,,,False,,,
+333,Corneille Jean François Heymans,1938,Physiology or Medicine,,,False,,,
+199,Adolf Friedrich Johann Butenandt,1939,Chemistry,,,False,,,
+335,Henrik Carl Peter Dam,1943,Physiology or Medicine,,,False,,,
+341,Sir Howard Walter Florey,1945,Physiology or Medicine,,,False,,,
+343,Carl Ferdinand Cori,1947,Physiology or Medicine,,,False,,,
+52,Sir Edward Victor Appleton,1947,Physics,,,False,,,
+344,"Gerty Theresa Cori, née Radnitz",1947,Physiology or Medicine,,,False,,,
+510,"John Boyd Orr, Baron Boyd-Orr of Brechin Mearn",1949,Peace,,,False,,,
+57,Ernest Thomas Sinton Walton,1951,Physics,,,False,,,
+56,Sir John Douglas Cockcroft,1951,Physics,,,False,,,
+624,Sir Winston Leonard Spencer Churchill,1953,Literature,,,False,,,
+625,Ernest Miller Hemingway,1954,Literature,,,False,,,
+358,Frederick Chapman Robbins,1954,Physiology or Medicine,,,False,,,
+359,Axel Hugo Theodor Theorell,1955,Physiology or Medicine,,,False,,,
+626,Halldór Kiljan Laxness,1955,Literature,,,False,,,
+360,André Frédéric Cournand,1956,Physiology or Medicine,,,False,,,
+221,Lord (Alexander R.) Todd,1957,Chemistry,,,False,,,
+69,Tsung-Dao (T.D.) Lee,1957,Physics,,,False,,,
+70,Pavel Alekseyevich Cherenkov,1958,Physics,,,False,,,
+71,Igor Yevgenyevich Tamm,1958,Physics,,,False,,,
+721,Il´ja Mikhailovich Frank,1958,Physics,,,False,,,
+519,Albert John Lutuli,1960,Peace,,,False,,,
+520,Dag Hjalmar Agne Carl Hammarskjöld,1961,Peace,,,False,,,
+79,Maria Goeppert Mayer,1963,Physics,A5011711444,Maria Goeppert Mayer,True,6990.0,36.0,24.0
+83,Aleksandr Mikhailovich Prokhorov,1964,Physics,,,False,,,
+82,Nicolay Gennadiyevich Basov,1964,Physics,,,False,,,
+394,Sir Bernard Katz,1970,Physiology or Medicine,,,False,,,
+92,Louis Eugène Félix Néel,1970,Physics,,,False,,,
+528,Norman Ernest Borlaug,1970,Peace,,,False,,,
+644,Aleksandr Isayevich Solzhenitsyn,1970,Literature,,,False,,,
+683,Wassily Wassilyevich Leontief,1973,Economic Sciences,,,False,,,
+534,Andrei Dmitrievich Sakharov,1975,Peace,,,False,,,
+408,Howard Martin Temin,1975,Physiology or Medicine,,,False,,,
+108,Sir Nevill Francis Mott,1977,Physics,,,False,,,
+250,Ilya Romanovich Prigogine,1977,Chemistry,,,False,,,
+538,Mohamed Anwar al-Sadat,1978,Peace,,,False,,,
+110,Pyotr Leonidovich Kapitsa,1978,Physics,,,False,,,
+119,Arthur Leonard Schawlow,1981,Physics,,,False,,,
+425,Sune K. Bergström,1982,Physiology or Medicine,,,False,,,
+430,Georges J.F. Köhler,1984,Physiology or Medicine,,,False,,,
+551,The 14th Dalai Lama (Tenzin Gyatso),1989,Peace,,,False,,,
+555,Nelson Rolihlahla Mandela,1993,Peace,,,False,,,
+747,Sir Vidiadhar Surajprasad Naipaul,2001,Literature,,,False,,,
+737,Sir Paul M. Nurse,2001,Physiology or Medicine,,,False,,,
+749,Kofi Atta Annan,2001,Peace,,,False,,,
+762,James Earl Carter,2002,Peace,,,False,,,
+766,Alexei Alexeyevich Abrikosov,2003,Physics,,,False,,,
+819,Albert Arnold (Al) Gore  Jr.,2007,Peace,,,False,,,
+845,Barack Hussein Obama,2009,Peace,,,False,,,
+838,Charles Kuen Kao,2009,Physics,,,False,,,
+888,Peter W. Higgs,2013,Physics,A5103709169,Peter W. Higgs,True,19648.0,22.0,19.0
+915,Jean Tirole,2014,Economic Sciences,A5110429533,Jean Tirole,True,135464.0,709.0,405.0
+903,John O'Keefe,2014,Physiology or Medicine,A5053583655,John M. O'Keefe,False,61258.0,182.0,132.0
+906,Isamu Akasaki,2014,Physics,A5081597179,Isamu Akasaki,True,35335.0,1089.0,803.0
+914,Malala Yousafzai,2014,Peace,A5004682711,Malala Yousafzai,True,106.0,17.0,9.0
+908,Shuji Nakamura,2014,Physics,A5030709847,Shuji Nakamura,True,78805.0,1042.0,642.0
+912,Patrick Modiano,2014,Literature,A5021278091,Patrick Modiano,True,514.0,127.0,58.0
+904,May-Britt Moser,2014,Physiology or Medicine,A5053497962,May‐Britt Moser,False,52600.0,163.0,101.0
+905,Edvard I. Moser,2014,Physiology or Medicine,A5086289649,Edvard Ingjald Moser,False,61588.0,522.0,408.0
+909,Eric Betzig,2014,Chemistry,A5048568518,Eric Betzig,True,44426.0,254.0,104.0
+913,Kailash Satyarthi,2014,Peace,A5025749684,Kailash Satyarthi,True,4.0,5.0,1.0
+910,Stefan W. Hell,2014,Chemistry,A5088219208,Stefan W. Hell,True,82714.0,722.0,473.0
+907,Hiroshi Amano,2014,Physics,A5048399593,Hiroshi Amano,True,42850.0,1299.0,768.0
+911,William E. Moerner,2014,Chemistry,A5068018832,W. E. Moerner,False,44932.0,696.0,498.0
+922,Paul Modrich,2015,Chemistry,A5060041272,Paul L. Modrich,False,33777.0,210.0,191.0
+919,Takaaki Kajita,2015,Physics,A5003388103,T. Kajita,False,69195.0,472.0,284.0
+921,Tomas Lindahl,2015,Chemistry,A5060285944,Tomas L. Lindahl,False,66040.0,495.0,428.0
+918,Tu Youyou,2015,Physiology or Medicine,A5010459426,Youyou Tu,False,3955.0,90.0,12.0
+920,Arthur B. McDonald,2015,Physics,A5003241485,A. B. McDonald,False,17959.0,188.0,161.0
+923,Aziz Sancar,2015,Chemistry,A5016678671,Aziz Sancar,True,61192.0,550.0,396.0
+924,Svetlana Alexievich,2015,Literature,A5010258042,Svetlana Aleksievich,False,474.0,34.0,19.0
+916,William C. Campbell,2015,Physiology or Medicine,A5018339760,William C. Campbell,True,7475.0,174.0,164.0
+917,Satoshi Ōmura,2015,Physiology or Medicine,A5045164227,Satoshi Ōmura,True,51464.0,1296.0,1106.0
+926,Angus Deaton,2015,Economic Sciences,A5036192906,Angus Deaton,True,86897.0,453.0,348.0
+931,Jean-Pierre Sauvage,2016,Chemistry,A5108401018,Jean‐Pierre Sauvage,False,39457.0,583.0,540.0
+930,J. Michael Kosterlitz,2016,Physics,A5057254153,John Michael Kosterlitz,False,4626.0,164.0,144.0
+935,Oliver Hart,2016,Economic Sciences,A5010150198,Oliver Hart,True,69134.0,305.0,185.0
+934,Juan Manuel Santos,2016,Peace,A5108525339,Juan M. Santos,False,5031.0,61.0,50.0
+936,Bengt Holmström,2016,Economic Sciences,A5003462830,Bengt Robert Holmström,False,58991.0,160.0,111.0
+937,Bob Dylan,2016,Literature,A5067513472,Bob Dylan,True,374.0,106.0,96.0
+928,David J. Thouless,2016,Physics,A5110124079,D. J. Thouless,False,49897.0,224.0,216.0
+933,Bernard L. Feringa,2016,Chemistry,A5098168098,Bernard Feringa,False,236.0,2.0,2.0
+927,Yoshinori Ohsumi,2016,Physiology or Medicine,A5056765809,Yoshinori Ohsumi,True,91228.0,371.0,316.0
+929,F. Duncan M. Haldane,2016,Physics,A5089213304,F. D. M. Haldane,False,49056.0,230.0,180.0
+932,Sir J. Fraser Stoddart,2016,Chemistry,,,False,,,
+940,Michael W. Young,2017,Physiology or Medicine,A5103089991,Michael W. Young,True,23029.0,143.0,115.0
+939,Michael Rosbash,2017,Physiology or Medicine,A5068402917,Michael Rosbash,True,51014.0,426.0,351.0
+942,Barry C. Barish,2017,Physics,A5040898326,Barry C. Barish,True,160679.0,1195.0,613.0
+938,Jeffrey C. Hall,2017,Physiology or Medicine,A5111697256,Jeffrey C. Hall,True,27767.0,167.0,165.0
+944,Jacques Dubochet,2017,Chemistry,A5008622925,Jacques Dubochet,True,20038.0,188.0,183.0
+949,Richard H. Thaler,2017,Economic Sciences,A5081252843,Richard H. Thaler,True,126767.0,225.0,205.0
+967,Nadia Murad Basee Taha,2018,Peace,,,False,,,
+971,Sir Peter J. Ratcliffe,2019,Physiology or Medicine,,,False,,,
+981,Abiy Ahmed Ali,2019,Peace,,,False,,,
+1006,Dmitry Andreyevich Muratov,2021,Peace,,,False,,,
+1045,Simon Henry Roberts Johnson,2024,Economic Sciences,,,False,,,
+1057,Maria Corina Machado,2025,Peace,,,False,,,
+1068,Navanethem Navi Pillay,2026,Peace,,,False,,,

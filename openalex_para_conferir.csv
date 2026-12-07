@@ -1,10 +1,10 @@
 ﻿id,nome,nome_openalex,categoria,ano_premio,citacoes_total,errado
 1038,Geoffrey Hinton,Geoffrey E. Hinton,Physics,2024,694918.0,
-964,George P. Smith,George Davey Smith,Chemistry,2018,455250.0,
+964,George P. Smith,George Davey Smith,Chemistry,2018,455250.0,x
 850,Konstantin Novoselov,Kostya S. Novoselov,Physics,2010,392741.0,
 759,Daniel Kahneman,Daniel J. Kahneman,Economic Sciences,2002,384419.0,
 849,Andre Geim,Andre K. Geim,Physics,2010,382915.0,
-442,Joseph E. Murray,John J.V. McMurray,Physiology or Medicine,1990,379433.0,
+442,Joseph E. Murray,John J.V. McMurray,Physiology or Medicine,1990,379433.0,x
 291,John A. Pople,John Anthony Pople,Chemistry,1998,229216.0,
 746,Joseph E. Stiglitz,Joseph Eugène Stiglitz,Economic Sciences,2001,207252.0,
 1044,Daron Acemoglu,Daron Acemoğlu,Economic Sciences,2024,199657.0,
@@ -23,7 +23,7 @@
 268,Jean-Marie Lehn,Jean‐Maríe Lehn,Chemistry,1987,121028.0,
 795,Robert H. Grubbs,Robert Howard Grubbs,Chemistry,2005,117530.0,
 834,Paul Krugman,Paúl Krugman,Economic Sciences,2008,115124.0,
-177,Fritz Haber,Robert Schlögl,Chemistry,1918,111882.0,
+177,Fritz Haber,Robert Schlögl,Chemistry,1918,111882.0,x
 445,Bert Sakmann,Bert J. Sakmann,Physiology or Medicine,1991,109894.0,
 682,Kenneth J. Arrow,Kenneth Joseph Arrow,Economic Sciences,1972,108980.0,
 989,Reinhard Genzel,R. Genzel,Physics,2020,100418.0,
@@ -33,7 +33,7 @@
 141,Pierre-Gilles de Gennes,Pierre Gilles de Gennes,Physics,1991,93163.0,
 751,H. Robert Horvitz,Howard Robert Horvitz,Physiology or Medicine,2002,92418.0,
 861,Bruce A. Beutler,Bruce Beutler,Physiology or Medicine,2011,92326.0,
-698,Richard Stone,Richard Maury Stone,Economic Sciences,1984,90396.0,
+698,Richard Stone,Richard Maury Stone,Economic Sciences,1984,90396.0,x
 427,John R. Vane,John Robert Vane,Physiology or Medicine,1982,89176.0,
 1003,David W.C. MacMillan,David W. C. MacMillan,Chemistry,2021,89026.0,
 423,David H. Hubel,David Hunter Hubel,Physiology or Medicine,1981,85805.0,
@@ -42,7 +42,7 @@
 1021,Ben S. Bernanke,Ben Bernanke,Economic Sciences,2022,81472.0,
 970,William G. Kaelin Jr,William G. Kaelin,Physiology or Medicine,2019,80747.0,
 995,Paul R. Milgrom,Paul Milgrom,Economic Sciences,2020,78350.0,
-302,Paul Ehrlich,Paul R. Ehrlich,Physiology or Medicine,1908,78016.0,
+302,Paul Ehrlich,Paul R. Ehrlich,Physiology or Medicine,1908,78016.0,x
 1037,John J. Hopfield,J. J. Hopfield,Physics,2024,76282.0,
 779,Aaron Ciechanover,Aaron J. Ciechanover,Chemistry,2004,76201.0,
 412,Andrew V. Schally,Andrew Victor Schally,Physiology or Medicine,1977,75043.0,
@@ -52,14 +52,14 @@
 1069,Robert E. Hall,Robert Ernest Hall,Economic Sciences,2026,72217.0,
 280,George A. Olah,George Andrew Olah,Chemistry,1994,71042.0,
 816,Gerhard Ertl,G. Ertl,Chemistry,2007,70375.0,
-323,Sir Charles Scott Sherrington,Catherine Sherrington,Physiology or Medicine,1932,70084.0,
+323,Sir Charles Scott Sherrington,Catherine Sherrington,Physiology or Medicine,1932,70084.0,x
 975,Didier Queloz,Didier P. Queloz,Physics,2019,69568.0,
 864,Saul Perlmutter,S. Perlmutter,Physics,2011,69427.0,
 919,Takaaki Kajita,T. Kajita,Physics,2015,69195.0,
 835,Elizabeth H. Blackburn,Elizabeth Helen Blackburn,Physiology or Medicine,2009,68281.0,
 158,Gerardus 't Hooft,Gerard ’t Hooft,Physics,1999,67704.0,
 679,Paul A. Samuelson,Paul Anthony Samuelson,Economic Sciences,1970,67364.0,
-540,Mother Teresa,P. Das,Peace,1979,67003.0,
+540,Mother Teresa,P. Das,Peace,1979,67003.0,x
 156,Horst L. Störmer,Horst L. Stormer,Physics,1998,66755.0,
 921,Tomas Lindahl,Tomas L. Lindahl,Chemistry,2015,66040.0,
 252,Herbert C. Brown,Herbert Charles Brown,Chemistry,1979,64081.0,
@@ -111,12 +111,12 @@
 738,Eric A. Cornell,Eric Cornell,Physics,2001,38525.0,
 270,Johann Deisenhofer,J. Deisenhofer,Chemistry,1988,38301.0,
 95,Leon Neil Cooper,Leon N. Cooper,Physics,1972,38131.0,
-753,Raymond Davis Jr.,Raymond E. Davis,Physics,2002,37751.0,
+753,Raymond Davis Jr.,Raymond E. Davis,Physics,2002,37751.0,x
 946,Richard Henderson,Richard A. Henderson,Chemistry,2017,36670.0,
 424,Torsten N. Wiesel,Torsten Nils Wiesel,Physiology or Medicine,1981,36286.0,
 1034,Claudia Goldin,Claudia Dale Goldin,Economic Sciences,2023,36167.0,
 404,Christian de Duve,C. De Duve,Physiology or Medicine,1974,35637.0,
-1,Wilhelm Conrad Röntgen,Sven Höfling,Physics,1901,34901.0,
+1,Wilhelm Conrad Röntgen,Sven Höfling,Physics,1901,34901.0,x
 841,Venkatraman Ramakrishnan,Venki Ramakrishnan,Chemistry,2009,34617.0,
 922,Paul Modrich,Paul L. Modrich,Chemistry,2015,33777.0,
 941,Rainer Weiss,R. Weiss,Physics,2017,33411.0,
@@ -130,7 +130,7 @@
 397,"Earl W. Sutherland, Jr.",Earl W. Sutherland,Physiology or Medicine,1971,29967.0,
 93,Dennis Gabor,Деннис Габор,Physics,1971,29624.0,
 852,Ei-ichi Negishi,Ei‐ichi Negishi,Chemistry,2010,29533.0,
-535,Elizabeth Williams,Elizabeth T. Williams,Peace,1976,29167.0,
+535,Elizabeth Williams,Elizabeth T. Williams,Peace,1976,29167.0,x
 792,John L. Hall,J. L. Hall,Physics,2005,28579.0,
 812,Sir Martin J. Evans,Martin John Evans,Physiology or Medicine,2007,27113.0,
 138,Jerome I. Friedman,J. Friedman,Physics,1990,27025.0,
@@ -140,7 +140,7 @@
 826,Yoichiro Nambu,Y. Nambu,Physics,2008,25349.0,
 420,Jean Dausset,Jean B. Dausset,Physiology or Medicine,1980,25323.0,
 378,Konrad Bloch,Konrad Ernst Bloch,Physiology or Medicine,1964,25278.0,
-403,Albert Claude,Claude Boccara,Physiology or Medicine,1974,25211.0,
+403,Albert Claude,Claude Boccara,Physiology or Medicine,1974,25211.0,x
 687,Tjalling C. Koopmans,Timo Koopmans,Economic Sciences,1975,24955.0,
 697,Gerard Debreu,Gérard Debreu,Economic Sciences,1983,24534.0,
 413,Rosalyn Yalow,Rosalyn S. Yalow,Physiology or Medicine,1977,24092.0,
@@ -158,28 +158,28 @@
 996,Robert B. Wilson,Robert B Wilson,Economic Sciences,2020,21787.0,
 422,Roger W. Sperry,Roger W Sperry,Physiology or Medicine,1981,21504.0,
 392,Alfred D. Hershey,Andrew D. Hershey,Physiology or Medicine,1969,21254.0,
-855,Liu Xiaobo,Xiaobo Liu,Peace,2010,20750.0,
+855,Liu Xiaobo,Xiaobo Liu,Peace,2010,20750.0,x
 375,Sir John Carew Eccles,John Carew Eccles,Physiology or Medicine,1963,20517.0,
 198,Richard Kuhn,Richard Kühn,Chemistry,1938,19877.0,
 159,Martinus J.G. Veltman,Martinus J. G. Veltman,Physics,1999,19512.0,
 395,Ulf von Euler,Ulf S. von Euler,Physiology or Medicine,1970,19501.0,
 681,John R. Hicks,John Richard Hicks,Economic Sciences,1972,19453.0,
-19,Max von Laue,Thomas Vogt,Physics,1914,19002.0,
+19,Max von Laue,Thomas Vogt,Physics,1914,19002.0,x
 350,Tadeus Reichstein,T. Reichstein,Physiology or Medicine,1950,18980.0,
 50,Wolfgang Pauli,Wolfgang Ernst Friederich Pauli,Physics,1945,18634.0,
-202,Otto Hahn,Geert K. Moortgat,Chemistry,1944,18304.0,
+202,Otto Hahn,Geert K. Moortgat,Chemistry,1944,18304.0,x
 353,Selman Abraham Waksman,Selman A. Waksman,Physiology or Medicine,1952,18280.0,
 755,Riccardo Giacconi,R. Giacconi,Physics,2002,18143.0,
 920,Arthur B. McDonald,A. B. McDonald,Physics,2015,17959.0,
-725,Kim Dae-jung,Dae Jung Kim,Peace,2000,17241.0,
+725,Kim Dae-jung,Dae Jung Kim,Peace,2000,17241.0,x
 248,Vladimir Prelog,V. Prelog,Chemistry,1975,17185.0,
-590,Anatole France,Anatole Lécuyer,Literature,1921,17059.0,
+590,Anatole France,Anatole Lécuyer,Literature,1921,17059.0,x
 120,Kai M. Siegbahn,Kai Siegbahn,Physics,1981,16263.0,
-662,Claude Simon,C. Simon,Literature,1985,16190.0,
+662,Claude Simon,C. Simon,Literature,1985,16190.0,x
 727,Herbert Kroemer,H. Kroemer,Physics,2000,16028.0,
 815,Peter Grünberg,P. Grünberg,Physics,2007,15484.0,
 266,John C. Polanyi,John Charles Polanyi,Chemistry,1986,15135.0,
-174,Alfred Werner,Jochen Alfred Werner,Chemistry,1913,15026.0,
+174,Alfred Werner,Jochen Alfred Werner,Chemistry,1913,15026.0,x
 716,William Vickrey,William S. Vickrey,Economic Sciences,1996,14852.0,
 720,Robert A. Mundell,Robert Alexander Mundell,Economic Sciences,1999,14847.0,
 324,Edgar Douglas Adrian,E. D. Adrian,Physiology or Medicine,1932,14838.0,
@@ -187,20 +187,20 @@
 239,Luis F. Leloir,Luis Federico Leloir,Chemistry,1970,14811.0,
 105,Burton Richter,B. Richter,Physics,1976,14736.0,
 843,Ada E. Yonath,Ada Yonath,Chemistry,2009,14222.0,
-20,Sir William Henry Bragg,William Lawrence Bragg,Physics,1915,13759.0,
+20,Sir William Henry Bragg,William Lawrence Bragg,Physics,1915,13759.0,x
 75,Robert Hofstadter,R. Hofstadter,Physics,1961,13736.0,
 63,Willis Eugene Lamb,Willis E. Lamb,Physics,1955,13498.0,
 840,George E. Smith,George Smith,Physics,2009,13453.0,
 429,Niels K. Jerne,Niels Kaj Jerne,Physiology or Medicine,1984,13227.0,
-294,Ronald Ross,Ronald K. Ross,Physiology or Medicine,1902,13166.0,
+294,Ronald Ross,Ronald K. Ross,Physiology or Medicine,1902,13166.0,x
 133,Melvin Schwartz,Melvin M. Schwartz,Physics,1988,12970.0,
 112,Robert Woodrow Wilson,R. W. Wilson,Physics,1978,12687.0,
 98,Ivar Giaever,Ivar Giæver,Physics,1973,12647.0,
 401,Konrad Lorenz,Konrad Zacharias Lorenz,Physiology or Medicine,1973,12571.0,
-781,Irwin Rose,Irwin Rose Alencar de Menezes,Chemistry,2004,12545.0,
+781,Irwin Rose,Irwin Rose Alencar de Menezes,Chemistry,2004,12545.0,x
 289,Jens C. Skou,Jens Chr. Skou,Chemistry,1997,11925.0,
 200,Leopold Ruzicka,L. Růžička,Chemistry,1939,11911.0,
-30,James Franck,Kathryn Levin,Physics,1925,11141.0,
+30,James Franck,Kathryn Levin,Physics,1925,11141.0,x
 162,Svante August Arrhenius,Svante A. Arrhenius,Chemistry,1903,11088.0,
 452,Edward B. Lewis,E. B. Lewis,Physiology or Medicine,1995,10648.0,
 176,Richard Martin Willstätter,Richard Willstätter,Chemistry,1915,10567.0,
@@ -221,16 +221,16 @@
 356,John Franklin Enders,John F. Enders,Physiology or Medicine,1954,8127.0,
 637,Jean-Paul Sartre,Jean‐Paul Sartre,Literature,1964,7931.0,
 91,Hannes Olof Gösta Alfvén,Hannes Alfvén,Physics,1970,7921.0,
-620,William Faulkner,Bill Faulkner,Literature,1949,7921.0,
+620,William Faulkner,Bill Faulkner,Literature,1949,7921.0,x
 76,Rudolf Ludwig Mössbauer,Rudolf L. Mössbauer,Physics,1961,7867.0,
 146,Clifford G. Shull,C. G. Shull,Physics,1994,7621.0,
 143,Russell A. Hulse,Russell A Hulse,Physics,1993,7460.0,
 339,Sir Alexander Fleming,Alexander Fleming,Physiology or Medicine,1945,7362.0,
-499,Arthur Henderson,Amanda Jane Henderson,Peace,1934,7310.0,
-500,Carl von Ossietzky,Svend‐Age Biehs,Peace,1935,7029.0,
-695,James Tobin,James F. Tobin,Economic Sciences,1981,6897.0,
+499,Arthur Henderson,Amanda Jane Henderson,Peace,1934,7310.0,x
+500,Carl von Ossietzky,Svend‐Age Biehs,Peace,1935,7029.0,x
+695,James Tobin,James F. Tobin,Economic Sciences,1981,6897.0,x
 247,John Warcup Cornforth,J. W. Cornforth,Chemistry,1975,6832.0,
-648,Patrick White,Patrick Thomas White,Literature,1973,6636.0,
+648,Patrick White,Patrick Thomas White,Literature,1973,6636.0,x
 145,Bertram N. Brockhouse,B. N. Brockhouse,Physics,1994,6633.0,
 204,James Batcheller Sumner,James B. Sumner,Chemistry,1946,6625.0,
 60,Frits Zernike,F. Zernike,Physics,1953,6571.0,
@@ -247,9 +247,9 @@
 206,Wendell Meredith Stanley,W. M. Stanley,Chemistry,1946,5285.0,
 117,Val Logsdon Fitch,Val L. Fitch,Physics,1980,5271.0,
 201,George de Hevesy,Georg von Hevesy,Chemistry,1943,5170.0,
-297,Robert Koch,Robert L. Koch,Physiology or Medicine,1905,5121.0,
+297,Robert Koch,Robert L. Koch,Physiology or Medicine,1905,5121.0,x
 934,Juan Manuel Santos,Juan M. Santos,Peace,2016,5031.0,
-653,Vicente Aleixandre,Vicente Aleixandre Benites-Zapata,Literature,1977,4998.0,
+653,Vicente Aleixandre,Vicente Aleixandre Benites-Zapata,Literature,1977,4998.0,x
 320,Sir Frederick Gowland Hopkins,Frederick Gowland Hopkins,Physiology or Medicine,1929,4821.0,
 930,J. Michael Kosterlitz,John Michael Kosterlitz,Physics,2016,4626.0,
 102,Aage Niels Bohr,Aage Bohr,Physics,1975,4489.0,
@@ -259,7 +259,7 @@
 381,André Lwoff,Andre Michel Lwoff,Physiology or Medicine,1965,4168.0,
 43,Carl David Anderson,Carl D. Anderson,Physics,1936,4135.0,
 351,Philip Showalter Hench,Philip S. Hench,Physiology or Medicine,1950,4019.0,
-531,Le Duc Tho ,Tho Le-Duc,Peace,1973,4003.0,
+531,Le Duc Tho ,Tho Le-Duc,Peace,1973,4003.0,x
 125,Simon van der Meer,С. ван дер Меер,Physics,1984,3987.0,
 918,Tu Youyou,Youyou Tu,Physiology or Medicine,2015,3955.0,
 331,Otto Loewi,O. Loewi,Physiology or Medicine,1936,3769.0,
@@ -268,29 +268,29 @@
 524,Martin Luther King Jr.,Martín Luther King,Peace,1964,3294.0,
 763,John M. Coetzee,John Maxwell Coetzee,Literature,2003,3216.0,
 663,Wole Soyinka,Wolé Soyinka,Literature,1986,3097.0,
-666,Camilo José Cela,Camilo J. Cela‐Conde,Literature,1989,3095.0,
+666,Camilo José Cela,Camilo J. Cela‐Conde,Literature,1989,3095.0,x
 44,Clinton Joseph Davisson,Clinton J. Davisson,Physics,1937,3000.0,
 84,Sin-Itiro Tomonaga,Sin‐itiro Tomonaga,Physics,1965,2896.0,
-566,John Hume,D. J. Hume,Peace,1998,2861.0,
+566,John Hume,D. J. Hume,Peace,1998,2861.0,x
 183,The (Theodor) Svedberg,The Svedberg,Chemistry,1926,2857.0,
 53,Patrick Maynard Stuart Blackett,P. M. S. Blackett,Physics,1948,2831.0,
 15,Johannes Diderik van der Waals,J. D. van der Waals,Physics,1910,2753.0,
-1067,Anne Carson,Carolee Anne Carson,Literature,2026,2723.0,
+1067,Anne Carson,Carolee Anne Carson,Literature,2026,2723.0,x
 62,Walther Bothe,W. Bothe,Physics,1954,2691.0,
 212,Edwin Mattison McMillan,Edwin M. McMillan,Chemistry,1951,2658.0,
 689,Bertil Ohlin,Bertil Gotthard Ohlin,Economic Sciences,1977,2426.0,
 399,Rodney R. Porter,Rodney Robert Porter,Physiology or Medicine,1972,2417.0,
 223,Jaroslav Heyrovsky,J. Heyrovský,Chemistry,1959,2080.0,
 314,John James Rickard Macleod,J. J. R. Macleod,Physiology or Medicine,1923,2050.0,
-844,Herta Müller,Marina E. H. Müller,Literature,2009,1976.0,
+844,Herta Müller,Marina E. H. Müller,Literature,2009,1976.0,x
 966,Denis Mukwege,Denis Mukengere Mukwege,Peace,2018,1943.0,
 182,Richard Adolf Zsigmondy,Ríchard Zsigmondy,Chemistry,1925,1881.0,
 42,Victor Franz Hess,Victor Francis Hess,Physics,1936,1849.0,
-880,Mo Yan,Yan Mo,Literature,2012,1830.0,
+880,Mo Yan,Yan Mo,Literature,2012,1830.0,x
 1048,Frederick J. Ramsdell,F J Ramsdell,Physiology or Medicine,2025,1829.0,
 163,Sir William Ramsay,William Ramsay,Chemistry,1904,1810.0,
 134,Jack Steinberger,J. Steinberger,Physics,1988,1744.0,
-557,Yasser Arafat,Yasser Arafat Payne,Peace,1994,1742.0,
+557,Yasser Arafat,Yasser Arafat Payne,Peace,1994,1742.0,x
 627,Juan Ramón Jiménez,Juan‐Ramón Jiménez,Literature,1956,1698.0,
 3,Pieter Zeeman,P. Zeeman,Physics,1902,1632.0,
 24,Johannes Stark,J. Stark,Physics,1919,1544.0,
@@ -302,22 +302,22 @@
 817,Doris Lessing,Doris May Lessing,Literature,2007,950.0,
 783,Wangari Muta Maathai,Wangari Maathai,Peace,2004,923.0,
 160,Jacobus Henricus van 't Hoff,J. H. van‘t Hoff,Chemistry,1901,874.0,
-16,Wilhelm Wien,btb Verlag (TB),Physics,1911,829.0,
-584,Romain Rolland,Romain Rolland Golgher,Literature,1915,744.0,
+16,Wilhelm Wien,btb Verlag (TB),Physics,1911,829.0,x
+584,Romain Rolland,Romain Rolland Golgher,Literature,1915,744.0,x
 728,Jack S. Kilby,J. S. Kilby,Physics,2000,721.0,
 181,Fritz Pregl,Fritƶ Pregl,Chemistry,1923,685.0,
-587,Henrik Pontoppidan,Niels Henrik Pontoppidan,Literature,1917,674.0,
-32,Jean Baptiste Perrin,Jean‐Baptiste Perrin,Physics,1926,629.0,
+587,Henrik Pontoppidan,Niels Henrik Pontoppidan,Literature,1917,674.0,x
+32,Jean Baptiste Perrin,Jean‐Baptiste Perrin,Physics,1926,629.0,x
 543,Alva Myrdal,Alva Reimer Myrdal,Peace,1982,621.0,
-13,Guglielmo Marconi,D. Pasciuto,Physics,1909,582.0,
-532,Seán MacBride,Seán MacBride‐Stewart,Peace,1974,553.0,
+13,Guglielmo Marconi,D. Pasciuto,Physics,1909,582.0,x
+532,Seán MacBride,Seán MacBride‐Stewart,Peace,1974,553.0,x
 104,Leo James Rainwater,L.J. Rainwater,Physics,1975,535.0,
 567,David Trimble,David W. Trimble,Peace,1998,495.0,
 552,Mikhail Sergeyevich Gorbachev,Mikhail S. Gorbachev,Peace,1990,489.0,
 665,Naguib Mahfouz,Naguib Pasha Mahfouz,Literature,1988,481.0,
 12,Gabriel Lippmann,Gabriel Jonas Lippmann,Physics,1908,479.0,
 924,Svetlana Alexievich,Svetlana Aleksievich,Literature,2015,474.0,
-575,Henryk Sienkiewicz,Paweł Sienkiewicz,Literature,1905,471.0,
+575,Henryk Sienkiewicz,Paweł Sienkiewicz,Literature,1905,471.0,x
 798,Mohamed ElBaradei,Mohamed M. ElBaradei,Peace,2005,464.0,
 4,Antoine Henri Becquerel,A H Bécquerel,Physics,1903,389.0,
 516,Lester Bowles Pearson,Lester B. Pearson,Peace,1957,374.0,
@@ -333,10 +333,10 @@
 832,Jean-Marie Gustave Le Clézio,Le Clézio,Literature,2008,283.0,
 517,Georges Pire,Grégory Pire,Peace,1958,278.0,
 563,José Ramos-Horta,José Ramos‐Horta,Peace,1996,266.0,
-734,Gao Xingjian,Xingjian Gao,Literature,2000,264.0,
+734,Gao Xingjian,Xingjian Gao,Literature,2000,264.0,x
 533,Eisaku Satō,Eisaku Sato,Peace,1974,256.0,
 933,Bernard L. Feringa,Bernard Feringa,Chemistry,2016,236.0,
-545,Lech Wałęsa,Lech Walesa Oliveira Soares,Peace,1983,172.0,
+545,Lech Wałęsa,Lech Walesa Oliveira Soares,Peace,1983,172.0,x
 131,K. Alexander Müller,K. A. Müller,Physics,1987,167.0,
 369,Sir Frank Macfarlane Burnet,Sir Macfarlane Burnet,Physiology or Medicine,1960,155.0,
 579,Selma Ottilia Lovisa Lagerlöf,Selma Lagerlöf,Literature,1909,148.0,
@@ -353,14 +353,14 @@
 790,J. Robin Warren,Robin Warren,Physiology or Medicine,2005,25.0,
 639,Shmuel Yosef Agnon,Shmúel Yosef Agnón,Literature,1966,21.0,
 614,Johannes Vilhelm Jensen,Johannes V. Jensen,Literature,1944,15.0,
-89,Luis Walter Alvarez,Luis Álvarez-Sala Walter,Physics,1968,12.0,
+89,Luis Walter Alvarez,Luis Álvarez-Sala Walter,Physics,1968,12.0,x
 622,Pär Fabian Lagerkvist,Pär Lagerkvist,Literature,1951,12.0,
 518,Philip J. Noel-Baker,Philip Baker,Peace,1959,10.0,
 502,"Edgar Algernon Robert Gascoyne-Cecil, 1st Viscount Cecil of Chelwood",Edgar Algernon Robert Cecil,Peace,1937,7.0,
 693,Sir Arthur Lewis,Sir William Arthur Lewis,Economic Sciences,1979,6.0,
 462,Jean Henry Dunant,Jean-Henry Dunant,Peace,1901,3.0,
 621,Earl (Bertrand Arthur William) Russell,Earl Bertrand Arthur William Russell,Literature,1950,1.0,
-346,Paul Hermann Müller,"Müller, Carl Hermann; Schmidhuber, Heinrich; Stelzner, Alfred Wilhelm; Cotta, Bernhard von; Kreßner, Paul Martin; Neubert, Friedrich Eduard; Weiss, Christian Ernst; Kluge, Carl Emil; Jenzsch, Gustav; Richter, Robert Julius; Sachsen. Oberbergamt",Physiology or Medicine,1948,1.0,
+346,Paul Hermann Müller,"Müller, Carl Hermann; Schmidhuber, Heinrich; Stelzner, Alfred Wilhelm; Cotta, Bernhard von; Kreßner, Paul Martin; Neubert, Friedrich Eduard; Weiss, Christian Ernst; Kluge, Carl Emil; Jenzsch, Gustav; Richter, Robert Julius; Sachsen. Oberbergamt",Physiology or Medicine,1948,1.0,x
 464,Élie Ducommun,Elie Ducommun,Peace,1902,1.0,
 478,Tobias Michael Carel Asser,Tobias Michael Carel. Asser,Peace,1911,0.0,
 580,Paul Johann Ludwig Heyse,Paul Johann Ludwig von Heyse Pau Heyse,Literature,1910,0.0,
