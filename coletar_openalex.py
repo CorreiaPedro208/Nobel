@@ -11,7 +11,7 @@ API_KEY = open("chave.txt").read().strip()
 LIMITE = None
 
 # Pausa entre chamadas, para não passar do limite da API (erro 429)
-PAUSA = 0.2
+PAUSA = 0.5
 
 URL_AUTORES = "https://api.openalex.org/authors"
 URL_ARTIGOS = "https://api.openalex.org/works"
@@ -59,6 +59,8 @@ if LIMITE is not None:
 resultados = []
 if LIMITE is None and os.path.exists("openalex_autores.csv"):
     ja_feitos = pd.read_csv("openalex_autores.csv")
+    # Quem ficou sem resultado pode ter falhado por erro 429: busca de novo
+    ja_feitos = ja_feitos[ja_feitos["openalex_id"].notna()]
     resultados = ja_feitos.to_dict("records")
     pessoas = pessoas[~pessoas["id"].isin(ja_feitos["id"])]
     print(f"Continuando: {len(ja_feitos)} já coletados")
