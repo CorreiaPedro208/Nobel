@@ -169,7 +169,7 @@ Nobel/
 ├── validar_openalex.py         # lista casos para conferir e gera openalex_final.csv
 ├── juntar_dados.py             # junta Nobel + OpenAlex → base_analise.csv
 ├── analise.ipynb               # análise e gráficos (responde à pergunta central)
-├── relatório-final.ipynb       # relatório final do projeto, com as 7 perguntas
+├── relatorio-final.ipynb       # relatório final do projeto, com as 7 perguntas
 ├── nobelPrizes.json            # dados brutos dos laureados
 ├── nobelPrizes_resumo.json     # dados brutos dos prêmios
 ├── laureados.csv               # tabela de laureados
@@ -231,9 +231,9 @@ Nobel/
 
 8. Abra e execute o notebook `analise.ipynb`.
 
-9. Abra e execute o notebook `relatório-final.ipynb`, o relatório final do projeto. Nas perguntas 5 e 7 ele usa `openalex_final.csv`, com os 858 perfis do OpenAlex que sobraram depois da conferência dos homônimos.
+9. Abra e execute o notebook `relatorio-final.ipynb`, o relatório final do projeto. Nas perguntas 5 e 7 ele usa `openalex_final.csv`, com os 858 perfis do OpenAlex que sobraram depois da conferência dos homônimos.
 
-Ordem completa: `Atividade.py` → `coletar_openalex.py` → `validar_openalex.py` → `juntar_dados.py` → `analise.ipynb` → `relatório-final.ipynb`.
+Ordem completa: `Atividade.py` → `coletar_openalex.py` → `validar_openalex.py` → `juntar_dados.py` → `analise.ipynb` → `relatorio-final.ipynb`.
 
 ---
 
