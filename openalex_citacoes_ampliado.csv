@@ -1,0 +1,1029 @@
+﻿id,nome,tipo,categoria,ano_premio,nome_openalex,citacoes_total,errado,openalex_id,fonte,status,status_citacoes,nome_perfil_consultado,citacoes_candidatas,data_nova_coleta
+1038,Geoffrey Hinton,Pessoa,Physics,2024,Geoffrey E. Hinton,694918,,A5108093963,estudo de premios,identificado,coleta_anterior,,,
+964,George P. Smith,Pessoa,Chemistry,2018,George Davey Smith,455250,x,,,limite_api,erro_marcado_anteriormente,,,
+850,Konstantin Novoselov,Pessoa,Physics,2010,Kostya S. Novoselov,392741,,A5072248970,ORCID | artigo OpenAlex: W2058122340,identificado,coleta_anterior,,,
+759,Daniel Kahneman,Pessoa,Economic Sciences,2002,Daniel J. Kahneman,384419,,,,limite_api,coleta_anterior,,,
+849,Andre Geim,Pessoa,Physics,2010,Andre K. Geim,382915,,A5058357018,ORCID | artigo OpenAlex: W2058122340,identificado,coleta_anterior,,,
+442,Joseph E. Murray,Pessoa,Physiology or Medicine,1990,John J.V. McMurray,379433,x,A5101854206, | artigo OpenAlex: W1481400953,identificado,erro_marcado_anteriormente,,,
+1040,Demis Hassabis,Pessoa,Chemistry,2024,Demis Hassabis,303349,,A5005349213,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Demis Hassabis,,2026-12-06
+1055,Omar M. Yaghi,Pessoa,Chemistry,2025,Omar M. Yaghi,274844,,A5044268160,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Omar M. Yaghi,,2026-12-06
+291,John A. Pople,Pessoa,Chemistry,1998,John Anthony Pople,229216,,A5038387078, | artigo OpenAlex: W2094642658,identificado,coleta_anterior,,,
+729,Alan J. Heeger,Pessoa,Chemistry,2000,Alan J. Heeger,218389,,A5087631107, | artigo OpenAlex: W1999332606,identificado,nova_coleta_nome_compativel,Alan J. Heeger,,2026-12-06
+732,James J. Heckman,Pessoa,Economic Sciences,2000,James J. Heckman,210770,,A5058726534,ORCID,identificado,nova_coleta_nome_compativel,James J. Heckman,,2026-12-06
+746,Joseph E. Stiglitz,Pessoa,Economic Sciences,2001,Joseph Eugène Stiglitz,207252,,,,limite_api,coleta_anterior,,,
+1044,Daron Acemoglu,Pessoa,Economic Sciences,2024,Daron Acemoğlu,199657,,A5012301204,estudo de premios; cruzamento anterior,identificado,coleta_anterior,,,
+406,David Baltimore,Pessoa,Physiology or Medicine,1975,David Baltimore,198482,,A5042763205,ORCID,identificado,nova_coleta_nome_compativel,David Baltimore,,2026-12-06
+846,Elinor Ostrom,Pessoa,Economic Sciences,2009,Elinor Ostrom,186104,,A5003087402, | artigo OpenAlex: W1573084417,identificado,nova_coleta_nome_compativel,Elinor Ostrom,,2026-12-06
+976,John B. Goodenough,Pessoa,Chemistry,2019,John Bannister Goodenough,184985,,A5088016695,estudo de premios; ORCID,identificado,coleta_anterior,,,
+972,Gregg L. Semenza,Pessoa,Physiology or Medicine,2019,Gregg L. Semenza,184237,,A5051276665,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Gregg L. Semenza,,2026-12-06
+290,Walter Kohn,Pessoa,Chemistry,1998,Walter Kohn,183571,,A5015070406, | artigo OpenAlex: W2230728100,identificado,nova_coleta_nome_compativel,Walter Kohn,,2026-12-06
+878,Robert J. Lefkowitz,Pessoa,Chemistry,2012,Robert J. Lefkowitz,180313,,A5080672788,ORCID | artigo OpenAlex: W2048669565,identificado,nova_coleta_nome_compativel,Robert J. Lefkowitz,,2026-12-06
+433,Joseph L. Goldstein,Pessoa,Physiology or Medicine,1985,Joseph L. Goldstein,178101,,A5058164552,ORCID | artigo OpenAlex: W1966012268,identificado,nova_coleta_nome_compativel,Joseph L. Goldstein,,2026-12-06
+889,Martin Karplus,Pessoa,Chemistry,2013,Martin Karplus,172953,,A5076499540,ORCID | artigo OpenAlex: W1979313952,identificado,nova_coleta_nome_compativel,Martin Karplus,,2026-12-06
+691,Herbert A. Simon,Pessoa,Economic Sciences,1978,Herbert Alexander Simon,165945,,,,limite_api,coleta_anterior,,,
+708,Gary S. Becker,Pessoa,Economic Sciences,1992,Gary Stanley Becker,164279,,,,limite_api,coleta_anterior,,,
+886,Thomas C. Südhof,Pessoa,Physiology or Medicine,2013,Thomas Christian Südhof,163820,,A5111931611,ORCID | artigo OpenAlex: W2165302477,identificado,coleta_anterior,,,
+831,Roger Y. Tsien,Pessoa,Chemistry,2008,Roger Y. Tsien,162172,,A5109193097, | artigo OpenAlex: W2161996750,identificado,nova_coleta_nome_compativel,Roger Y. Tsien,,2026-12-06
+771,Robert F. Engle III,Pessoa,Economic Sciences,2003,Robert F. Engle,160180,,,,limite_api,coleta_anterior,,,
+1039,David Baker,Pessoa,Chemistry,2024,David A. Baker,157053,,A5053192926,estudo de premios; ORCID,identificado,coleta_anterior,,,
+772,Clive W.J. Granger,Pessoa,Economic Sciences,2003,Clive W. J. Granger,156117,,,,limite_api,coleta_anterior,,,
+723,Paul Greengard,Pessoa,Physiology or Medicine,2000,Paul Greengard,151646,,A5052825834,ORCID,identificado,nova_coleta_nome_compativel,Paul Greengard,,2026-12-06
+1061,Karl Deisseroth,Pessoa,Physiology or Medicine,2026,Karl A. Deisseroth,149488,,A5014360828,estudo de premios; ORCID; cruzamento anterior,identificado,coleta_anterior,,,
+1029,Moungi G. Bawendi,Pessoa,Chemistry,2023,Moungi G. Bawendi,146223,,A5108389294,ORCID,identificado,nova_coleta_nome_compativel,Moungi G. Bawendi,,2026-12-06
+719,Amartya Sen,Pessoa,Economic Sciences,1998,Amartya Kumar Sen,141642,,,,revisar,coleta_anterior,,,
+432,Michael S. Brown,Pessoa,Physiology or Medicine,1985,Michael S. Brown,141262,,A5079762911,ORCID | artigo OpenAlex: W2021537613,identificado,nova_coleta_nome_compativel,Michael S. Brown,,2026-12-06
+863,Ralph M. Steinman,Pessoa,Physiology or Medicine,2011,Ralph M. Steinman,140647,,A5113434905, | artigo OpenAlex: W2145049340,identificado,nova_coleta_nome_compativel,Ralph M. Steinman,,2026-12-06
+449,Phillip A. Sharp,Pessoa,Physiology or Medicine,1993,Phillip A. Sharp,137818,,A5022945869,ORCID | artigo OpenAlex: W2054073262,identificado,nova_coleta_nome_compativel,Phillip A. Sharp,,2026-12-06
+107,Philip Warren Anderson,Pessoa,Physics,1977,Philip Warren Anderson,136903,,A5075284674, | artigo OpenAlex: W2264002775,identificado,nova_coleta_nome_compativel,Philip Warren Anderson,,2026-12-06
+724,Eric R. Kandel,Pessoa,Physiology or Medicine,2000,Eric R. Kandel,136834,,A5034071817,ORCID | artigo OpenAlex: W2149101054,identificado,nova_coleta_nome_compativel,Eric R. Kandel,,2026-12-06
+286,Richard E. Smalley,Pessoa,Chemistry,1996,R. E. Smalley,135949,,A5015746014, | artigo OpenAlex: W11476871,identificado,coleta_anterior,,,
+992,Jennifer A. Doudna,Pessoa,Chemistry,2020,Jennifer A. Doudna,134494,,A5067184382,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Jennifer A. Doudna,,2026-12-06
+958,James P. Allison,Pessoa,Physiology or Medicine,2018,James Patrick Allison,132300,,A5047117233,estudo de premios; ORCID,identificado,coleta_anterior,,,
+115,Steven Weinberg,Pessoa,Physics,1979,Steven Weinberg,130510,,A5043632498, | artigo OpenAlex: W2070151728,identificado,nova_coleta_nome_compativel,Steven Weinberg,,2026-12-06
+866,Adam G. Riess,Pessoa,Physics,2011,Adam G. Riess,127792,,A5017158718,ORCID | artigo OpenAlex: W2073832139,identificado,nova_coleta_nome_compativel,Adam G. Riess,,2026-12-06
+281,Paul J. Crutzen,Pessoa,Chemistry,1995,Paul J. Crutzen,127263,,A5109231427, | artigo OpenAlex: W1971991115,identificado,nova_coleta_nome_compativel,Paul J. Crutzen,,2026-12-06
+949,Richard H. Thaler,Pessoa,Economic Sciences,2017,Richard H. Thaler,126767,,A5081252843,estudo de premios,identificado,nova_coleta_nome_compativel,Richard H. Thaler,,2026-12-06
+875,Shinya Yamanaka,Pessoa,Physiology or Medicine,2012,Shinya Yamanaka,125714,,A5081862387, | artigo OpenAlex: W2138977668,identificado,nova_coleta_nome_compativel,Shinya Yamanaka,,2026-12-06
+222,Frederick Sanger,Pessoa,Chemistry,1958,Frederick Sanger,123368,,A5114007683, | artigo OpenAlex: W2414829511,identificado,nova_coleta_nome_compativel,Frederick Sanger,,2026-12-06
+743,K. Barry Sharpless,Pessoa,Chemistry,2001,Karl Barry Sharpless,121696,,A5077401880,ORCID | artigo OpenAlex: W1964791528,identificado,coleta_anterior,,,
+268,Jean-Marie Lehn,Pessoa,Chemistry,1987,Jean‐Maríe Lehn,121028,,A5059296399,ORCID | artigo OpenAlex: W2092320578,identificado,coleta_anterior,,,
+987,Charles M. Rice,Pessoa,Physiology or Medicine,2020,Charles M. Rice,117749,,A5019683467,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Charles M. Rice,,2026-12-06
+795,Robert H. Grubbs,Pessoa,Chemistry,2005,Robert Howard Grubbs,117530,,A5078597191,ORCID | artigo OpenAlex: W2066949448,identificado,coleta_anterior,,,
+1011,Svante Pääbo,Pessoa,Physiology or Medicine,2022,Svante Pääbo,115354,,A5012216367,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Svante Pääbo,,2026-12-06
+758,Kurt Wüthrich,Pessoa,Chemistry,2002,Kurt Wüthrich,115277,,A5000254356, | artigo OpenAlex: W1986379760,identificado,nova_coleta_nome_compativel,Kurt Wüthrich,,2026-12-06
+275,Elias James Corey,Pessoa,Chemistry,1990,Elias James Corey,115265,,A5062182194,ORCID | artigo OpenAlex: W2087651449,identificado,nova_coleta_nome_compativel,Elias James Corey,,2026-12-06
+834,Paul Krugman,Pessoa,Economic Sciences,2008,Paúl Krugman,115124,,,,limite_api,coleta_anterior,,,
+1049,Shimon Sakaguchi,Pessoa,Physiology or Medicine,2025,Shimon Sakaguchi,112127,,A5025764166,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Shimon Sakaguchi,,2026-12-06
+177,Fritz Haber,Pessoa,Chemistry,1918,Robert Schlögl,111882,x,A5022190512, | artigo OpenAlex: W1949899304,identificado,erro_marcado_anteriormente,,,
+445,Bert Sakmann,Pessoa,Physiology or Medicine,1991,Bert J. Sakmann,109894,,A5082041058, | artigo OpenAlex: W2009667219,identificado,coleta_anterior,,,
+457,Stanley B. Prusiner,Pessoa,Physiology or Medicine,1997,Stanley B. Prusiner,109571,,A5066991343,ORCID | artigo OpenAlex: W2013679718,identificado,nova_coleta_nome_compativel,Stanley B. Prusiner,,2026-12-06
+682,Kenneth J. Arrow,Pessoa,Economic Sciences,1972,Kenneth Joseph Arrow,108980,,,,limite_api,coleta_anterior,,,
+1053,Susumu Kitagawa,Pessoa,Chemistry,2025,Susumu Kitagawa,108093,,A5028281315,ORCID,identificado,nova_coleta_nome_compativel,Susumu Kitagawa,,2026-12-06
+1041,John Jumper,Pessoa,Chemistry,2024,John Jumper,106842,,A5059179935,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,John Jumper,,2026-12-06
+959,Tasuku Honjo,Pessoa,Physiology or Medicine,2018,Tasuku Honjo,106701,,A5019039647,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Tasuku Honjo,,2026-12-06
+1009,Guido W. Imbens,Pessoa,Economic Sciences,2021,Guido W. Imbens,106254,,A5052726702,estudo de premios; ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Guido W. Imbens,,2026-12-06
+1014,Anton Zeilinger,Pessoa,Physics,2022,Anton Zeilinger,102598,,A5001105113,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Anton Zeilinger,,2026-12-06
+416,Hamilton O. Smith,Pessoa,Physiology or Medicine,1978,Hamilton O. Smith,102158,,A5076771387,cruzamento anterior | artigo OpenAlex: W1534152204,identificado,nova_coleta_nome_compativel,Hamilton O. Smith,,2026-12-06
+436,Susumu Tonegawa,Pessoa,Physiology or Medicine,1987,Susumu Tonegawa,101849,,A5038557565,ORCID | artigo OpenAlex: W1982039072,identificado,nova_coleta_nome_compativel,Susumu Tonegawa,,2026-12-06
+805,George F. Smoot,Pessoa,Physics,2006,George F. Smoot,101537,,A5106522067,ORCID | artigo OpenAlex: W1986563620,identificado,nova_coleta_nome_compativel,George F. Smoot,,2026-12-06
+246,Paul J. Flory,Pessoa,Chemistry,1974,Paul J. Flory,100585,,A5058114693, | artigo OpenAlex: W2324076384,identificado,nova_coleta_nome_compativel,Paul J. Flory,,2026-12-06
+989,Reinhard Genzel,Pessoa,Physics,2020,R. Genzel,100418,,A5032049136,estudo de premios; ORCID,identificado,coleta_anterior,,,
+26,Albert Einstein,Pessoa,Physics,1921,Albert Einstein,98702,,A5109805546, | artigo OpenAlex: W2048251016,identificado,nova_coleta_nome_compativel,Albert Einstein,,2026-12-06
+1015,Carolyn R. Bertozzi,Pessoa,Chemistry,2022,Carolyn Ruth Bertozzi,98348,,A5088409133,estudo de premios; ORCID,identificado,coleta_anterior,,,
+778,Frank Wilczek,Pessoa,Physics,2004,Frank A. Wilczek,98211,,A5091196459,estudo de premios; ORCID | artigo OpenAlex: W2045472496,identificado,coleta_anterior,,,
+1059,Philippe Aghion,Pessoa,Economic Sciences,2025,Philippe Aghion,97874,,A5084984675,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Philippe Aghion,,2026-12-06
+714,Robert E. Lucas Jr.,Pessoa,Economic Sciences,1995,Robert E. Lucas,94843,,,,limite_api,coleta_anterior,,,
+141,Pierre-Gilles de Gennes,Pessoa,Physics,1991,Pierre Gilles de Gennes,93163,,,,limite_api,coleta_anterior,,,
+751,H. Robert Horvitz,Pessoa,Physiology or Medicine,2002,Howard Robert Horvitz,92418,,,ORCID | artigo OpenAlex: W1969331809,conflito,coleta_anterior,,,
+861,Bruce A. Beutler,Pessoa,Physiology or Medicine,2011,Bruce Beutler,92326,,A5059140393,ORCID | artigo OpenAlex: W2129319296,identificado,coleta_anterior,,,
+271,Robert Huber,Pessoa,Chemistry,1988,Robert Huber,92270,,A5101832860,ORCID | artigo OpenAlex: W2065510140,identificado,nova_coleta_nome_compativel,Robert Huber,,2026-12-06
+927,Yoshinori Ohsumi,Pessoa,Physiology or Medicine,2016,Yoshinori Ohsumi,91228,,A5056765809,estudo de premios; ORCID | artigo OpenAlex: W2126801593,identificado,nova_coleta_nome_compativel,Yoshinori Ohsumi,,2026-12-06
+698,Richard Stone,Pessoa,Economic Sciences,1984,Richard Maury Stone,90396,x,,,limite_api,erro_marcado_anteriormente,,,
+879,Brian K. Kobilka,Pessoa,Chemistry,2012,Brian K. Kobilka,89943,,A5079682203,ORCID | artigo OpenAlex: W2048669565,identificado,nova_coleta_nome_compativel,Brian K. Kobilka,,2026-12-06
+427,John R. Vane,Pessoa,Physiology or Medicine,1982,John Robert Vane,89176,,A5059382959, | artigo OpenAlex: W2021403302,identificado,coleta_anterior,,,
+1003,David W.C. MacMillan,Pessoa,Chemistry,2021,David W. C. MacMillan,89026,,,estudo de premios; ORCID,conflito,coleta_anterior,,,
+1001,Giorgio Parisi,Pessoa,Physics,2021,Giorgio Parisi,87479,,A5052777339,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Giorgio Parisi,,2026-12-06
+926,Angus Deaton,Pessoa,Economic Sciences,2015,Angus Deaton,86897,,A5036192906,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Angus Deaton,,2026-12-06
+793,Theodor W. Hänsch,Pessoa,Physics,2005,Theodor W. Hänsch,85984,,A5027139918,ORCID | artigo OpenAlex: W2042827511,identificado,nova_coleta_nome_compativel,Theodor W. Hänsch,,2026-12-06
+423,David H. Hubel,Pessoa,Physiology or Medicine,1981,David Hunter Hubel,85805,,A5109168228, | artigo OpenAlex: W2117731089,identificado,coleta_anterior,,,
+258,Roald Hoffmann,Pessoa,Chemistry,1981,Roald Hoffmann,84976,,A5001331359,ORCID | artigo OpenAlex: W2324482439,identificado,nova_coleta_nome_compativel,Roald Hoffmann,,2026-12-06
+969,Paul M. Romer,Pessoa,Economic Sciences,2018,Paul Michael Romer,84946,,A5048969969,estudo de premios,identificado,coleta_anterior,,,
+152,Steven Chu,Pessoa,Physics,1997,Steven Chu,83649,,A5001967033,ORCID | artigo OpenAlex: W2113372755,identificado,nova_coleta_nome_compativel,Steven Chu,,2026-12-06
+441,Harold E. Varmus,Pessoa,Physiology or Medicine,1989,Harold E. Varmus,83277,,A5023586836,ORCID | artigo OpenAlex: W2004771750,identificado,nova_coleta_nome_compativel,Harold E. Varmus,,2026-12-06
+910,Stefan W. Hell,Pessoa,Chemistry,2014,Stefan W. Hell,82714,,A5088219208,ORCID | artigo OpenAlex: W2115737236,identificado,nova_coleta_nome_compativel,Stefan W. Hell,,2026-12-06
+997,David Julius,Pessoa,Physiology or Medicine,2021,David J. Julius,81799,,A5014886042,estudo de premios; ORCID,identificado,coleta_anterior,,,
+1021,Ben S. Bernanke,Pessoa,Economic Sciences,2022,Ben Bernanke,81472,,A5054650430,estudo de premios; cruzamento anterior,identificado,coleta_anterior,,,
+1008,Joshua D. Angrist,Pessoa,Economic Sciences,2021,Joshua D. Angrist,81409,,A5109581806,estudo de premios,identificado,nova_coleta_nome_compativel,Joshua D. Angrist,,2026-12-06
+814,Albert Fert,Pessoa,Physics,2007,Albert Fert,81145,,A5055262951,ORCID | artigo OpenAlex: W1965245884,identificado,nova_coleta_nome_compativel,Albert Fert,,2026-12-06
+970,William G. Kaelin Jr,Pessoa,Physiology or Medicine,2019,William G. Kaelin,80747,,A5088456751,estudo de premios; ORCID,identificado,coleta_anterior,,,
+963,Frances H. Arnold,Pessoa,Chemistry,2018,Frances H. Arnold,80552,,A5043841592,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Frances H. Arnold,,2026-12-06
+908,Shuji Nakamura,Pessoa,Physics,2014,Shuji Nakamura,78805,,A5030709847,estudo de premios | artigo OpenAlex: W2054227182,identificado,nova_coleta_nome_compativel,Shuji Nakamura,,2026-12-06
+744,George A. Akerlof,Pessoa,Economic Sciences,2001,George A. Akerlof,78781,,A5081873388,ORCID,identificado,nova_coleta_nome_compativel,George A. Akerlof,,2026-12-06
+995,Paul R. Milgrom,Pessoa,Economic Sciences,2020,Paul Milgrom,78350,,A5054280613,estudo de premios; ORCID,identificado,coleta_anterior,,,
+302,Paul Ehrlich,Pessoa,Physiology or Medicine,1908,Paul R. Ehrlich,78016,x,,,limite_api,erro_marcado_anteriormente,,,
+1030,Louis E. Brus,Pessoa,Chemistry,2023,Louis E. Brus,77291,,A5012651049,ORCID,identificado,nova_coleta_nome_compativel,Louis E. Brus,,2026-12-06
+444,Erwin Neher,Pessoa,Physiology or Medicine,1991,Erwin Neher,77136,,A5027089376,ORCID | artigo OpenAlex: W2009667219,identificado,nova_coleta_nome_compativel,Erwin Neher,,2026-12-06
+86,Richard P. Feynman,Pessoa,Physics,1965,Richard P. Feynman,76922,,A5037710835, | artigo OpenAlex: W2142710655,identificado,nova_coleta_nome_compativel,Richard P. Feynman,,2026-12-06
+1037,John J. Hopfield,Pessoa,Physics,2024,J. J. Hopfield,76282,,A5001584643,estudo de premios,identificado,coleta_anterior,,,
+779,Aaron Ciechanover,Pessoa,Chemistry,2004,Aaron J. Ciechanover,76201,,A5087180436,ORCID | artigo OpenAlex: W2034941135,identificado,coleta_anterior,,,
+461,Günter Blobel,Pessoa,Physiology or Medicine,1999,Günter Blobel,75937,,A5081060821,ORCID | artigo OpenAlex: W2146923243,identificado,nova_coleta_nome_compativel,Günter Blobel,,2026-12-06
+412,Andrew V. Schally,Pessoa,Physiology or Medicine,1977,Andrew Victor Schally,75043,,A5068739269,ORCID | artigo OpenAlex: W2130799585,identificado,coleta_anterior,,,
+1027,Ferenc Krausz,Pessoa,Physics,2023,Ferenc Krausz,75002,,A5049801219,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Ferenc Krausz,,2026-12-06
+813,Oliver Smithies,Pessoa,Physiology or Medicine,2007,Oliver Smithies,74672,,A5070335657,ORCID | artigo OpenAlex: W2032002636,identificado,nova_coleta_nome_compativel,Oliver Smithies,,2026-12-06
+1007,David Card,Pessoa,Economic Sciences,2021,David Card,73813,,A5090324651,estudo de premios; ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,David Card,,2026-12-06
+1046,James A. Robinson,Pessoa,Economic Sciences,2024,James A. Robinson,73798,,A5014156593,ORCID,identificado,nova_coleta_nome_compativel,James A. Robinson,,2026-12-06
+750,Sydney Brenner,Pessoa,Physiology or Medicine,2002,Sydney Brenner,73259,,A5111910776, | artigo OpenAlex: W1944127002,identificado,nova_coleta_nome_compativel,Sydney Brenner,,2026-12-06
+1051,Michel H. Devoret,Pessoa,Physics,2025,Michel Devoret,73208,,A5089631322,ORCID,identificado,coleta_anterior,,,
+974,Michel Mayor,Pessoa,Physics,2019,Michel Mayor,72734,,A5006919346,ORCID,identificado,nova_coleta_nome_compativel,Michel Mayor,,2026-12-06
+742,Ryoji Noyori,Pessoa,Chemistry,2001,Ryōji Noyori,72325,,A5054350731, | artigo OpenAlex: W1593167595,identificado,coleta_anterior,,,
+730,Alan G. MacDiarmid,Pessoa,Chemistry,2000,Alan Graham MacDiarmid,72287,,A5108238128, | artigo OpenAlex: W1999332606,identificado,coleta_anterior,,,
+1069,Robert E. Hall,Pessoa,Economic Sciences,2026,Robert Ernest Hall,72217,,A5086784344,ORCID; cruzamento anterior,identificado,coleta_anterior,,,
+1052,John M. Martinis,Pessoa,Physics,2025,John M. Martinis,71747,,A5043106778,ORCID,identificado,nova_coleta_nome_compativel,John M. Martinis,,2026-12-06
+398,Gerald M. Edelman,Pessoa,Physiology or Medicine,1972,Gerald M. Edelman,71106,,A5111917213, | artigo OpenAlex: W2317779596,identificado,nova_coleta_nome_compativel,Gerald M. Edelman,,2026-12-06
+280,George A. Olah,Pessoa,Chemistry,1994,George Andrew Olah,71042,,A5071446330,ORCID | artigo OpenAlex: W2328964470,identificado,coleta_anterior,,,
+396,Julius Axelrod,Pessoa,Physiology or Medicine,1970,Julius Axelrod,70783,,A5103384109, | artigo OpenAlex: W2036416641,identificado,nova_coleta_nome_compativel,Julius Axelrod,,2026-12-06
+217,Linus Carl Pauling,Pessoa,Chemistry,1954,Linus Carl Pauling,70546,,A5018806471, | artigo OpenAlex: W2140992384,identificado,nova_coleta_nome_compativel,Linus Carl Pauling,,2026-12-06
+816,Gerhard Ertl,Pessoa,Chemistry,2007,G. Ertl,70375,,A5010170160, | artigo OpenAlex: W2093254131,identificado,coleta_anterior,,,
+191,Irving Langmuir,Pessoa,Chemistry,1932,Irving Langmuir,70296,,A5112358123, | artigo OpenAlex: W2089260408,identificado,nova_coleta_nome_compativel,Irving Langmuir,,2026-12-06
+323,Sir Charles Scott Sherrington,Pessoa,Physiology or Medicine,1932,Catherine Sherrington,70084,x,,,limite_api,erro_marcado_anteriormente,,,
+975,Didier Queloz,Pessoa,Physics,2019,Didier P. Queloz,69568,,A5023914308,estudo de premios; ORCID,identificado,coleta_anterior,,,
+864,Saul Perlmutter,Pessoa,Physics,2011,S. Perlmutter,69427,,A5030135192, | artigo OpenAlex: W2289091855,identificado,coleta_anterior,,,
+919,Takaaki Kajita,Pessoa,Physics,2015,T. Kajita,69195,,A5003388103,estudo de premios; ORCID | artigo OpenAlex: W2134803267,identificado,coleta_anterior,,,
+935,Oliver Hart,Pessoa,Economic Sciences,2016,Oliver Hart,69134,,A5010150198,estudo de premios,identificado,nova_coleta_nome_compativel,Oliver Hart,,2026-12-06
+796,Richard R. Schrock,Pessoa,Chemistry,2005,Richard R. Schrock,68385,,A5079660000,ORCID | artigo OpenAlex: W2081405235,identificado,nova_coleta_nome_compativel,Richard R. Schrock,,2026-12-06
+835,Elizabeth H. Blackburn,Pessoa,Physiology or Medicine,2009,Elizabeth Helen Blackburn,68281,,A5064437582,ORCID | artigo OpenAlex: W2122740168,identificado,coleta_anterior,,,
+158,Gerardus 't Hooft,Pessoa,Physics,1999,Gerard ’t Hooft,67704,,A5059474142,ORCID,identificado,coleta_anterior,,,
+376,Alan Lloyd Hodgkin,Pessoa,Physiology or Medicine,1963,Alan Lloyd Hodgkin,67560,,A5030452986, | artigo OpenAlex: W1985940938,identificado,nova_coleta_nome_compativel,Alan Lloyd Hodgkin,,2026-12-06
+679,Paul A. Samuelson,Pessoa,Economic Sciences,1970,Paul Anthony Samuelson,67364,,,,limite_api,coleta_anterior,,,
+540,Mother Teresa,Pessoa,Peace,1979,P. Das,67003,x,,,limite_api,erro_marcado_anteriormente,,,
+450,Alfred G. Gilman,Pessoa,Physiology or Medicine,1994,Alfred G. Gilman,66796,,A5054552947, | artigo OpenAlex: W1984080990,identificado,nova_coleta_nome_compativel,Alfred G. Gilman,,2026-12-06
+982,Abhijit Banerjee,Pessoa,Economic Sciences,2019,Abhijit Banerjee,66792,,A5048028100,estudo de premios,identificado,nova_coleta_nome_compativel,Abhijit Banerjee,,2026-12-06
+156,Horst L. Störmer,Pessoa,Physics,1998,Horst L. Stormer,66755,,A5111474378, | artigo OpenAlex: W2006294391,identificado,coleta_anterior,,,
+842,Thomas A. Steitz,Pessoa,Chemistry,2009,Thomas A. Steitz,66571,,A5005980770,ORCID | artigo OpenAlex: W2097654784,identificado,nova_coleta_nome_compativel,Thomas A. Steitz,,2026-12-06
+921,Tomas Lindahl,Pessoa,Chemistry,2015,Tomas L. Lindahl,66040,,A5060285944,estudo de premios; ORCID | artigo OpenAlex: W2016134181,identificado,coleta_anterior,,,
+274,Thomas R. Cech,Pessoa,Chemistry,1989,Thomas R. Cech,66010,,A5017573996,ORCID | artigo OpenAlex: W1968282235,identificado,nova_coleta_nome_compativel,Thomas R. Cech,,2026-12-06
+837,Jack W. Szostak,Pessoa,Physiology or Medicine,2009,Jack W. Szostak,65921,,A5023274897,ORCID | artigo OpenAlex: W1977437036,identificado,nova_coleta_nome_compativel,Jack W. Szostak,,2026-12-06
+440,J. Michael Bishop,Pessoa,Physiology or Medicine,1989,J. Michael Bishop,65484,,A5089138950, | artigo OpenAlex: W2004771750,identificado,nova_coleta_nome_compativel,J. Michael Bishop,,2026-12-06
+1036,Gary Ruvkun,Pessoa,Physiology or Medicine,2024,Gary Ruvkun,64794,,A5066998461,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Gary Ruvkun,,2026-12-06
+733,Daniel L. McFadden,Pessoa,Economic Sciences,2000,Daniel L. McFadden,64502,,A5014196604,ORCID,identificado,nova_coleta_nome_compativel,Daniel L. McFadden,,2026-12-06
+252,Herbert C. Brown,Pessoa,Chemistry,1979,Herbert Charles Brown,64081,,A5113728728, | artigo OpenAlex: W1963819710,identificado,coleta_anterior,,,
+739,Wolfgang Ketterle,Pessoa,Physics,2001,Wolfgang Ketterle,63219,,A5040820196,ORCID | artigo OpenAlex: W2132639490,identificado,nova_coleta_nome_compativel,Wolfgang Ketterle,,2026-12-06
+88,Hans Albrecht Bethe,Pessoa,Physics,1967,Hans Albrecht Bethe,63026,,A5075738642, | artigo OpenAlex: W2051756823,identificado,nova_coleta_nome_compativel,Hans Albrecht Bethe,,2026-12-06
+372,Francis Harry Compton Crick,Pessoa,Physiology or Medicine,1962,Francis Harry Compton Crick,62716,,A5109884453, | artigo OpenAlex: W2126466006,identificado,nova_coleta_nome_compativel,Francis Harry Compton Crick,,2026-12-06
+770,Roderick MacKinnon,Pessoa,Chemistry,2003,Roderick MacKinnon,62666,,A5025045433,ORCID | artigo OpenAlex: W2143070723,identificado,nova_coleta_nome_compativel,Roderick MacKinnon,,2026-12-06
+802,Andrew Z. Fire,Pessoa,Physiology or Medicine,2006,Andrew Z. Fire,62127,,A5057231025,ORCID | artigo OpenAlex: W1647075334,identificado,nova_coleta_nome_compativel,Andrew Z. Fire,,2026-12-06
+896,Robert J. Shiller,Pessoa,Economic Sciences,2013,Robert J. Shiller,61745,,A5051645674,ORCID,identificado,nova_coleta_nome_compativel,Robert J. Shiller,,2026-12-06
+905,Edvard I. Moser,Pessoa,Physiology or Medicine,2014,Edvard Ingjald Moser,61588,,A5086289649,ORCID | artigo OpenAlex: W1970792572,identificado,coleta_anterior,,,
+1035,Victor Ambros,Pessoa,Physiology or Medicine,2024,Victor Ambros,61429,,A5067882558,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Victor Ambros,,2026-12-06
+903,John O'Keefe,Pessoa,Physiology or Medicine,2014,John M. O'Keefe,61258,,A5053583655,ORCID,identificado,coleta_anterior,,,
+923,Aziz Sancar,Pessoa,Chemistry,2015,Aziz Sancar,61192,,A5016678671,estudo de premios; ORCID | artigo OpenAlex: W2033860973,identificado,nova_coleta_nome_compativel,Aziz Sancar,,2026-12-06
+885,Randy W. Schekman,Pessoa,Physiology or Medicine,2013,Randy W. Schekman,61005,,A5016859611,ORCID | artigo OpenAlex: W2059775037,identificado,nova_coleta_nome_compativel,Randy W. Schekman,,2026-12-06
+377,Andrew Fielding Huxley,Pessoa,Physiology or Medicine,1963,Andrew Fielding Huxley,60522,,A5113698511, | artigo OpenAlex: W1985940938,identificado,nova_coleta_nome_compativel,Andrew Fielding Huxley,,2026-12-06
+774,Richard Axel,Pessoa,Physiology or Medicine,2004,Richard Axel,60323,,A5023563090,ORCID | artigo OpenAlex: W2097186487,identificado,nova_coleta_nome_compativel,Richard Axel,,2026-12-06
+865,Brian P. Schmidt,Pessoa,Physics,2011,Brian P. Schmidt,59602,,A5023063594,ORCID | artigo OpenAlex: W2073832139,identificado,nova_coleta_nome_compativel,Brian P. Schmidt,,2026-12-06
+936,Bengt Holmström,Pessoa,Economic Sciences,2016,Bengt Robert Holmström,58991,,A5003462830,estudo de premios,identificado,coleta_anterior,,,
+405,George E. Palade,Pessoa,Physiology or Medicine,1974,George E. Palade,58898,,A5113604582, | artigo OpenAlex: W2106858079,identificado,nova_coleta_nome_compativel,George E. Palade,,2026-12-06
+988,Roger Penrose,Pessoa,Physics,2020,Roger Penrose,58553,,A5014894861,estudo de premios,identificado,nova_coleta_nome_compativel,Roger Penrose,,2026-12-06
+65,William Bradford Shockley,Pessoa,Physics,1956,W. Shockley,58311,,A5043077347, | artigo OpenAlex: W2067983335,identificado,coleta_anterior,,,
+447,Edwin G. Krebs,Pessoa,Physiology or Medicine,1992,Edwin G. Krebs,58083,,A5110020206, | artigo OpenAlex: W2317118960,identificado,nova_coleta_nome_compativel,Edwin G. Krebs,,2026-12-06
+276,Richard R. Ernst,Pessoa,Chemistry,1991,Richard R. Ernst,57931,,A5103547741, | artigo OpenAlex: W2074770586,identificado,nova_coleta_nome_compativel,Richard R. Ernst,,2026-12-06
+752,John E. Sulston,Pessoa,Physiology or Medicine,2002,John Sulston,57794,,A5027879157, | artigo OpenAlex: W1986006829,identificado,coleta_anterior,,,
+368,Arthur Kornberg,Pessoa,Physiology or Medicine,1959,Arthur Kornberg,57585,,A5111736971, | artigo OpenAlex: W1966175891,identificado,nova_coleta_nome_compativel,Arthur Kornberg,,2026-12-06
+96,John Robert Schrieffer,Pessoa,Physics,1972,J. R. Schrieffer,57547,,A5065234398, | artigo OpenAlex: W2014437371,identificado,coleta_anterior,,,
+431,César Milstein,Pessoa,Physiology or Medicine,1984,César Milstein,57414,,A5108412595, | artigo OpenAlex: W2030522563,identificado,nova_coleta_nome_compativel,César Milstein,,2026-12-06
+806,Roger D. Kornberg,Pessoa,Chemistry,2006,Roger D. Kornberg,57231,,A5049465163, | artigo OpenAlex: W2013571070,identificado,nova_coleta_nome_compativel,Roger D. Kornberg,,2026-12-06
+277,Rudolph A. Marcus,Pessoa,Chemistry,1992,R. A. Marcus,57034,,A5013434500, | artigo OpenAlex: W2001270915,identificado,coleta_anterior,,,
+40,Paul Adrien Maurice Dirac,Pessoa,Physics,1933,P. A. M. Dirac,56581,,A5078382819, | artigo OpenAlex: W2127865535,identificado,coleta_anterior,,,
+740,Carl E. Wieman,Pessoa,Physics,2001,Carl Wieman,55991,,A5006656464,ORCID,identificado,coleta_anterior,,,
+453,Christiane Nüsslein-Volhard,Pessoa,Physiology or Medicine,1995,Christiane Nüsslein‐Volhard,55891,,A5072765144,ORCID,identificado,coleta_anterior,,,
+991,Emmanuelle Charpentier,Pessoa,Chemistry,2020,Emmanuelle Charpentier,55219,,A5074743574,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Emmanuelle Charpentier,,2026-12-06
+862,Jules A. Hoffmann,Pessoa,Physiology or Medicine,2011,Jules A. Hoffmann,55064,,A5103182486, | artigo OpenAlex: W2137590150,identificado,nova_coleta_nome_compativel,Jules A. Hoffmann,,2026-12-06
+1064,Francis Halzen,Pessoa,Physics,2026,Francis L. Halzen,54897,,A5023747159,estudo de premios; ORCID; cruzamento anterior,identificado,coleta_anterior,,,
+292,Ahmed H. Zewail,Pessoa,Chemistry,1999,Ahmed H. Zewail,54568,,A5077807260, | artigo OpenAlex: W2003771289,identificado,nova_coleta_nome_compativel,Ahmed H. Zewail,,2026-12-06
+285,Sir Harold W. Kroto,Pessoa,Chemistry,1996,Harold Walter Kroto,53173,,A5050518847, | artigo OpenAlex: W2095792988,identificado,coleta_anterior,,,
+61,Max Born,Pessoa,Physics,1954,Max Born,52992,,A5104357209, | artigo OpenAlex: W2486023113,identificado,nova_coleta_nome_compativel,Max Born,,2026-12-06
+236,Lars Onsager,Pessoa,Chemistry,1968,Lars Onsager,52898,,A5060039934, | artigo OpenAlex: W2002116790,identificado,nova_coleta_nome_compativel,Lars Onsager,,2026-12-06
+278,Kary B. Mullis,Pessoa,Chemistry,1993,Kary B. Mullis,52696,,A5073738482, | artigo OpenAlex: W2050717506,identificado,nova_coleta_nome_compativel,Kary B. Mullis,,2026-12-06
+904,May-Britt Moser,Pessoa,Physiology or Medicine,2014,May‐Britt Moser,52600,,A5053497962,ORCID | artigo OpenAlex: W1970792572,identificado,coleta_anterior,,,
+968,William D. Nordhaus,Pessoa,Economic Sciences,2018,William D. Nordhaus,52349,,A5040379196,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,William D. Nordhaus,,2026-12-06
+259,Aaron Klug,Pessoa,Chemistry,1982,A. Klug,52164,,A5044619533, | artigo OpenAlex: W2078507839,identificado,coleta_anterior,,,
+1002,Benjamin List,Pessoa,Chemistry,2021,Benjamin List,52121,,A5040055598,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Benjamin List,,2026-12-06
+776,David J. Gross,Pessoa,Physics,2004,David J. Gross,52001,,A5101843635,ORCID | artigo OpenAlex: W2045472496,identificado,nova_coleta_nome_compativel,David J. Gross,,2026-12-06
+998,Ardem Patapoutian,Pessoa,Physiology or Medicine,2021,Ardem Patapoutian,51811,,A5066449841,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Ardem Patapoutian,,2026-12-06
+696,George J. Stigler,Pessoa,Economic Sciences,1982,George Joseph Stigler,51749,,,,limite_api,coleta_anterior,,,
+1022,Douglas W. Diamond,Pessoa,Economic Sciences,2022,Douglas W. Diamond,51671,,A5007338517,estudo de premios; ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Douglas W. Diamond,,2026-12-06
+917,Satoshi Ōmura,Pessoa,Physiology or Medicine,2015,Satoshi Ōmura,51464,,A5045164227,estudo de premios | artigo OpenAlex: W2082909688,identificado,nova_coleta_nome_compativel,Satoshi Ōmura,,2026-12-06
+939,Michael Rosbash,Pessoa,Physiology or Medicine,2017,Michael Rosbash,51014,,A5068402917,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Michael Rosbash,,2026-12-06
+973,James Peebles,Pessoa,Physics,2019,P. J. E. Peebles,50922,,A5069474685,estudo de premios,identificado,coleta_anterior,,,
+288,John E. Walker,Pessoa,Chemistry,1997,John E. Walker,50643,,A5007387177,ORCID | artigo OpenAlex: W2071950147,identificado,nova_coleta_nome_compativel,John E. Walker,,2026-12-06
+85,Julian Schwinger,Pessoa,Physics,1965,Julian Seymour Schwinger,50501,,A5088438810, | artigo OpenAlex: W2225565636,identificado,coleta_anterior,,,
+434,Stanley Cohen,Pessoa,Physiology or Medicine,1986,Stanley N. Cohen,50452,,A5027994912, | artigo OpenAlex: W2103276585,identificado,coleta_anterior,,,
+836,Carol W. Greider,Pessoa,Physiology or Medicine,2009,Carol W. Greider,50027,,A5041730448,ORCID | artigo OpenAlex: W2122740168,identificado,nova_coleta_nome_compativel,Carol W. Greider,,2026-12-06
+928,David J. Thouless,Pessoa,Physics,2016,D. J. Thouless,49897,,A5110124079,estudo de premios | artigo OpenAlex: W2086860422,identificado,coleta_anterior,,,
+147,Martin L. Perl,Pessoa,Physics,1995,M. L. Perl,49765,,A5110306805, | artigo OpenAlex: W2159227720,identificado,coleta_anterior,,,
+977,M. Stanley Whittingham,Pessoa,Chemistry,2019,M. Stanley Whittingham,49646,,A5023061999,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,M. Stanley Whittingham,,2026-12-06
+803,Craig C. Mello,Pessoa,Physiology or Medicine,2006,Craig C. Mello,49371,,A5029315886, | artigo OpenAlex: W1647075334,identificado,nova_coleta_nome_compativel,Craig C. Mello,,2026-12-06
+1025,Drew Weissman,Pessoa,Physiology or Medicine,2023,Drew Weissman,49330,,A5068253145,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Drew Weissman,,2026-12-06
+929,F. Duncan M. Haldane,Pessoa,Physics,2016,F. D. M. Haldane,49056,,A5089213304,estudo de premios; ORCID | artigo OpenAlex: W2113166233,identificado,coleta_anterior,,,
+128,Gerd Binnig,Pessoa,Physics,1986,Gerd K. Binnig,48986,,A5071169826,estudo de premios | artigo OpenAlex: W2110167104,identificado,coleta_anterior,,,
+455,Peter C. Doherty,Pessoa,Physiology or Medicine,1996,Peter C. Doherty,48965,,A5074692390,ORCID | artigo OpenAlex: W1998240361,identificado,nova_coleta_nome_compativel,Peter C. Doherty,,2026-12-06
+823,Harald zur Hausen,Pessoa,Physiology or Medicine,2008,Harald zur Hausen,48687,,A5076220155, | artigo OpenAlex: W1722478811,identificado,nova_coleta_nome_compativel,Harald zur Hausen,,2026-12-06
+884,James E. Rothman,Pessoa,Physiology or Medicine,2013,James Edward Rothman,48515,,A5107942278,ORCID | artigo OpenAlex: W2085680244,identificado,coleta_anterior,,,
+769,Peter Agre,Pessoa,Chemistry,2003,Peter C. Agre,48319,,A5017989879,ORCID | artigo OpenAlex: W1965210644,identificado,coleta_anterior,,,
+882,Alvin E. Roth,Pessoa,Economic Sciences,2012,Alvin E. Roth,47996,,A5075977298,ORCID,identificado,nova_coleta_nome_compativel,Alvin E. Roth,,2026-12-06
+895,Lars Peter Hansen,Pessoa,Economic Sciences,2013,Lars Peter Hansen,47885,,A5071003992,ORCID,identificado,nova_coleta_nome_compativel,Lars Peter Hansen,,2026-12-06
+113,Sheldon Lee Glashow,Pessoa,Physics,1979,Sheldon L. Glashow,47365,,A5071631119,ORCID | artigo OpenAlex: W2232454336,identificado,coleta_anterior,,,
+232,Robert S. Mulliken,Pessoa,Chemistry,1966,Robert Sanderson Mulliken,47327,,A5088324238, | artigo OpenAlex: W1650728208,identificado,coleta_anterior,,,
+986,Michael Houghton,Pessoa,Physiology or Medicine,2020,Michael Houghton,47313,,A5090612228,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Michael Houghton,,2026-12-06
+945,Joachim Frank,Pessoa,Chemistry,2017,Joachim Frank,47279,,A5042892654,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Joachim Frank,,2026-12-06
+66,John Bardeen,Pessoa,Physics,1956,J. Bardeen,46843,,, | artigo OpenAlex: W2014437371 W2029526589,conflito,coleta_anterior,,,
+90,Murray Gell-Mann,Pessoa,Physics,1969,Murray Gell‐Mann,46680,,,,limite_api,coleta_anterior,,,
+122,Subrahmanyan Chandrasekhar,Pessoa,Physics,1983,Subrahmanyan Chandrasekhar,46656,,A5110168523, | artigo OpenAlex: W2606047231,identificado,nova_coleta_nome_compativel,Subrahmanyan Chandrasekhar,,2026-12-06
+254,Paul Berg,Pessoa,Chemistry,1980,Paul R. Berg,46350,,A5110714596, | artigo OpenAlex: W2029987769,identificado,coleta_anterior,,,
+811,Mario R. Capecchi,Pessoa,Physiology or Medicine,2007,Mario R. Capecchi,45882,,A5065080973,ORCID | artigo OpenAlex: W2061555550,identificado,nova_coleta_nome_compativel,Mario R. Capecchi,,2026-12-06
+961,Gérard Mourou,Pessoa,Physics,2018,Gerard A. Mourou,45549,,A5057252770,estudo de premios,identificado,coleta_anterior,,,
+1070,Michael Woodford,Pessoa,Economic Sciences,2026,Michael R. Woodford,45416,,A5072791098,ORCID; cruzamento anterior,identificado,coleta_anterior,,,
+911,William E. Moerner,Pessoa,Chemistry,2014,W. E. Moerner,44932,,A5068018832,ORCID | artigo OpenAlex: W1652946403,identificado,coleta_anterior,,,
+121,Kenneth G. Wilson,Pessoa,Physics,1982,Kenneth G. Wilson,44911,,A5106764096, | artigo OpenAlex: W2246296081,identificado,nova_coleta_nome_compativel,Kenneth G. Wilson,,2026-12-06
+118,Nicolaas Bloembergen,Pessoa,Physics,1981,N. Bloembergen,44713,,A5034196416, | artigo OpenAlex: W2109537480,identificado,coleta_anterior,,,
+872,Thomas J. Sargent,Pessoa,Economic Sciences,2011,Thomas J. Sargent,44710,,A5002088217,ORCID,identificado,nova_coleta_nome_compativel,Thomas J. Sargent,,2026-12-06
+242,Stanford Moore,Pessoa,Chemistry,1972,Stanford Moore,44455,,A5103345101, | artigo OpenAlex: W2017470279,identificado,nova_coleta_nome_compativel,Stanford Moore,,2026-12-06
+389,Har Gobind Khorana,Pessoa,Physiology or Medicine,1968,H. G. Khorana,44433,,A5010548317, | artigo OpenAlex: W2329543029,identificado,coleta_anterior,,,
+909,Eric Betzig,Pessoa,Chemistry,2014,Eric Betzig,44426,,A5048568518,ORCID | artigo OpenAlex: W2085189255,identificado,nova_coleta_nome_compativel,Eric Betzig,,2026-12-06
+410,D. Carleton Gajdusek,Pessoa,Physiology or Medicine,1976,Daniel Carleton Gajdusek,43418,,A5111936437, | artigo OpenAlex: W2043400793,identificado,coleta_anterior,,,
+448,Richard J. Roberts,Pessoa,Physiology or Medicine,1993,Richard John Roberts,43356,,A5091034547,ORCID | artigo OpenAlex: W1996948250,identificado,coleta_anterior,,,
+907,Hiroshi Amano,Pessoa,Physics,2014,Hiroshi Amano,42850,,A5048399593,ORCID | artigo OpenAlex: W2069099261,identificado,nova_coleta_nome_compativel,Hiroshi Amano,,2026-12-06
+754,Masatoshi Koshiba,Pessoa,Physics,2002,Masatoshi Koshiba,42533,,A5107839752, | artigo OpenAlex: W2134803267,identificado,nova_coleta_nome_compativel,Masatoshi Koshiba,,2026-12-06
+965,Sir Gregory P. Winter,Pessoa,Chemistry,2018,Greg P. Winter,42453,,A5112255695,estudo de premios,identificado,coleta_anterior,,,
+59,Edward Mills Purcell,Pessoa,Physics,1952,Edward M. Purcell,42317,,A5070727013, | artigo OpenAlex: W1983718136,identificado,coleta_anterior,,,
+460,Ferid Murad,Pessoa,Physiology or Medicine,1998,Ferid Murad,42221,,A5113484200, | artigo OpenAlex: W2000075945,identificado,nova_coleta_nome_compativel,Ferid Murad,,2026-12-06
+243,William H. Stein,Pessoa,Chemistry,1972,William H. Stein,41573,,A5016638160, | artigo OpenAlex: W2035178202,identificado,nova_coleta_nome_compativel,William H. Stein,,2026-12-06
+825,Luc Montagnier,Pessoa,Physiology or Medicine,2008,Luc Montagnier,41332,,A5016871448, | artigo OpenAlex: W1977282539,identificado,nova_coleta_nome_compativel,Luc Montagnier,,2026-12-06
+459,Louis J. Ignarro,Pessoa,Physiology or Medicine,1998,Louis Joseph Ignarro,40807,,, | artigo OpenAlex: W1992718978 W2092145002,conflito,coleta_anterior,,,
+960,Arthur Ashkin,Pessoa,Physics,2018,Arthur Ashkin,40610,,A5045721355,estudo de premios,identificado,nova_coleta_nome_compativel,Arthur Ashkin,,2026-12-06
+282,Mario J. Molina,Pessoa,Chemistry,1995,Mario Jose Molina,40539,,A5103473790, | artigo OpenAlex: W2058179313,identificado,coleta_anterior,,,
+722,Arvid Carlsson,Pessoa,Physiology or Medicine,2000,Arvid Carlsson,40302,,A5110564232, | artigo OpenAlex: W2085518524,identificado,nova_coleta_nome_compativel,Arvid Carlsson,,2026-12-06
+984,Michael Kremer,Pessoa,Economic Sciences,2019,Michael R. Kremer,40214,,A5035113852,estudo de premios; ORCID,identificado,coleta_anterior,,,
+249,William N. Lipscomb,Pessoa,Chemistry,1976,William N. Lipscomb,39607,,A5110136758, | artigo OpenAlex: W2080629537,identificado,nova_coleta_nome_compativel,William N. Lipscomb,,2026-12-06
+1060,Peter Howitt,Pessoa,Economic Sciences,2025,Peter W. Howitt,39568,,,,limite_api,coleta_anterior,,,
+931,Jean-Pierre Sauvage,Pessoa,Chemistry,2016,Jean‐Pierre Sauvage,39457,,,estudo de premios | artigo OpenAlex: W1975259432,conflito,coleta_anterior,,,
+735,Leland H. Hartwell,Pessoa,Physiology or Medicine,2001,Leland H. Hartwell,39398,,A5112821745, | artigo OpenAlex: W2057764157,identificado,nova_coleta_nome_compativel,Leland H. Hartwell,,2026-12-06
+876,Serge Haroche,Pessoa,Physics,2012,S. Haroche,39306,,A5108398851, | artigo OpenAlex: W2091261194,identificado,coleta_anterior,,,
+768,Anthony J. Leggett,Pessoa,Physics,2003,Anthony J. Leggett,39283,,A5112769527, | artigo OpenAlex: W2086145101,identificado,nova_coleta_nome_compativel,Anthony J. Leggett,,2026-12-06
+284,Robert F. Curl Jr.,Pessoa,Chemistry,1996,Robert F. Curl,39026,,A5050630131, | artigo OpenAlex: W11476871,identificado,coleta_anterior,,,
+237,Derek H. R. Barton,Pessoa,Chemistry,1969,Derek H. R. Barton,38708,,A5016045140, | artigo OpenAlex: W2014815386,identificado,nova_coleta_nome_compativel,Derek H. R. Barton,,2026-12-06
+890,Michael Levitt,Pessoa,Chemistry,2013,Michael Levitt,38620,,A5019080704,ORCID | artigo OpenAlex: W2004303971,identificado,nova_coleta_nome_compativel,Michael Levitt,,2026-12-06
+738,Eric A. Cornell,Pessoa,Physics,2001,Eric Cornell,38525,,A5004950660,ORCID | artigo OpenAlex: W1991602497,identificado,coleta_anterior,,,
+270,Johann Deisenhofer,Pessoa,Chemistry,1988,J. Deisenhofer,38301,,A5033642634, | artigo OpenAlex: W2065510140,identificado,coleta_anterior,,,
+95,Leon Neil Cooper,Pessoa,Physics,1972,Leon N. Cooper,38131,,A5109971261, | artigo OpenAlex: W2014437371,identificado,coleta_anterior,,,
+753,Raymond Davis Jr.,Pessoa,Physics,2002,Raymond E. Davis,37751,x,,,limite_api,erro_marcado_anteriormente,,,
+943,Kip S. Thorne,Pessoa,Physics,2017,Kip S. Thorne,37236,,A5103423628,estudo de premios,identificado,nova_coleta_nome_compativel,Kip S. Thorne,,2026-12-06
+946,Richard Henderson,Pessoa,Chemistry,2017,Richard A. Henderson,36670,,A5073357045,estudo de premios; ORCID,identificado,coleta_anterior,,,
+424,Torsten N. Wiesel,Pessoa,Physiology or Medicine,1981,Torsten Nils Wiesel,36286,,, | artigo OpenAlex: W1870538900 W2117731089,conflito,coleta_anterior,,,
+804,John C. Mather,Pessoa,Physics,2006,John C. Mather,36205,,A5103986577,ORCID | artigo OpenAlex: W2079724444,identificado,nova_coleta_nome_compativel,John C. Mather,,2026-12-06
+1034,Claudia Goldin,Pessoa,Economic Sciences,2023,Claudia Dale Goldin,36167,,A5000387389,estudo de premios; ORCID; cruzamento anterior,identificado,coleta_anterior,,,
+126,Klaus von Klitzing,Pessoa,Physics,1985,Klaus von Klitzing,36079,,A5029910389,ORCID,identificado,nova_coleta_nome_compativel,Klaus von Klitzing,,2026-12-06
+157,Daniel C. Tsui,Pessoa,Physics,1998,Daniel C. Tsui,35832,,A5110862535, | artigo OpenAlex: W2006294391,identificado,nova_coleta_nome_compativel,Daniel C. Tsui,,2026-12-06
+985,Harvey J. Alter,Pessoa,Physiology or Medicine,2020,Harvey J. Alter,35655,,A5105717171,estudo de premios,identificado,nova_coleta_nome_compativel,Harvey J. Alter,,2026-12-06
+404,Christian de Duve,Pessoa,Physiology or Medicine,1974,C. De Duve,35637,,A5111551991, | artigo OpenAlex: W2415205045,identificado,coleta_anterior,,,
+454,Eric F. Wieschaus,Pessoa,Physiology or Medicine,1995,Eric F. Wieschaus,35368,,A5083154783,ORCID | artigo OpenAlex: W2000572318,identificado,nova_coleta_nome_compativel,Eric F. Wieschaus,,2026-12-06
+906,Isamu Akasaki,Pessoa,Physics,2014,Isamu Akasaki,35335,,A5081597179,estudo de premios | artigo OpenAlex: W2069099261,identificado,nova_coleta_nome_compativel,Isamu Akasaki,,2026-12-06
+354,Hans Adolf Krebs,Pessoa,Physiology or Medicine,1953,Hans Adolf Krebs,35240,,A5113454028, | artigo OpenAlex: W1802786708,identificado,nova_coleta_nome_compativel,Hans Adolf Krebs,,2026-12-06
+322,Otto Heinrich Warburg,Pessoa,Physiology or Medicine,1931,Otto Heinrich Warburg,34975,,A5081458871, | artigo OpenAlex: W1593702539,identificado,nova_coleta_nome_compativel,Otto Heinrich Warburg,,2026-12-06
+267,Donald J. Cram,Pessoa,Chemistry,1987,Donald J. Cram,34941,,A5113579649, | artigo OpenAlex: W2327841955,identificado,nova_coleta_nome_compativel,Donald J. Cram,,2026-12-06
+1,Wilhelm Conrad Röntgen,Pessoa,Physics,1901,Sven Höfling,34901,x,,,limite_api,erro_marcado_anteriormente,,,
+272,Hartmut Michel,Pessoa,Chemistry,1988,Hartmut Michel,34762,,A5065696174,ORCID | artigo OpenAlex: W2065510140,identificado,nova_coleta_nome_compativel,Hartmut Michel,,2026-12-06
+382,Jacques Monod,Pessoa,Physiology or Medicine,1965,Jacques Monod,34698,,A5057454601, | artigo OpenAlex: W2032619610,identificado,nova_coleta_nome_compativel,Jacques Monod,,2026-12-06
+780,Avram Hershko,Pessoa,Chemistry,2004,Avram Hershko,34665,,A5035630459, | artigo OpenAlex: W2034941135,identificado,nova_coleta_nome_compativel,Avram Hershko,,2026-12-06
+226,Max Ferdinand Perutz,Pessoa,Chemistry,1962,Max Ferdinand Perutz,34662,,A5110082880, | artigo OpenAlex: W2088437224,identificado,nova_coleta_nome_compativel,Max Ferdinand Perutz,,2026-12-06
+841,Venkatraman Ramakrishnan,Pessoa,Chemistry,2009,Venki Ramakrishnan,34617,,A5086176987,ORCID | artigo OpenAlex: W2170243611,identificado,coleta_anterior,,,
+38,Werner Karl Heisenberg,Pessoa,Physics,1932,Werner Karl Heisenberg,34525,,A5109058842, | artigo OpenAlex: W2079751966,identificado,nova_coleta_nome_compativel,Werner Karl Heisenberg,,2026-12-06
+1012,Alain Aspect,Pessoa,Physics,2022,Alain Aspect,34417,,A5046427077,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Alain Aspect,,2026-12-06
+1062,Peter Hegemann,Pessoa,Physiology or Medicine,2026,Peter Hegemann,33923,,A5032787107,estudo de premios; ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Peter Hegemann,,2026-12-06
+922,Paul Modrich,Pessoa,Chemistry,2015,Paul L. Modrich,33777,,A5060041272,estudo de premios; ORCID | artigo OpenAlex: W2044198642,identificado,coleta_anterior,,,
+941,Rainer Weiss,Pessoa,Physics,2017,R. Weiss,33411,,A5103619207,estudo de premios,identificado,coleta_anterior,,,
+824,Françoise Barré-Sinoussi,Pessoa,Physiology or Medicine,2008,Françoise Barré‐Sinoussi,33065,,,,limite_api,coleta_anterior,,,
+116,James Watson Cronin,Pessoa,Physics,1980,J. W. Cronin,32639,,A5103977169, | artigo OpenAlex: W2078141585,identificado,coleta_anterior,,,
+1028,Anne L’Huillier,Pessoa,Physics,2023,Anne L’Huillier,32412,,A5087194862,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Anne L’Huillier,,2026-12-06
+791,Roy J. Glauber,Pessoa,Physics,2005,Roy J. Glauber,32304,,A5049446469, | artigo OpenAlex: W2592799394,identificado,nova_coleta_nome_compativel,Roy J. Glauber,,2026-12-06
+712,John F. Nash Jr.,Pessoa,Economic Sciences,1994,John Forbes Nash,32136,,A5112787212,estudo de premios,identificado,coleta_anterior,,,
+458,Robert F. Furchgott,Pessoa,Physiology or Medicine,1998,Robert F. Furchgott,32027,,A5010310471, | artigo OpenAlex: W2311393071,identificado,nova_coleta_nome_compativel,Robert F. Furchgott,,2026-12-06
+241,Christian B. Anfinsen,Pessoa,Chemistry,1972,Christian B. Anfinsen,31835,,A5111464295, | artigo OpenAlex: W1991498388,identificado,nova_coleta_nome_compativel,Christian B. Anfinsen,,2026-12-06
+240,Gerhard Herzberg,Pessoa,Chemistry,1971,G. Herzberg,31641,,A5049036967, | artigo OpenAlex: W2143085463,identificado,coleta_anterior,,,
+380,François Jacob,Pessoa,Physiology or Medicine,1965,François Jacob,31528,,A5108348962, | artigo OpenAlex: W2327883350,identificado,nova_coleta_nome_compativel,François Jacob,,2026-12-06
+130,J. Georg Bednorz,Pessoa,Physics,1987,Johannes Georg Bednorz,31483,,A5112801181, | artigo OpenAlex: W1485300768,identificado,coleta_anterior,,,
+700,James M. Buchanan Jr.,Pessoa,Economic Sciences,1986,James McGill Buchanan,31322,,,,limite_api,coleta_anterior,,,
+77,Lev Davidovich Landau,Pessoa,Physics,1962,Lev Davidovich Landau,30510,,A5109036612, | artigo OpenAlex: W2043824501,identificado,nova_coleta_nome_compativel,Lev Davidovich Landau,,2026-12-06
+999,Syukuro Manabe,Pessoa,Physics,2021,Syukuro Manabe,30233,,A5045338372,estudo de premios,identificado,nova_coleta_nome_compativel,Syukuro Manabe,,2026-12-06
+106,Samuel Chao Chung Ting,Pessoa,Physics,1976,Samuel C.C. Ting,30081,,A5012326853, | artigo OpenAlex: W2041374439,identificado,nova_coleta_nome_compativel,Samuel C.C. Ting,,2026-12-06
+874,Sir John B. Gurdon,Pessoa,Physiology or Medicine,2012,John Bertrand Gurdon,30054,,A5059632675,ORCID | artigo OpenAlex: W2096086906,identificado,coleta_anterior,,,
+257,Kenichi Fukui,Pessoa,Chemistry,1981,Kenichi Fukui,29973,,A5103182830, | artigo OpenAlex: W2077796804,identificado,nova_coleta_nome_compativel,Kenichi Fukui,,2026-12-06
+397,"Earl W. Sutherland, Jr.",Pessoa,Physiology or Medicine,1971,Earl W. Sutherland,29967,,A5112711352, | artigo OpenAlex: W2101963132,identificado,coleta_anterior,,,
+1000,Klaus Hasselmann,Pessoa,Physics,2021,Klaus Hasselmann,29914,,A5112219120,estudo de premios,identificado,nova_coleta_nome_compativel,Klaus Hasselmann,,2026-12-06
+233,Manfred Eigen,Pessoa,Chemistry,1967,Manfred Eigen,29636,,A5086771096, | artigo OpenAlex: W2097173277,identificado,nova_coleta_nome_compativel,Manfred Eigen,,2026-12-06
+93,Dennis Gabor,Pessoa,Physics,1971,Деннис Габор,29624,,A5044944912, | artigo OpenAlex: W2067287942,identificado,coleta_anterior,,,
+852,Ei-ichi Negishi,Pessoa,Chemistry,2010,Ei‐ichi Negishi,29533,,A5049086283,ORCID | artigo OpenAlex: W2112011781,identificado,coleta_anterior,,,
+81,Charles Hard Townes,Pessoa,Physics,1964,Charles Hard Townes,29363,,A5041614657, | artigo OpenAlex: W2080559570,identificado,nova_coleta_nome_compativel,Charles Hard Townes,,2026-12-06
+535,Elizabeth Williams,Pessoa,Peace,1976,Elizabeth T. Williams,29167,x,,,limite_api,erro_marcado_anteriormente,,,
+231,Robert Burns Woodward,Pessoa,Chemistry,1965,Robert Burns Woodward,29157,,A5020822146, | artigo OpenAlex: W2323851137,identificado,nova_coleta_nome_compativel,Robert Burns Woodward,,2026-12-06
+114,Abdus Salam,Pessoa,Physics,1979,Abdus Salam,28928,,A5101859682, | artigo OpenAlex: W2078536640,identificado,nova_coleta_nome_compativel,Abdus Salam,,2026-12-06
+1024,Katalin Karikó,Pessoa,Physiology or Medicine,2023,Katalin Karikó,28885,,A5030598859,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Katalin Karikó,,2026-12-06
+58,Felix Bloch,Pessoa,Physics,1952,Felix Bloch,28663,,A5109920266, | artigo OpenAlex: W1988204378,identificado,nova_coleta_nome_compativel,Felix Bloch,,2026-12-06
+792,John L. Hall,Pessoa,Physics,2005,J. L. Hall,28579,,A5009444030,ORCID | artigo OpenAlex: W2116393805,identificado,coleta_anterior,,,
+799,Robert J. Aumann,Pessoa,Economic Sciences,2005,Robert J. Aumann,28241,,A5007700318,ORCID,identificado,nova_coleta_nome_compativel,Robert J. Aumann,,2026-12-06
+858,Christopher A. Pissarides,Pessoa,Economic Sciences,2010,Christopher A. Pissarides,28131,,A5003364674,ORCID,identificado,nova_coleta_nome_compativel,Christopher A. Pissarides,,2026-12-06
+830,Martin Chalfie,Pessoa,Chemistry,2008,Martin Chalfie,27852,,A5074638214,ORCID | artigo OpenAlex: W2032579724,identificado,nova_coleta_nome_compativel,Martin Chalfie,,2026-12-06
+938,Jeffrey C. Hall,Pessoa,Physiology or Medicine,2017,Jeffrey C. Hall,27767,,A5111697256,estudo de premios,identificado,nova_coleta_nome_compativel,Jeffrey C. Hall,,2026-12-06
+1016,Morten Meldal,Pessoa,Chemistry,2022,Morten Meldal,27637,,A5008925360,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Morten Meldal,,2026-12-06
+812,Sir Martin J. Evans,Pessoa,Physiology or Medicine,2007,Martin John Evans,27113,,, | artigo OpenAlex: W1967161038 W1963602549,conflito,coleta_anterior,,,
+387,George Wald,Pessoa,Physiology or Medicine,1967,George Wald,27110,,A5063158693, | artigo OpenAlex: W2105756791,identificado,nova_coleta_nome_compativel,George Wald,,2026-12-06
+736,Tim Hunt,Pessoa,Physiology or Medicine,2001,Tim Hunt,27074,,A5046551180,ORCID | artigo OpenAlex: W2090827556,identificado,nova_coleta_nome_compativel,Tim Hunt,,2026-12-06
+138,Jerome I. Friedman,Pessoa,Physics,1990,J. Friedman,27025,,A5108251783, | artigo OpenAlex: W2026217372,identificado,coleta_anterior,,,
+1065,Henri B. Kagan,Pessoa,Chemistry,2026,Henri Boris Kagan,26856,,A5049578590,cruzamento anterior,identificado,coleta_anterior,,,
+311,Archibald Vivian Hill,Pessoa,Physiology or Medicine,1922,Archibald Vivian Hill,26614,,A5112089062, | artigo OpenAlex: W2242726375,identificado,nova_coleta_nome_compativel,Archibald Vivian Hill,,2026-12-06
+251,Peter D. Mitchell,Pessoa,Chemistry,1978,Peter D. Mitchell,26435,,A5020193109, | artigo OpenAlex: W1964126982,identificado,nova_coleta_nome_compativel,Peter D. Mitchell,,2026-12-06
+446,Edmond H. Fischer,Pessoa,Physiology or Medicine,1992,Edmond H. Fischer,26041,,A5038922448, | artigo OpenAlex: W2409039558,identificado,nova_coleta_nome_compativel,Edmond H. Fischer,,2026-12-06
+39,Erwin Schrödinger,Pessoa,Physics,1933,Erwin Schrödinger,25943,,A5001002446, | artigo OpenAlex: W2159136592,identificado,nova_coleta_nome_compativel,Erwin Schrödinger,,2026-12-06
+123,William Alfred Fowler,Pessoa,Physics,1983,William Alfred Fowler,25831,,A5110183614, | artigo OpenAlex: W2075687768,identificado,nova_coleta_nome_compativel,William Alfred Fowler,,2026-12-06
+97,Leo Esaki,Pessoa,Physics,1973,L. Esaki,25826,,A5086299514, | artigo OpenAlex: W1968666095,identificado,coleta_anterior,,,
+756,John B. Fenn,Pessoa,Chemistry,2002,John B. Fenn,25708,,A5041577693, | artigo OpenAlex: W2073292063,identificado,nova_coleta_nome_compativel,John B. Fenn,,2026-12-06
+279,Michael Smith,Pessoa,Chemistry,1993,Michael J. Smith,25577,,, | artigo OpenAlex: W1969094530 W2084884863,conflito,coleta_anterior,,,
+46,Enrico Fermi,Pessoa,Physics,1938,Enrico Fermi,25510,,A5053459131, | artigo OpenAlex: W1967510020,identificado,nova_coleta_nome_compativel,Enrico Fermi,,2026-12-06
+826,Yoichiro Nambu,Pessoa,Physics,2008,Y. Nambu,25349,,A5053860646, | artigo OpenAlex: W2085522314,identificado,coleta_anterior,,,
+420,Jean Dausset,Pessoa,Physiology or Medicine,1980,Jean B. Dausset,25323,,A5111852671, | artigo OpenAlex: W54806471,identificado,coleta_anterior,,,
+378,Konrad Bloch,Pessoa,Physiology or Medicine,1964,Konrad Ernst Bloch,25278,,A5108377138, | artigo OpenAlex: W188147345,identificado,coleta_anterior,,,
+403,Albert Claude,Pessoa,Physiology or Medicine,1974,Claude Boccara,25211,x,A5042531309, | artigo OpenAlex: W2162734772,identificado,erro_marcado_anteriormente,,,
+148,Frederick Reines,Pessoa,Physics,1995,Frederick Reines,25165,,A5072325608, | artigo OpenAlex: W2246644974,identificado,nova_coleta_nome_compativel,Frederick Reines,,2026-12-06
+687,Tjalling C. Koopmans,Pessoa,Economic Sciences,1975,Timo Koopmans,24955,,,,limite_api,coleta_anterior,,,
+408,Howard Martin Temin,Pessoa,Physiology or Medicine,1975,Howard M. Temin,24832,,A5111998828, | artigo OpenAlex: W201050536,identificado,nova_coleta_nome_compativel,Howard M. Temin,,2026-12-06
+697,Gerard Debreu,Pessoa,Economic Sciences,1983,Gérard Debreu,24534,,,,limite_api,coleta_anterior,,,
+413,Rosalyn Yalow,Pessoa,Physiology or Medicine,1977,Rosalyn S. Yalow,24092,,A5053147774, | artigo OpenAlex: W2111637985,identificado,coleta_anterior,,,
+435,Rita Levi-Montalcini,Pessoa,Physiology or Medicine,1986,Rita Levi‐Montalcini,23884,,,,limite_api,coleta_anterior,,,
+153,Claude Cohen-Tannoudji,Pessoa,Physics,1997,Claude N. Cohen-Tannoudji,23875,,,,limite_api,coleta_anterior,,,
+809,Muhammad Yunus,Pessoa,Peace,2006,Muhammad B. Yunus,23815,,,,limite_api,coleta_anterior,,,
+451,Martin Rodbell,Pessoa,Physiology or Medicine,1994,Martin Rodbell,23813,,A5025375601, | artigo OpenAlex: W1546236203,identificado,nova_coleta_nome_compativel,Martin Rodbell,,2026-12-06
+283,F. Sherwood Rowland,Pessoa,Chemistry,1995,F. S. Rowland,23676,,A5112419224, | artigo OpenAlex: W2058179313,identificado,coleta_anterior,,,
+129,Heinrich Rohrer,Pessoa,Physics,1986,Heinrich Rohrer,23576,,A5108397582, | artigo OpenAlex: W2110167104,identificado,nova_coleta_nome_compativel,Heinrich Rohrer,,2026-12-06
+355,Fritz Albert Lipmann,Pessoa,Physiology or Medicine,1953,Fritz Albert Lipmann,23441,,A5075443787, | artigo OpenAlex: W1547207533,identificado,nova_coleta_nome_compativel,Fritz Albert Lipmann,,2026-12-06
+27,Niels Henrik David Bohr,Pessoa,Physics,1922,Niels Henrik David Bohr,23173,,A5110436352, | artigo OpenAlex: W2263196060,identificado,nova_coleta_nome_compativel,Niels Henrik David Bohr,,2026-12-06
+940,Michael W. Young,Pessoa,Physiology or Medicine,2017,Michael W. Young,23029,,A5103089991,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Michael W. Young,,2026-12-06
+760,Vernon L. Smith,Pessoa,Economic Sciences,2002,Vernon L. S. Smith,23012,,,,limite_api,coleta_anterior,,,
+155,Robert B. Laughlin,Pessoa,Physics,1998,R. B. Laughlin,22870,,A5051731365, | artigo OpenAlex: W1963826472,identificado,coleta_anterior,,,
+109,John Hasbrouck Van Vleck,Pessoa,Physics,1977,John Hasbrouck Van Vleck,22765,,A5039188573, | artigo OpenAlex: W1996895697,identificado,nova_coleta_nome_compativel,John Hasbrouck Van Vleck,,2026-12-06
+144,Joseph H. Taylor Jr.,Pessoa,Physics,1993,Joseph H. Taylor,22729,,A5112769462, | artigo OpenAlex: W2019709661,identificado,coleta_anterior,,,
+807,Edmund S. Phelps,Pessoa,Economic Sciences,2006,Edmund Stopher Phelps,22639,,,,limite_api,coleta_anterior,,,
+366,Joshua Lederberg,Pessoa,Physiology or Medicine,1958,Joshua Lederberg,22527,,A5060761413, | artigo OpenAlex: W2084267545,identificado,nova_coleta_nome_compativel,Joshua Lederberg,,2026-12-06
+775,Linda B. Buck,Pessoa,Physiology or Medicine,2004,Linda B. Buck,22468,,A5041469934,ORCID | artigo OpenAlex: W2097186487,identificado,nova_coleta_nome_compativel,Linda B. Buck,,2026-12-06
+287,Paul D. Boyer,Pessoa,Chemistry,1997,Paul David Boyer,22376,,A5112866860, | artigo OpenAlex: W2333363395,identificado,coleta_anterior,,,
+990,Andrea Ghez,Pessoa,Physics,2020,A. M. Ghez,22298,,A5077199483,estudo de premios; ORCID,identificado,coleta_anterior,,,
+789,Barry J. Marshall,Pessoa,Physiology or Medicine,2005,Barry James Marshall,22064,,A5058569055,ORCID | artigo OpenAlex: W2143107875,identificado,coleta_anterior,,,
+1026,Pierre Agostini,Pessoa,Physics,2023,Pierre Agostini,22021,,A5054821424,estudo de premios,identificado,nova_coleta_nome_compativel,Pierre Agostini,,2026-12-06
+260,Henry Taube,Pessoa,Chemistry,1983,Henry Taube,21969,,A5090797597, | artigo OpenAlex: W2060270846,identificado,nova_coleta_nome_compativel,Henry Taube,,2026-12-06
+415,Daniel Nathans,Pessoa,Physiology or Medicine,1978,Daniel Nathans,21872,,A5046735421, | artigo OpenAlex: W2090526981,identificado,nova_coleta_nome_compativel,Daniel Nathans,,2026-12-06
+996,Robert B. Wilson,Pessoa,Economic Sciences,2020,Robert B Wilson,21787,,,,limite_api,coleta_anterior,,,
+422,Roger W. Sperry,Pessoa,Physiology or Medicine,1981,Roger W Sperry,21504,,A5113693560, | artigo OpenAlex: W1980094138,identificado,coleta_anterior,,,
+1054,Richard Robson,Pessoa,Chemistry,2025,Richard Robson,21385,,A5086734482,ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Richard Robson,,2026-12-06
+192,Harold Clayton Urey,Pessoa,Chemistry,1934,Harold Clayton Urey,21378,,A5089754331, | artigo OpenAlex: W2035264337,identificado,nova_coleta_nome_compativel,Harold Clayton Urey,,2026-12-06
+390,Marshall W. Nirenberg,Pessoa,Physiology or Medicine,1968,Marshall W. Nirenberg,21294,,A5025743622, | artigo OpenAlex: W2156946543,identificado,nova_coleta_nome_compativel,Marshall W. Nirenberg,,2026-12-06
+392,Alfred D. Hershey,Pessoa,Physiology or Medicine,1969,Andrew D. Hershey,21254,,A5053625847, | artigo OpenAlex: W1988037647,identificado,coleta_anterior,,,
+1063,Georg Nagel,Pessoa,Physiology or Medicine,2026,Georg Nagel,21115,,A5003921354,ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Georg Nagel,,2026-12-06
+757,Koichi Tanaka,Pessoa,Chemistry,2002,Koichi Tanaka,21033,,A5009335876,ORCID | artigo OpenAlex: W2110174460,identificado,nova_coleta_nome_compativel,Koichi Tanaka,,2026-12-06
+855,Liu Xiaobo,Pessoa,Peace,2010,Xiaobo Liu,20750,x,,,limite_api,erro_marcado_anteriormente,,,
+264,Dudley R. Herschbach,Pessoa,Chemistry,1986,Dudley R. Herschbach,20743,,A5000346379,ORCID,identificado,nova_coleta_nome_compativel,Dudley R. Herschbach,,2026-12-06
+370,Peter Brian Medawar,Pessoa,Physiology or Medicine,1960,Peter Brian Medawar,20535,,A5112071111, | artigo OpenAlex: W1929691604,identificado,nova_coleta_nome_compativel,Peter Brian Medawar,,2026-12-06
+375,Sir John Carew Eccles,Pessoa,Physiology or Medicine,1963,John Carew Eccles,20517,,, | artigo OpenAlex: W2068292097 W2073929966 W2097386801,conflito,coleta_anterior,,,
+944,Jacques Dubochet,Pessoa,Chemistry,2017,Jacques Dubochet,20038,,A5008622925,estudo de premios; ORCID,identificado,nova_coleta_nome_compativel,Jacques Dubochet,,2026-12-06
+198,Richard Kuhn,Pessoa,Chemistry,1938,Richard Kühn,19877,,A5069864999, | artigo OpenAlex: W2055831527,identificado,coleta_anterior,,,
+888,Peter W. Higgs,Pessoa,Physics,2013,Peter W. Higgs,19648,,A5103709169,estudo de premios | artigo OpenAlex: W2223433365,identificado,nova_coleta_nome_compativel,Peter W. Higgs,,2026-12-06
+159,Martinus J.G. Veltman,Pessoa,Physics,1999,Martinus J. G. Veltman,19512,,A5087850537, | artigo OpenAlex: W2125707848,identificado,coleta_anterior,,,
+395,Ulf von Euler,Pessoa,Physiology or Medicine,1970,Ulf S. von Euler,19501,,,,limite_api,coleta_anterior,,,
+681,John R. Hicks,Pessoa,Economic Sciences,1972,John Richard Hicks,19453,,,,limite_api,coleta_anterior,,,
+51,Percy Williams Bridgman,Pessoa,Physics,1946,Percy Williams Bridgman,19274,,A5035442844, | artigo OpenAlex: W2313216101,identificado,nova_coleta_nome_compativel,Percy Williams Bridgman,,2026-12-06
+135,Norman F. Ramsey,Pessoa,Physics,1989,Norman F. Ramsey,19084,,A5068702687, | artigo OpenAlex: W2012130053,identificado,nova_coleta_nome_compativel,Norman F. Ramsey,,2026-12-06
+851,Richard F. Heck,Pessoa,Chemistry,2010,Richard F. Heck,19082,,A5113728961, | artigo OpenAlex: W2093996981,identificado,nova_coleta_nome_compativel,Richard F. Heck,,2026-12-06
+19,Max von Laue,Pessoa,Physics,1914,Thomas Vogt,19002,x,A5040641598, | artigo OpenAlex: W2049080732,identificado,erro_marcado_anteriormente,,,
+350,Tadeus Reichstein,Pessoa,Physiology or Medicine,1950,T. Reichstein,18980,,A5066359670, | artigo OpenAlex: W2036574905,identificado,coleta_anterior,,,
+438,Gertrude B. Elion,Pessoa,Physiology or Medicine,1988,Gertrude B. Elion,18953,,A5012121429, | artigo OpenAlex: W2324396664,identificado,nova_coleta_nome_compativel,Gertrude B. Elion,,2026-12-06
+1013,John F. Clauser,Pessoa,Physics,2022,John F. Clauser,18698,,A5084511570,estudo de premios,identificado,nova_coleta_nome_compativel,John F. Clauser,,2026-12-06
+50,Wolfgang Pauli,Pessoa,Physics,1945,Wolfgang Ernst Friederich Pauli,18634,,A5112153934, | artigo OpenAlex: W2091489183,identificado,coleta_anterior,,,
+202,Otto Hahn,Pessoa,Chemistry,1944,Geert K. Moortgat,18304,x,A5062274657, | artigo OpenAlex: W2074403122,identificado,erro_marcado_anteriormente,,,
+353,Selman Abraham Waksman,Pessoa,Physiology or Medicine,1952,Selman A. Waksman,18280,,A5013043074, | artigo OpenAlex: W2039606811,identificado,coleta_anterior,,,
+755,Riccardo Giacconi,Pessoa,Physics,2002,R. Giacconi,18143,,A5090764693, | artigo OpenAlex: W2029634216,identificado,coleta_anterior,,,
+777,H. David Politzer,Pessoa,Physics,2004,H. David Politzer,18036,,A5032993578, | artigo OpenAlex: W2055032269,identificado,nova_coleta_nome_compativel,H. David Politzer,,2026-12-06
+197,Paul Karrer,Pessoa,Chemistry,1937,Paul Karrer,18011,,A5112818375, | artigo OpenAlex: W2163189310,identificado,nova_coleta_nome_compativel,Paul Karrer,,2026-12-06
+273,Sidney Altman,Pessoa,Chemistry,1989,Sidney Altman,17961,,A5003873129,ORCID | artigo OpenAlex: W2021333801,identificado,nova_coleta_nome_compativel,Sidney Altman,,2026-12-06
+920,Arthur B. McDonald,Pessoa,Physics,2015,A. B. McDonald,17959,,A5003241485,estudo de premios | artigo OpenAlex: W2137229134,identificado,coleta_anterior,,,
+367,Severo Ochoa,Pessoa,Physiology or Medicine,1959,Severo Ochoa,17757,,A5104366377, | artigo OpenAlex: W2206310676,identificado,nova_coleta_nome_compativel,Severo Ochoa,,2026-12-06
+1023,Philip H. Dybvig,Pessoa,Economic Sciences,2022,Philip H. Dybvig,17676,,A5022665670,ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Philip H. Dybvig,,2026-12-06
+216,Hermann Staudinger,Pessoa,Chemistry,1953,Hermann Staudinger,17582,,A5109985870, | artigo OpenAlex: W2076493833,identificado,nova_coleta_nome_compativel,Hermann Staudinger,,2026-12-06
+725,Kim Dae-jung,Pessoa,Peace,2000,Dae Jung Kim,17241,x,,,limite_api,erro_marcado_anteriormente,,,
+342,Hermann Joseph Muller,Pessoa,Physiology or Medicine,1946,Hermann Joseph Muller,17201,,A5109133313, | artigo OpenAlex: W2034764451,identificado,nova_coleta_nome_compativel,Hermann Joseph Muller,,2026-12-06
+248,Vladimir Prelog,Pessoa,Chemistry,1975,V. Prelog,17185,,A5059650171, | artigo OpenAlex: W2102110064,identificado,coleta_anterior,,,
+1066,Kenso Soai,Pessoa,Chemistry,2026,Kenso Soai,17108,,A5058976206,ORCID; cruzamento anterior,identificado,nova_coleta_nome_compativel,Kenso Soai,,2026-12-06
+590,Anatole France,Pessoa,Literature,1921,Anatole Lécuyer,17059,x,,,revisar,erro_marcado_anteriormente,,,
+253,Georg Wittig,Pessoa,Chemistry,1979,Georg Wittig,16891,,A5086359715, | artigo OpenAlex: W2153772742,identificado,nova_coleta_nome_compativel,Georg Wittig,,2026-12-06
+407,Renato Dulbecco,Pessoa,Physiology or Medicine,1975,Renato Dulbecco,16824,,A5112826065, | artigo OpenAlex: W2046171723,identificado,nova_coleta_nome_compativel,Renato Dulbecco,,2026-12-06
+428,Barbara McClintock,Pessoa,Physiology or Medicine,1983,Barbara McClintock,16673,,A5029209905, | artigo OpenAlex: W2221571340,identificado,nova_coleta_nome_compativel,Barbara McClintock,,2026-12-06
+120,Kai M. Siegbahn,Pessoa,Physics,1981,Kai Siegbahn,16263,,A5017996890, | artigo OpenAlex: W1993527439,identificado,coleta_anterior,,,
+662,Claude Simon,Pessoa,Literature,1985,C. Simon,16190,x,,,limite_api,erro_marcado_anteriormente,,,
+727,Herbert Kroemer,Pessoa,Physics,2000,H. Kroemer,16028,,,,limite_api,coleta_anterior,,,
+235,George Porter,Pessoa,Chemistry,1967,George Porter,15654,,A5082600490, | artigo OpenAlex: W2035481966,identificado,nova_coleta_nome_compativel,George Porter,,2026-12-06
+409,Baruch S. Blumberg,Pessoa,Physiology or Medicine,1976,Baruch S. Blumberg,15600,,A5030590633, | artigo OpenAlex: W2082505865,identificado,nova_coleta_nome_compativel,Baruch S. Blumberg,,2026-12-06
+815,Peter Grünberg,Pessoa,Physics,2007,P. Grünberg,15484,,A5029618808, | artigo OpenAlex: W2024347200,identificado,coleta_anterior,,,
+764,Paul C. Lauterbur,Pessoa,Physiology or Medicine,2003,Paul C. Lauterbur,15386,,A5077010419, | artigo OpenAlex: W2020623316,identificado,nova_coleta_nome_compativel,Paul C. Lauterbur,,2026-12-06
+266,John C. Polanyi,Pessoa,Chemistry,1986,John Charles Polanyi,15135,,A5027531932,ORCID | artigo OpenAlex: W1992840343,identificado,coleta_anterior,,,
+174,Alfred Werner,Pessoa,Chemistry,1913,Jochen Alfred Werner,15026,x,,,revisar,erro_marcado_anteriormente,,,
+716,William Vickrey,Pessoa,Economic Sciences,1996,William S. Vickrey,14852,,,,limite_api,coleta_anterior,,,
+720,Robert A. Mundell,Pessoa,Economic Sciences,1999,Robert Alexander Mundell,14847,,,,limite_api,coleta_anterior,,,
+324,Edgar Douglas Adrian,Pessoa,Physiology or Medicine,1932,E. D. Adrian,14838,,A5051584702, | artigo OpenAlex: W2101546115,identificado,coleta_anterior,,,
+384,Charles Brenton Huggins,Pessoa,Physiology or Medicine,1966,Charles Huggins,14826,,A5111513007, | artigo OpenAlex: W2108955823,identificado,coleta_anterior,,,
+239,Luis F. Leloir,Pessoa,Chemistry,1970,Luis Federico Leloir,14811,,A5109570430, | artigo OpenAlex: W1535002104,identificado,coleta_anterior,,,
+105,Burton Richter,Pessoa,Physics,1976,B. Richter,14736,,A5111475116, | artigo OpenAlex: W2035537487,identificado,coleta_anterior,,,
+229,Giulio Natta,Pessoa,Chemistry,1963,Giulio Natta,14669,,A5004409289, | artigo OpenAlex: W2584716243,identificado,nova_coleta_nome_compativel,Giulio Natta,,2026-12-06
+828,Toshihide Maskawa,Pessoa,Physics,2008,Toshihide Maskawa,14512,,A5071580792, | artigo OpenAlex: W2169090745,identificado,nova_coleta_nome_compativel,Toshihide Maskawa,,2026-12-06
+213,Glenn Theodore Seaborg,Pessoa,Chemistry,1951,Glenn Theodore Seaborg,14467,,A5005622777, | artigo OpenAlex: W2005101692,identificado,nova_coleta_nome_compativel,Glenn Theodore Seaborg,,2026-12-06
+843,Ada E. Yonath,Pessoa,Chemistry,2009,Ada Yonath,14222,,A5016847667,ORCID | artigo OpenAlex: W2092617311,identificado,coleta_anterior,,,
+119,Arthur Leonard Schawlow,Pessoa,Physics,1981,Arthur L. Schawlow,14209,,A5020129164, | artigo OpenAlex: W1612169323,identificado,nova_coleta_nome_compativel,Arthur L. Schawlow,,2026-12-06
+343,Carl Ferdinand Cori,Pessoa,Physiology or Medicine,1947,Carl F. Cori,14131,,A5108568908, | artigo OpenAlex: W1792813549,identificado,nova_coleta_nome_compativel,Carl F. Cori,,2026-12-06
+21,William Lawrence Bragg,Pessoa,Physics,1915,William Lawrence Bragg,13768,,A5111593587, | artigo OpenAlex: W2149044878,identificado,nova_coleta_nome_compativel,William Lawrence Bragg,,2026-12-06
+20,Sir William Henry Bragg,Pessoa,Physics,1915,William Lawrence Bragg,13759,x,,,limite_api,erro_marcado_anteriormente,,,
+75,Robert Hofstadter,Pessoa,Physics,1961,R. Hofstadter,13736,,A5014383473, | artigo OpenAlex: W1991093461,identificado,coleta_anterior,,,
+63,Willis Eugene Lamb,Pessoa,Physics,1955,Willis E. Lamb,13498,,A5076195943, | artigo OpenAlex: W2248814689,identificado,coleta_anterior,,,
+840,George E. Smith,Pessoa,Physics,2009,George Smith,13453,,A5048212308, | artigo OpenAlex: W2113742150,identificado,coleta_anterior,,,
+325,Thomas Hunt Morgan,Pessoa,Physiology or Medicine,1933,Thomas Hunt Morgan,13317,,A5103458617, | artigo OpenAlex: W2053878202,identificado,nova_coleta_nome_compativel,Thomas Hunt Morgan,,2026-12-06
+269,Charles J. Pedersen,Pessoa,Chemistry,1987,Charles J. Pedersen,13232,,A5063677220, | artigo OpenAlex: W2045288781,identificado,nova_coleta_nome_compativel,Charles J. Pedersen,,2026-12-06
+429,Niels K. Jerne,Pessoa,Physiology or Medicine,1984,Niels Kaj Jerne,13227,,A5083456626, | artigo OpenAlex: W2064008537,identificado,coleta_anterior,,,
+294,Ronald Ross,Pessoa,Physiology or Medicine,1902,Ronald K. Ross,13166,x,,,limite_api,erro_marcado_anteriormente,,,
+133,Melvin Schwartz,Pessoa,Physics,1988,Melvin M. Schwartz,12970,,A5074909955, | artigo OpenAlex: W2000744791,identificado,coleta_anterior,,,
+112,Robert Woodrow Wilson,Pessoa,Physics,1978,R. W. Wilson,12687,,A5028123846,ORCID | artigo OpenAlex: W1997756830,identificado,coleta_anterior,,,
+132,Leon M. Lederman,Pessoa,Physics,1988,Leon M. Lederman,12677,,A5046315734, | artigo OpenAlex: W2000744791,identificado,nova_coleta_nome_compativel,Leon M. Lederman,,2026-12-06
+98,Ivar Giaever,Pessoa,Physics,1973,Ivar Giæver,12647,,A5074066171, | artigo OpenAlex: W2073782888,identificado,coleta_anterior,,,
+766,Alexei Alexeyevich Abrikosov,Pessoa,Physics,2003,Alexei A. Abrikosov,12631,,A5111686980, | artigo OpenAlex: W1551093215,identificado,nova_coleta_nome_compativel,Alexei A. Abrikosov,,2026-12-06
+401,Konrad Lorenz,Pessoa,Physiology or Medicine,1973,Konrad Zacharias Lorenz,12571,,A5072331162, | artigo OpenAlex: W2331925520,identificado,coleta_anterior,,,
+781,Irwin Rose,Pessoa,Chemistry,2004,Irwin Rose Alencar de Menezes,12545,x,A5108289213, | artigo OpenAlex: W1968229731,identificado,erro_marcado_anteriormente,,,
+203,Artturi Ilmari Virtanen,Pessoa,Chemistry,1945,Artturi Ilmari Virtanen,12506,,A5103498219, | artigo OpenAlex: W1977745385,identificado,nova_coleta_nome_compativel,Artturi Ilmari Virtanen,,2026-12-06
+136,Hans G. Dehmelt,Pessoa,Physics,1989,Hans G. Dehmelt,12300,,A5054282961, | artigo OpenAlex: W2013364211,identificado,nova_coleta_nome_compativel,Hans G. Dehmelt,,2026-12-06
+289,Jens C. Skou,Pessoa,Chemistry,1997,Jens Chr. Skou,11925,,A5110862710, | artigo OpenAlex: W1976598416,identificado,coleta_anterior,,,
+200,Leopold Ruzicka,Pessoa,Chemistry,1939,L. Růžička,11911,,A5037272113, | artigo OpenAlex: W2072973533,identificado,coleta_anterior,,,
+1058,Joel Mokyr,Pessoa,Economic Sciences,2025,Joel Mokyr,11780,,A5110900731,estudo de premios,identificado,nova_coleta_nome_compativel,Joel Mokyr,,2026-12-06
+365,Edward Lawrie Tatum,Pessoa,Physiology or Medicine,1958,Edward Lawrie Tatum,11511,,A5063122237, | artigo OpenAlex: W1982444105,identificado,nova_coleta_nome_compativel,Edward Lawrie Tatum,,2026-12-06
+142,Georges Charpak,Pessoa,Physics,1992,Georges Charpak,11441,,A5003649130, | artigo OpenAlex: W2039785230,identificado,nova_coleta_nome_compativel,Georges Charpak,,2026-12-06
+340,Ernst Boris Chain,Pessoa,Physiology or Medicine,1945,Ernst Boris Chain,11415,,A5108629317, | artigo OpenAlex: W2090583956,identificado,nova_coleta_nome_compativel,Ernst Boris Chain,,2026-12-06
+439,George H. Hitchings,Pessoa,Physiology or Medicine,1988,George H. Hitchings,11187,,A5044855710, | artigo OpenAlex: W2324396664,identificado,nova_coleta_nome_compativel,George H. Hitchings,,2026-12-06
+30,James Franck,Pessoa,Physics,1925,Kathryn Levin,11141,x,A5111752605, | artigo OpenAlex: W1967383016,identificado,erro_marcado_anteriormente,,,
+162,Svante August Arrhenius,Pessoa,Chemistry,1903,Svante A. Arrhenius,11088,,,,limite_api,coleta_anterior,,,
+887,François Englert,Pessoa,Physics,2013,François Englert,10851,,A5109059719, | artigo OpenAlex: W2045120204,identificado,nova_coleta_nome_compativel,François Englert,,2026-12-06
+452,Edward B. Lewis,Pessoa,Physiology or Medicine,1995,E. B. Lewis,10648,,A5112790416, | artigo OpenAlex: W2006788765,identificado,coleta_anterior,,,
+176,Richard Martin Willstätter,Pessoa,Chemistry,1915,Richard Willstätter,10567,,A5026203400, | artigo OpenAlex: W1973911009,identificado,coleta_anterior,,,
+962,Donna Strickland,Pessoa,Physics,2018,Donna T. Strickland,10555,,,estudo de premios; ORCID,conflito,coleta_anterior,,,
+393,Salvador E. Luria,Pessoa,Physiology or Medicine,1969,Salvador E. Luria,10103,,A5065465782, | artigo OpenAlex: W2170343590,identificado,nova_coleta_nome_compativel,Salvador E. Luria,,2026-12-06
+99,Brian David Josephson,Pessoa,Physics,1973,Brian D. Josephson,10101,,A5101426062,ORCID | artigo OpenAlex: W2566706182,identificado,coleta_anterior,,,
+224,Willard Frank Libby,Pessoa,Chemistry,1960,W. F. Libby,10058,,A5034422732, | artigo OpenAlex: W2013668561,identificado,coleta_anterior,,,
+391,Max Delbrück,Pessoa,Physiology or Medicine,1969,M. Delbrück,10000,,A5110213709, | artigo OpenAlex: W2170343590,identificado,coleta_anterior,,,
+188,Hans Fischer,Pessoa,Chemistry,1930,Hans Fischer,9962,,A5111485167, | artigo OpenAlex: W1970922599,identificado,nova_coleta_nome_compativel,Hans Fischer,,2026-12-06
+364,George Wells Beadle,Pessoa,Physiology or Medicine,1958,George Wells Beadle,9594,,A5052135945, | artigo OpenAlex: W1982444105,identificado,nova_coleta_nome_compativel,George Wells Beadle,,2026-12-06
+383,Peyton Rous,Pessoa,Physiology or Medicine,1966,Peyton Rous,9585,,A5040080492, | artigo OpenAlex: W2050973237,identificado,nova_coleta_nome_compativel,Peyton Rous,,2026-12-06
+37,Sir Chandrasekhara Venkata Raman,Pessoa,Physics,1930,Chandrasekhara Venkata Raman,9483,,A5108634248, | artigo OpenAlex: W1969188548,identificado,coleta_anterior,,,
+167,Ernest Rutherford,Pessoa,Chemistry,1908,E. Rutherford,9429,,A5113946075, | artigo OpenAlex: W2035526860,identificado,coleta_anterior,,,
+139,Henry W. Kendall,Pessoa,Physics,1990,Henry W. Kendall,9391,,A5020205138, | artigo OpenAlex: W2067610198,identificado,nova_coleta_nome_compativel,Henry W. Kendall,,2026-12-06
+49,Isidor Isaac Rabi,Pessoa,Physics,1944,Isidor Isaac Rabi,9313,,A5068549714, | artigo OpenAlex: W2037363234,identificado,nova_coleta_nome_compativel,Isidor Isaac Rabi,,2026-12-06
+388,Robert W. Holley,Pessoa,Physiology or Medicine,1968,Robert W. Holley,9263,,A5035909625, | artigo OpenAlex: W2024412145,identificado,nova_coleta_nome_compativel,Robert W. Holley,,2026-12-06
+103,Ben Roy Mottelson,Pessoa,Physics,1975,Ben R. Mottelson,9223,,A5026419837, | artigo OpenAlex: W2093806366,identificado,coleta_anterior,,,
+414,Werner Arber,Pessoa,Physiology or Medicine,1978,Werner Arber,9141,,A5032554900, | artigo OpenAlex: W1518906504,identificado,nova_coleta_nome_compativel,Werner Arber,,2026-12-06
+48,Otto Stern,Pessoa,Physics,1943,Otto Stern,9077,,A5113947643, | artigo OpenAlex: W2069807188,identificado,nova_coleta_nome_compativel,Otto Stern,,2026-12-06
+385,Ragnar Granit,Pessoa,Physiology or Medicine,1967,Raǵnar Granit,8980,,A5109098348, | artigo OpenAlex: W2061401540,identificado,coleta_anterior,,,
+437,Sir James W. Black,Pessoa,Physiology or Medicine,1988,James Whyte Black,8931,,A5110411584, | artigo OpenAlex: W2438406666,identificado,coleta_anterior,,,
+374,Maurice Hugh Frederick Wilkins,Pessoa,Physiology or Medicine,1962,M. H. F. Wilkins,8901,,A5110085423, | artigo OpenAlex: W40351497,identificado,coleta_anterior,,,
+209,William Francis Giauque,Pessoa,Chemistry,1949,William F. Giauque,8766,,A5033850368, | artigo OpenAlex: W1621230895,identificado,coleta_anterior,,,
+228,Karl Ziegler,Pessoa,Chemistry,1963,K. Ziegler,8742,,A5061196658, | artigo OpenAlex: W2154165252,identificado,coleta_anterior,,,
+227,John Cowdery Kendrew,Pessoa,Chemistry,1962,John Cowdery Kendrew,8713,,A5051150473,cruzamento anterior | artigo OpenAlex: W2004436328,identificado,nova_coleta_nome_compativel,John Cowdery Kendrew,,2026-12-06
+111,Arno Allan Penzias,Pessoa,Physics,1978,Arno Allan Penzias,8660,,A5109860341, | artigo OpenAlex: W1997756830,identificado,nova_coleta_nome_compativel,Arno Allan Penzias,,2026-12-06
+326,George Hoyt Whipple,Pessoa,Physiology or Medicine,1934,George Hoyt Whipple,8477,,A5045033585, | artigo OpenAlex: W2073211398,identificado,nova_coleta_nome_compativel,George Hoyt Whipple,,2026-12-06
+211,Kurt Alder,Pessoa,Chemistry,1950,Kurt Alder,8465,,A5057232011, | artigo OpenAlex: W2000547662,identificado,nova_coleta_nome_compativel,Kurt Alder,,2026-12-06
+1042,Han Kang,Pessoa,Literature,2024,Han K. Kang,8385,,,,limite_api,coleta_anterior,,,
+208,Arne Wilhelm Kaurin Tiselius,Pessoa,Chemistry,1948,Arne Tiselius,8309,,A5020892563, | artigo OpenAlex: W2094419713,identificado,coleta_anterior,,,
+356,John Franklin Enders,Pessoa,Physiology or Medicine,1954,John F. Enders,8127,,A5103579514, | artigo OpenAlex: W2010653647,identificado,coleta_anterior,,,
+637,Jean-Paul Sartre,Pessoa,Literature,1964,Jean‐Paul Sartre,7931,,,,limite_api,coleta_anterior,,,
+620,William Faulkner,Pessoa,Literature,1949,Bill Faulkner,7921,x,,,limite_api,erro_marcado_anteriormente,,,
+91,Hannes Olof Gösta Alfvén,Pessoa,Physics,1970,Hannes Alfvén,7921,,A5110126522, | artigo OpenAlex: W2049973561,identificado,coleta_anterior,,,
+357,Thomas Huckle Weller,Pessoa,Physiology or Medicine,1954,Thomas H. Weller,7879,,A5110189596, | artigo OpenAlex: W2010653647,identificado,nova_coleta_nome_compativel,Thomas H. Weller,,2026-12-06
+76,Rudolf Ludwig Mössbauer,Pessoa,Physics,1961,Rudolf L. Mössbauer,7867,,A5041516104, | artigo OpenAlex: W1975427885,identificado,coleta_anterior,,,
+362,Dickinson W. Richards,Pessoa,Physiology or Medicine,1956,Dickinson W. Richards,7774,,A5003482340, | artigo OpenAlex: W2466595599,identificado,nova_coleta_nome_compativel,Dickinson W. Richards,,2026-12-06
+146,Clifford G. Shull,Pessoa,Physics,1994,C. G. Shull,7621,,A5058128161, | artigo OpenAlex: W1970822797,identificado,coleta_anterior,,,
+916,William C. Campbell,Pessoa,Physiology or Medicine,2015,William C. Campbell,7475,,A5018339760,estudo de premios | artigo OpenAlex: W2112130390,identificado,nova_coleta_nome_compativel,William C. Campbell,,2026-12-06
+143,Russell A. Hulse,Pessoa,Physics,1993,Russell A Hulse,7460,,A5015145579, | artigo OpenAlex: W2019709661,identificado,coleta_anterior,,,
+339,Sir Alexander Fleming,Pessoa,Physiology or Medicine,1945,Alexander Fleming,7362,,A5108481774, | artigo OpenAlex: W2063872143,identificado,coleta_anterior,,,
+499,Arthur Henderson,Pessoa,Peace,1934,Amanda Jane Henderson,7310,x,,,limite_api,erro_marcado_anteriormente,,,
+794,Yves Chauvin,Pessoa,Chemistry,2005,Yves Chauvin,7298,,A5106409475, | artigo OpenAlex: W1621500924,identificado,nova_coleta_nome_compativel,Yves Chauvin,,2026-12-06
+500,Carl von Ossietzky,Pessoa,Peace,1935,Svend‐Age Biehs,7029,x,,,limite_api,erro_marcado_anteriormente,,,
+79,Maria Goeppert Mayer,Pessoa,Physics,1963,Maria Goeppert Mayer,6990,,A5011711444, | artigo OpenAlex: W1985289694,identificado,nova_coleta_nome_compativel,Maria Goeppert Mayer,,2026-12-06
+741,William S. Knowles,Pessoa,Chemistry,2001,William S. Knowles,6979,,A5048820883, | artigo OpenAlex: W1969082645,identificado,nova_coleta_nome_compativel,William S. Knowles,,2026-12-06
+695,James Tobin,Pessoa,Economic Sciences,1981,James F. Tobin,6897,x,,,limite_api,erro_marcado_anteriormente,,,
+247,John Warcup Cornforth,Pessoa,Chemistry,1975,J. W. Cornforth,6832,,,,limite_api,coleta_anterior,,,
+101,Antony Hewish,Pessoa,Physics,1974,Antony Hewish,6753,,A5043581834, | artigo OpenAlex: W2018280393,identificado,nova_coleta_nome_compativel,Antony Hewish,,2026-12-06
+648,Patrick White,Pessoa,Literature,1973,Patrick Thomas White,6636,x,,,limite_api,erro_marcado_anteriormente,,,
+145,Bertram N. Brockhouse,Pessoa,Physics,1994,B. N. Brockhouse,6633,,A5039701235, | artigo OpenAlex: W2065464894,identificado,coleta_anterior,,,
+204,James Batcheller Sumner,Pessoa,Chemistry,1946,James B. Sumner,6625,,A5013711522, | artigo OpenAlex: W1511494479,identificado,coleta_anterior,,,
+263,Jerome Karle,Pessoa,Chemistry,1985,Jerome Karle,6589,,A5112270334, | artigo OpenAlex: W2011912423,identificado,nova_coleta_nome_compativel,Jerome Karle,,2026-12-06
+60,Frits Zernike,Pessoa,Physics,1953,F. Zernike,6571,,A5067247920, | artigo OpenAlex: W2031478061,identificado,coleta_anterior,,,
+238,Odd Hassel,Pessoa,Chemistry,1969,Odd Hassel,6397,,A5034143666, | artigo OpenAlex: W2050318825,identificado,nova_coleta_nome_compativel,Odd Hassel,,2026-12-06
+418,Godfrey N. Hounsfield,Pessoa,Physiology or Medicine,1979,Godfrey Newbold Hounsfield,6384,,A5108463138, | artigo OpenAlex: W2123169298,identificado,coleta_anterior,,,
+686,Leonid Vitaliyevich Kantorovich,Pessoa,Economic Sciences,1975,Leonid V. Kantorovich,6322,,,,limite_api,coleta_anterior,,,
+690,James E. Meade,Pessoa,Economic Sciences,1977,James Edward Meade,6273,,,,limite_api,coleta_anterior,,,
+210,Otto Paul Hermann Diels,Pessoa,Chemistry,1950,Otto Diels,6263,,A5027048127, | artigo OpenAlex: W2000547662,identificado,coleta_anterior,,,
+64,Polykarp Kusch,Pessoa,Physics,1955,Polykarp Kusch,6253,,A5019169301, | artigo OpenAlex: W2015930212,identificado,nova_coleta_nome_compativel,Polykarp Kusch,,2026-12-06
+137,Wolfgang Paul,Pessoa,Physics,1989,Wolfgang Paul,6167,,A5047727282, | artigo OpenAlex: W2087165126,identificado,nova_coleta_nome_compativel,Wolfgang Paul,,2026-12-06
+230,Dorothy Crowfoot Hodgkin,Pessoa,Chemistry,1964,Dorothy Crowfoot Hodgkin,6116,,A5109169384, | artigo OpenAlex: W1986091806,identificado,nova_coleta_nome_compativel,Dorothy Crowfoot Hodgkin,,2026-12-06
+338,Herbert Spencer Gasser,Pessoa,Physiology or Medicine,1944,Herbert S. Gasser,6073,,A5006416610, | artigo OpenAlex: W2566908111,identificado,coleta_anterior,,,
+33,Arthur Holly Compton,Pessoa,Physics,1927,Arthur Holly Compton,6042,,A5047440561, | artigo OpenAlex: W2051374510,identificado,nova_coleta_nome_compativel,Arthur Holly Compton,,2026-12-06
+219,Sir Cyril Norman Hinshelwood,Pessoa,Chemistry,1956,Cyril Norman Hinshelwood,6020,,A5033359230, | artigo OpenAlex: W2096700677,identificado,coleta_anterior,,,
+336,Edward Adelbert Doisy,Pessoa,Physiology or Medicine,1943,Edward A. Doisy,5990,,A5111368343, | artigo OpenAlex: W2466898066,identificado,coleta_anterior,,,
+234,Ronald George Wreyford Norrish,Pessoa,Chemistry,1967,Ronald George Wreyford Norrish,5906,,A5061978447, | artigo OpenAlex: W2035481966,identificado,nova_coleta_nome_compativel,Ronald George Wreyford Norrish,,2026-12-06
+386,Haldan Keffer Hartline,Pessoa,Physiology or Medicine,1967,H. K. Hartline,5726,,A5006716330, | artigo OpenAlex: W2152164341,identificado,coleta_anterior,,,
+205,John Howard Northrop,Pessoa,Chemistry,1946,John H. Northrop,5624,,A5059276748, | artigo OpenAlex: W2013282061,identificado,nova_coleta_nome_compativel,John H. Northrop,,2026-12-06
+178,Walther Hermann Nernst,Pessoa,Chemistry,1920,Walther Nernst,5584,,A5041162507, | artigo OpenAlex: W2059200827,identificado,coleta_anterior,,,
+67,Walter Houser Brattain,Pessoa,Physics,1956,Walter Houser Brattain,5508,,A5027643641, | artigo OpenAlex: W2066255432,identificado,nova_coleta_nome_compativel,Walter Houser Brattain,,2026-12-06
+150,Douglas D. Osheroff,Pessoa,Physics,1996,D. D. Osheroff,5429,,A5023092855, | artigo OpenAlex: W1985120730,identificado,coleta_anterior,,,
+206,Wendell Meredith Stanley,Pessoa,Chemistry,1946,W. M. Stanley,5285,,A5027448493, | artigo OpenAlex: W2734553823,identificado,coleta_anterior,,,
+117,Val Logsdon Fitch,Pessoa,Physics,1980,Val L. Fitch,5271,,A5112731354, | artigo OpenAlex: W2078141585,identificado,coleta_anterior,,,
+201,George de Hevesy,Pessoa,Chemistry,1943,Georg von Hevesy,5170,,A5111857677, | artigo OpenAlex: W1493302394,identificado,coleta_anterior,,,
+28,Robert Andrews Millikan,Pessoa,Physics,1923,Robert Andrews Millikan,5135,,A5111890695, | artigo OpenAlex: W2063658535,identificado,nova_coleta_nome_compativel,Robert Andrews Millikan,,2026-12-06
+297,Robert Koch,Pessoa,Physiology or Medicine,1905,Robert L. Koch,5121,x,,,limite_api,erro_marcado_anteriormente,,,
+379,Feodor Lynen,Pessoa,Physiology or Medicine,1964,Feodor Lynen,5051,,A5107094688, | artigo OpenAlex: W1965802835,identificado,nova_coleta_nome_compativel,Feodor Lynen,,2026-12-06
+934,Juan Manuel Santos,Pessoa,Peace,2016,Juan M. Santos,5031,,,,limite_api,coleta_anterior,,,
+653,Vicente Aleixandre,Pessoa,Literature,1977,Vicente Aleixandre Benites-Zapata,4998,x,,,limite_api,erro_marcado_anteriormente,,,
+329,Hans Spemann,Pessoa,Physiology or Medicine,1935,Hans Spemann,4947,,A5021930742, | artigo OpenAlex: W2048075051,identificado,nova_coleta_nome_compativel,Hans Spemann,,2026-12-06
+320,Sir Frederick Gowland Hopkins,Pessoa,Physiology or Medicine,1929,Frederick Gowland Hopkins,4821,,A5058687221, | artigo OpenAlex: W1987612499,identificado,coleta_anterior,,,
+930,J. Michael Kosterlitz,Pessoa,Physics,2016,John Michael Kosterlitz,4626,,,estudo de premios; ORCID | artigo OpenAlex: W2086860422,conflito,coleta_anterior,,,
+102,Aage Niels Bohr,Pessoa,Physics,1975,Aage Bohr,4489,,A5103347189, | artigo OpenAlex: W2093806366,identificado,coleta_anterior,,,
+41,James Chadwick,Pessoa,Physics,1935,James Chadwick,4416,,A5042900711, | artigo OpenAlex: W2167908904,identificado,nova_coleta_nome_compativel,James Chadwick,,2026-12-06
+337,Joseph Erlanger,Pessoa,Physiology or Medicine,1944,Joseph Erlanger,4315,,A5016962982, | artigo OpenAlex: W2566908111,identificado,nova_coleta_nome_compativel,Joseph Erlanger,,2026-12-06
+2,Hendrik Antoon Lorentz,Pessoa,Physics,1902,H. A. Lorentz,4271,,,,limite_api,coleta_anterior,,,
+417,Allan M. Cormack,Pessoa,Physiology or Medicine,1979,Allan Martins Cormack,4255,,A5029051742, | artigo OpenAlex: W2004804713,identificado,coleta_anterior,,,
+73,Owen Chamberlain,Pessoa,Physics,1959,O. Chamberlain,4203,,A5042538706, | artigo OpenAlex: W2026016239,identificado,coleta_anterior,,,
+381,André Lwoff,Pessoa,Physiology or Medicine,1965,Andre Michel Lwoff,4168,,A5046682441, | artigo OpenAlex: W2064792424,identificado,coleta_anterior,,,
+43,Carl David Anderson,Pessoa,Physics,1936,Carl D. Anderson,4135,,A5109894033, | artigo OpenAlex: W1984005161,identificado,coleta_anterior,,,
+349,Edward Calvin Kendall,Pessoa,Physiology or Medicine,1950,Edward Calvin Kendall,4132,,A5103333722, | artigo OpenAlex: W2091033683,identificado,nova_coleta_nome_compativel,Edward Calvin Kendall,,2026-12-06
+351,Philip Showalter Hench,Pessoa,Physiology or Medicine,1950,Philip S. Hench,4019,,A5080055556, | artigo OpenAlex: W2410362701,identificado,coleta_anterior,,,
+531,Le Duc Tho ,Pessoa,Peace,1973,Tho Le-Duc,4003,x,,,limite_api,erro_marcado_anteriormente,,,
+125,Simon van der Meer,Pessoa,Physics,1984,С. ван дер Меер,3987,,,,limite_api,coleta_anterior,,,
+918,Tu Youyou,Pessoa,Physiology or Medicine,2015,Youyou Tu,3955,,A5010459426,estudo de premios,identificado,coleta_anterior,,,
+331,Otto Loewi,Pessoa,Physiology or Medicine,1936,O. Loewi,3769,,,,limite_api,coleta_anterior,,,
+262,Herbert A. Hauptman,Pessoa,Chemistry,1985,Herbert A. Hauptman,3693,,A5084474101, | artigo OpenAlex: W2011912423,identificado,nova_coleta_nome_compativel,Herbert A. Hauptman,,2026-12-06
+169,Otto Wallach,Pessoa,Chemistry,1910,O. Wallach,3645,,,,limite_api,coleta_anterior,,,
+309,Jules Bordet,Pessoa,Physiology or Medicine,1919,Jules Jean Baptiste Vincent Bordet,3553,,,,limite_api,coleta_anterior,,,
+34,Charles Thomson Rees Wilson,Pessoa,Physics,1927,Charles Thomson Rees Wilson,3399,,A5103532205,cruzamento anterior | artigo OpenAlex: W1990379124,identificado,nova_coleta_nome_compativel,Charles Thomson Rees Wilson,,2026-12-06
+524,Martin Luther King Jr.,Pessoa,Peace,1964,Martín Luther King,3294,,,,limite_api,coleta_anterior,,,
+55,Cecil Frank Powell,Pessoa,Physics,1950,Cecil Frank Powell,3285,,A5002865454, | artigo OpenAlex: W2101266762,identificado,nova_coleta_nome_compativel,Cecil Frank Powell,,2026-12-06
+763,John M. Coetzee,Pessoa,Literature,2003,John Maxwell Coetzee,3216,,,,limite_api,coleta_anterior,,,
+663,Wole Soyinka,Pessoa,Literature,1986,Wolé Soyinka,3097,,,,limite_api,coleta_anterior,,,
+666,Camilo José Cela,Pessoa,Literature,1989,Camilo J. Cela‐Conde,3095,x,,,limite_api,erro_marcado_anteriormente,,,
+127,Ernst Ruska,Pessoa,Physics,1986,Ernst Ruska,3084,,A5078172315, | artigo OpenAlex: W2120730528,identificado,nova_coleta_nome_compativel,Ernst Ruska,,2026-12-06
+334,Gerhard Domagk,Pessoa,Physiology or Medicine,1939,Gerhard Domagk,3059,,A5108393610, | artigo OpenAlex: W2039414773,identificado,nova_coleta_nome_compativel,Gerhard Domagk,,2026-12-06
+978,Akira Yoshino,Pessoa,Chemistry,2019,Akira Yoshino,3021,,A5103185273,estudo de premios,identificado,nova_coleta_nome_compativel,Akira Yoshino,,2026-12-06
+44,Clinton Joseph Davisson,Pessoa,Physics,1937,Clinton J. Davisson,3000,,A5043851040, | artigo OpenAlex: W2059898013,identificado,coleta_anterior,,,
+80,J. Hans D. Jensen,Pessoa,Physics,1963,J. Hans D. Jensen,2960,,A5033192767, | artigo OpenAlex: W1983767566,identificado,nova_coleta_nome_compativel,J. Hans D. Jensen,,2026-12-06
+358,Frederick Chapman Robbins,Pessoa,Physiology or Medicine,1954,Frederick C. Robbins,2914,,A5065034781, | artigo OpenAlex: W2010653647,identificado,nova_coleta_nome_compativel,Frederick C. Robbins,,2026-12-06
+84,Sin-Itiro Tomonaga,Pessoa,Physics,1965,Sin‐itiro Tomonaga,2896,,, | artigo OpenAlex: W2035127450 W2080044952,conflito,coleta_anterior,,,
+566,John Hume,Pessoa,Peace,1998,D. J. Hume,2861,x,,,limite_api,erro_marcado_anteriormente,,,
+183,The (Theodor) Svedberg,Pessoa,Chemistry,1926,The Svedberg,2857,,, | artigo OpenAlex: W2329751713 W2334422461,conflito,coleta_anterior,,,
+327,George Richards Minot,Pessoa,Physiology or Medicine,1934,George Richards Minot,2854,,A5113268786, | artigo OpenAlex: W2034899879,identificado,nova_coleta_nome_compativel,George Richards Minot,,2026-12-06
+53,Patrick Maynard Stuart Blackett,Pessoa,Physics,1948,P. M. S. Blackett,2831,,A5040927725, | artigo OpenAlex: W2161454420,identificado,coleta_anterior,,,
+15,Johannes Diderik van der Waals,Pessoa,Physics,1910,J. D. van der Waals,2753,,,,limite_api,coleta_anterior,,,
+1067,Anne Carson,Pessoa,Literature,2026,Carolee Anne Carson,2723,x,,,limite_api,erro_marcado_anteriormente,,,
+62,Walther Bothe,Pessoa,Physics,1954,W. Bothe,2691,,A5108426522, | artigo OpenAlex: W1986884324,identificado,coleta_anterior,,,
+47,Ernest Orlando Lawrence,Pessoa,Physics,1939,Ernest Orlando Lawrence,2685,,A5111854489, | artigo OpenAlex: W2050884299,identificado,nova_coleta_nome_compativel,Ernest Orlando Lawrence,,2026-12-06
+212,Edwin Mattison McMillan,Pessoa,Chemistry,1951,Edwin M. McMillan,2658,,A5108662232, | artigo OpenAlex: W2065744907,identificado,coleta_anterior,,,
+180,Francis William Aston,Pessoa,Chemistry,1922,Francis William Aston,2618,,A5090137942, | artigo OpenAlex: W1988815563,identificado,nova_coleta_nome_compativel,Francis William Aston,,2026-12-06
+352,Max Theiler,Pessoa,Physiology or Medicine,1951,Max Theiler,2617,,A5043974167, | artigo OpenAlex: W2013142695,identificado,nova_coleta_nome_compativel,Max Theiler,,2026-12-06
+74,Donald Arthur Glaser,Pessoa,Physics,1960,Donald A. Glaser,2483,,A5011724078, | artigo OpenAlex: W2053131619,identificado,nova_coleta_nome_compativel,Donald A. Glaser,,2026-12-06
+689,Bertil Ohlin,Pessoa,Economic Sciences,1977,Bertil Gotthard Ohlin,2426,,,,limite_api,coleta_anterior,,,
+399,Rodney R. Porter,Pessoa,Physiology or Medicine,1972,Rodney Robert Porter,2417,,A5103427668, | artigo OpenAlex: W2002472297,identificado,coleta_anterior,,,
+87,Alfred Kastler,Pessoa,Physics,1966,Alfred Kastler,2316,,A5108712478, | artigo OpenAlex: W2288464606,identificado,nova_coleta_nome_compativel,Alfred Kastler,,2026-12-06
+315,Willem Einthoven,Pessoa,Physiology or Medicine,1924,Willem Einthoven,2276,,A5013691349, | artigo OpenAlex: W1967506984,identificado,nova_coleta_nome_compativel,Willem Einthoven,,2026-12-06
+35,Owen Willans Richardson,Pessoa,Physics,1928,Owen Willans Richardson,2169,,A5104048855, | artigo OpenAlex: W2019586426,identificado,nova_coleta_nome_compativel,Owen Willans Richardson,,2026-12-06
+223,Jaroslav Heyrovsky,Pessoa,Chemistry,1959,J. Heyrovský,2080,,A5006208227, | artigo OpenAlex: W2160441152,identificado,coleta_anterior,,,
+345,Bernardo Alberto Houssay,Pessoa,Physiology or Medicine,1947,Bernardo Alberto Houssay,2079,,A5112052280, | artigo OpenAlex: W2086536469,identificado,nova_coleta_nome_compativel,Bernardo Alberto Houssay,,2026-12-06
+179,Frederick Soddy,Pessoa,Chemistry,1921,Frederick Soddy,2056,,A5053765594, | artigo OpenAlex: W2028328651,identificado,nova_coleta_nome_compativel,Frederick Soddy,,2026-12-06
+314,John James Rickard Macleod,Pessoa,Physiology or Medicine,1923,J. J. R. Macleod,2050,,A5103633627, | artigo OpenAlex: W2067452182,identificado,coleta_anterior,,,
+72,Emilio Gino Segrè,Pessoa,Physics,1959,Emilio G. Segrè,2002,,A5103580116, | artigo OpenAlex: W2026016239,identificado,nova_coleta_nome_compativel,Emilio G. Segrè,,2026-12-06
+363,Daniel Bovet,Pessoa,Physiology or Medicine,1957,Daniel Bovet,1981,,A5042775842, | artigo OpenAlex: W2315961347,identificado,nova_coleta_nome_compativel,Daniel Bovet,,2026-12-06
+844,Herta Müller,Pessoa,Literature,2009,Marina E. H. Müller,1976,x,,,limite_api,erro_marcado_anteriormente,,,
+966,Denis Mukwege,Pessoa,Peace,2018,Denis Mukengere Mukwege,1943,,A5025801729,ORCID,identificado,coleta_anterior,,,
+182,Richard Adolf Zsigmondy,Pessoa,Chemistry,1925,Ríchard Zsigmondy,1881,,A5023483563, | artigo OpenAlex: W1981124145,identificado,coleta_anterior,,,
+42,Victor Franz Hess,Pessoa,Physics,1936,Victor Francis Hess,1849,,,,limite_api,coleta_anterior,,,
+880,Mo Yan,Pessoa,Literature,2012,Yan Mo,1830,x,,,limite_api,erro_marcado_anteriormente,,,
+1048,Frederick J. Ramsdell,Pessoa,Physiology or Medicine,2025,F J Ramsdell,1829,,A5050752577,estudo de premios; cruzamento anterior,identificado,coleta_anterior,,,
+163,Sir William Ramsay,Pessoa,Chemistry,1904,William Ramsay,1810,,,,limite_api,coleta_anterior,,,
+134,Jack Steinberger,Pessoa,Physics,1988,J. Steinberger,1744,,A5113638498, | artigo OpenAlex: W2000744791,identificado,coleta_anterior,,,
+557,Yasser Arafat,Pessoa,Peace,1994,Yasser Arafat Payne,1742,x,,,limite_api,erro_marcado_anteriormente,,,
+45,George Paget Thomson,Pessoa,Physics,1937,George Paget Thomson,1731,,A5113975792, | artigo OpenAlex: W1999033607,identificado,nova_coleta_nome_compativel,George Paget Thomson,,2026-12-06
+54,Hideki Yukawa,Pessoa,Physics,1949,Hideki Yukawa,1716,,A5110090983, | artigo OpenAlex: W2052690769,identificado,nova_coleta_nome_compativel,Hideki Yukawa,,2026-12-06
+627,Juan Ramón Jiménez,Pessoa,Literature,1956,Juan‐Ramón Jiménez,1698,,,,limite_api,coleta_anterior,,,
+3,Pieter Zeeman,Pessoa,Physics,1902,P. Zeeman,1632,,A5086631495, | artigo OpenAlex: W2033829601,identificado,coleta_anterior,,,
+24,Johannes Stark,Pessoa,Physics,1919,J. Stark,1544,,A5041416871, | artigo OpenAlex: W2171194731,identificado,coleta_anterior,,,
+186,Arthur Harden,Pessoa,Chemistry,1929,Arthur Harden,1387,,A5113762277, | artigo OpenAlex: W1976820754,identificado,nova_coleta_nome_compativel,Arthur Harden,,2026-12-06
+548,Elie Wiesel,Pessoa,Peace,1986,Élie Wiesel,1223,,,,limite_api,coleta_anterior,,,
+304,Albrecht Kossel,Pessoa,Physiology or Medicine,1910,Albrecht H. Kossel,1199,,,,revisar,coleta_anterior,,,
+726,Zhores I. Alferov,Pessoa,Physics,2000,Жорес Иванович Алферов,1091,,A5112712563, | artigo OpenAlex: W2078503440,identificado,coleta_anterior,,,
+546,Desmond Mpilo Tutu,Pessoa,Peace,1984,Desmond Tutu,975,,,,limite_api,coleta_anterior,,,
+193,Frédéric Joliot,Pessoa,Chemistry,1935,F. Joliot,973,,A5067500746, | artigo OpenAlex: W1973083520,identificado,coleta_anterior,,,
+817,Doris Lessing,Pessoa,Literature,2007,Doris May Lessing,950,,,,limite_api,coleta_anterior,,,
+22,Charles Glover Barkla,Pessoa,Physics,1917,Charles Glover Barkla,946,,A5023621480, | artigo OpenAlex: W2087929793,identificado,nova_coleta_nome_compativel,Charles Glover Barkla,,2026-12-06
+783,Wangari Muta Maathai,Pessoa,Peace,2004,Wangari Maathai,923,,,,limite_api,coleta_anterior,,,
+160,Jacobus Henricus van 't Hoff,Pessoa,Chemistry,1901,J. H. van‘t Hoff,874,,,,limite_api,coleta_anterior,,,
+175,Theodore William Richards,Pessoa,Chemistry,1914,Theodore William Richards,864,,A5112362648, | artigo OpenAlex: W2089851537,identificado,nova_coleta_nome_compativel,Theodore William Richards,,2026-12-06
+16,Wilhelm Wien,Pessoa,Physics,1911,btb Verlag (TB),829,x,, | artigo OpenAlex: W2008486240 W2061674793,conflito,erro_marcado_anteriormente,,,
+584,Romain Rolland,Pessoa,Literature,1915,Romain Rolland Golgher,744,x,,,limite_api,erro_marcado_anteriormente,,,
+728,Jack S. Kilby,Pessoa,Physics,2000,J. S. Kilby,721,,A5025589417, | artigo OpenAlex: W2015233893,identificado,coleta_anterior,,,
+328,William Parry Murphy,Pessoa,Physiology or Medicine,1934,William P. Murphy,695,,A5103116165, | artigo OpenAlex: W2034899879,identificado,nova_coleta_nome_compativel,William P. Murphy,,2026-12-06
+181,Fritz Pregl,Pessoa,Chemistry,1923,Fritƶ Pregl,685,,,,limite_api,coleta_anterior,,,
+587,Henrik Pontoppidan,Pessoa,Literature,1917,Niels Henrik Pontoppidan,674,x,,,limite_api,erro_marcado_anteriormente,,,
+32,Jean Baptiste Perrin,Pessoa,Physics,1926,Jean‐Baptiste Perrin,629,x,,,limite_api,erro_marcado_anteriormente,,,
+543,Alva Myrdal,Pessoa,Peace,1982,Alva Reimer Myrdal,621,,A5042969200,,candidato_nome,coleta_anterior,,,
+13,Guglielmo Marconi,Pessoa,Physics,1909,D. Pasciuto,582,x,,,limite_api,erro_marcado_anteriormente,,,
+532,Seán MacBride,Pessoa,Peace,1974,Seán MacBride‐Stewart,553,x,,,limite_api,erro_marcado_anteriormente,,,
+104,Leo James Rainwater,Pessoa,Physics,1975,L.J. Rainwater,535,,, | artigo OpenAlex: W1970182043 W1971823439,conflito,coleta_anterior,,,
+567,David Trimble,Pessoa,Peace,1998,David W. Trimble,495,,,,limite_api,coleta_anterior,,,
+552,Mikhail Sergeyevich Gorbachev,Pessoa,Peace,1990,Mikhail S. Gorbachev,489,,,,limite_api,coleta_anterior,,,
+665,Naguib Mahfouz,Pessoa,Literature,1988,Naguib Pasha Mahfouz,481,,,,limite_api,coleta_anterior,,,
+12,Gabriel Lippmann,Pessoa,Physics,1908,Gabriel Jonas Lippmann,479,,,,limite_api,coleta_anterior,,,
+924,Svetlana Alexievich,Pessoa,Literature,2015,Svetlana Aleksievich,474,,,,limite_api,coleta_anterior,,,
+575,Henryk Sienkiewicz,Pessoa,Literature,1905,Paweł Sienkiewicz,471,x,,,limite_api,erro_marcado_anteriormente,,,
+798,Mohamed ElBaradei,Pessoa,Peace,2005,Mohamed M. ElBaradei,464,,,,limite_api,coleta_anterior,,,
+4,Antoine Henri Becquerel,Pessoa,Physics,1903,A H Bécquerel,389,,,,limite_api,coleta_anterior,,,
+516,Lester Bowles Pearson,Pessoa,Peace,1957,Lester B. Pearson,374,,,,limite_api,coleta_anterior,,,
+511,Ralph Bunche,Pessoa,Peace,1950,Ralph J. Bunche,356,,,,limite_api,coleta_anterior,,,
+347,Walter Rudolf Hess,Pessoa,Physiology or Medicine,1949,W. R. Hess,352,,, | artigo OpenAlex: W2123060578 W2009762793,conflito,coleta_anterior,,,
+610,Pearl Buck,Pessoa,Literature,1938,Pearl S. Buck,350,,,,limite_api,coleta_anterior,,,
+671,Kenzaburo Oe,Pessoa,Literature,1994,Kenzaburō Ōe,343,,,,limite_api,coleta_anterior,,,
+536,Mairead Corrigan,Pessoa,Peace,1976,Mairéad Corrigan,325,,,,limite_api,coleta_anterior,,,
+892,Alice Munro,Pessoa,Literature,2013,Alice Munro,322,,A5086967946,ORCID,identificado,nova_coleta_nome_compativel,Alice Munro,,2026-12-06
+641,Miguel Angel Asturias,Pessoa,Literature,1967,Miguel Ángel Asturias,296,,,,limite_api,coleta_anterior,,,
+310,Schack August Steenberg Krogh,Pessoa,Physiology or Medicine,1920,August Krogh,291,,, | artigo OpenAlex: W2110457661 W2109393326,conflito,coleta_anterior,,,
+651,Eugenio Montale,Pessoa,Literature,1975,Eugenio Móntale,288,,,,limite_api,coleta_anterior,,,
+578,Rudolf Christoph Eucken,Pessoa,Literature,1908,Rudolf Christof Eucken,287,,,,limite_api,coleta_anterior,,,
+832,Jean-Marie Gustave Le Clézio,Pessoa,Literature,2008,Le Clézio,283,,,,limite_api,coleta_anterior,,,
+517,Georges Pire,Pessoa,Peace,1958,Grégory Pire,278,,,,limite_api,coleta_anterior,,,
+563,José Ramos-Horta,Pessoa,Peace,1996,José Ramos‐Horta,266,,,,limite_api,coleta_anterior,,,
+734,Gao Xingjian,Pessoa,Literature,2000,Xingjian Gao,264,x,,,limite_api,erro_marcado_anteriormente,,,
+533,Eisaku Satō,Pessoa,Peace,1974,Eisaku Sato,256,,,,limite_api,coleta_anterior,,,
+933,Bernard L. Feringa,Pessoa,Chemistry,2016,Bernard Feringa,236,,A5087713906,estudo de premios; ORCID | artigo OpenAlex: W1559264985,identificado,coleta_anterior,,,
+545,Lech Wałęsa,Pessoa,Peace,1983,Lech Walesa Oliveira Soares,172,x,,,limite_api,erro_marcado_anteriormente,,,
+131,K. Alexander Müller,Pessoa,Physics,1987,K. A. Müller,167,,A5025810793, | artigo OpenAlex: W1970031621,identificado,coleta_anterior,,,
+369,Sir Frank Macfarlane Burnet,Pessoa,Physiology or Medicine,1960,Sir Macfarlane Burnet,155,,A5110414058, | artigo OpenAlex: W2296955596,identificado,coleta_anterior,,,
+579,Selma Ottilia Lovisa Lagerlöf,Pessoa,Literature,1909,Selma Lagerlöf,148,,,,limite_api,coleta_anterior,,,
+295,Niels Ryberg Finsen,Pessoa,Physiology or Medicine,1903,Niels R. Finsen,140,,,,limite_api,coleta_anterior,,,
+488,Sir Austen Chamberlain,Pessoa,Peace,1925,Austen Chamberlain,128,,,,limite_api,coleta_anterior,,,
+549,Oscar Arias Sánchez,Pessoa,Peace,1987,Óscar Arias Sánchez,128,,,,limite_api,coleta_anterior,,,
+25,Charles Edouard Guillaume,Pessoa,Physics,1920,Charles Edouard Guillaume,87,,A5111371325, | artigo OpenAlex: W2056303910,identificado,nova_coleta_nome_compativel,Charles Edouard Guillaume,,2026-12-06
+484,Léon Victor Auguste Bourgeois,Pessoa,Peace,1920,Léon Bourgeois,59,,,,limite_api,coleta_anterior,,,
+300,Charles Louis Alphonse Laveran,Pessoa,Physiology or Medicine,1907,C. L. Alphonse Laveran,51,,A5098096434,,candidato_nome,coleta_anterior,,,
+494,Frank Billings Kellogg,Pessoa,Peace,1929,Frank B. Kellogg,50,,,,limite_api,coleta_anterior,,,
+556,Frederik Willem de Klerk,Pessoa,Peace,1993,F. W. de Klerk,49,,,,limite_api,coleta_anterior,,,
+631,Saint-John Perse,Pessoa,Literature,1960,Saint‐John Perse,47,,,,limite_api,coleta_anterior,,,
+313,Frederick Grant Banting,Pessoa,Physiology or Medicine,1923,Frederick G. Banting,41,,A5108798799, | artigo OpenAlex: W2112366494,identificado,coleta_anterior,,,
+486,Christian Lous Lange,Pessoa,Peace,1921,Christian L. Lange,33,,,,limite_api,coleta_anterior,,,
+790,J. Robin Warren,Pessoa,Physiology or Medicine,2005,Robin Warren,25,,A5111953067, | artigo OpenAlex: W2143107875,identificado,coleta_anterior,,,
+639,Shmuel Yosef Agnon,Pessoa,Literature,1966,Shmúel Yosef Agnón,21,,,,limite_api,coleta_anterior,,,
+614,Johannes Vilhelm Jensen,Pessoa,Literature,1944,Johannes V. Jensen,15,,,,limite_api,coleta_anterior,,,
+622,Pär Fabian Lagerkvist,Pessoa,Literature,1951,Pär Lagerkvist,12,,,,limite_api,coleta_anterior,,,
+89,Luis Walter Alvarez,Pessoa,Physics,1968,Luis Álvarez-Sala Walter,12,x,, | artigo OpenAlex: W2034289567 W2327634809,conflito,erro_marcado_anteriormente,,,
+518,Philip J. Noel-Baker,Pessoa,Peace,1959,Philip Baker,10,,,,limite_api,coleta_anterior,,,
+502,"Edgar Algernon Robert Gascoyne-Cecil, 1st Viscount Cecil of Chelwood",Pessoa,Peace,1937,Edgar Algernon Robert Cecil,7,,,,limite_api,coleta_anterior,,,
+693,Sir Arthur Lewis,Pessoa,Economic Sciences,1979,Sir William Arthur Lewis,6,,,,limite_api,coleta_anterior,,,
+462,Jean Henry Dunant,Pessoa,Peace,1901,Jean-Henry Dunant,3,,,,limite_api,coleta_anterior,,,
+464,Élie Ducommun,Pessoa,Peace,1902,Elie Ducommun,1,,,,limite_api,coleta_anterior,,,
+346,Paul Hermann Müller,Pessoa,Physiology or Medicine,1948,"Müller, Carl Hermann; Schmidhuber, Heinrich; Stelzner, Alfred Wilhelm; Cotta, Bernhard von; Kreßner, Paul Martin; Neubert, Friedrich Eduard; Weiss, Christian Ernst; Kluge, Carl Emil; Jenzsch, Gustav; Richter, Robert Julius; Sachsen. Oberbergamt",1,x,A5014564395, | artigo OpenAlex: W2001849939,identificado,erro_marcado_anteriormente,,,
+621,Earl (Bertrand Arthur William) Russell,Pessoa,Literature,1950,Earl Bertrand Arthur William Russell,1,,,,limite_api,coleta_anterior,,,
+580,Paul Johann Ludwig Heyse,Pessoa,Literature,1910,Paul Johann Ludwig von Heyse Pau Heyse,0,,,,limite_api,coleta_anterior,,,
+478,Tobias Michael Carel Asser,Pessoa,Peace,1911,Tobias Michael Carel. Asser,0,,,,limite_api,coleta_anterior,,,
+569,Sully Prudhomme,Pessoa,Literature,1901,,,,,,limite_api,perfil_pendente,,,
+463,Frédéric Passy,Pessoa,Peace,1901,,,,,,limite_api,perfil_pendente,,,
+293,Emil Adolf von Behring,Pessoa,Physiology or Medicine,1901,,,,,,limite_api,perfil_pendente,,,
+161,Hermann Emil Fischer,Pessoa,Chemistry,1902,,,,,,limite_api,perfil_pendente,,,
+571,Christian Matthias Theodor Mommsen,Pessoa,Literature,1902,,,,,,limite_api,perfil_pendente,,,
+465,Charles Albert Gobat,Pessoa,Peace,1902,,,,,,sem_resultado,perfil_pendente,,,
+572,Bjørnstjerne Martinus Bjørnson,Pessoa,Literature,1903,,,,,,limite_api,perfil_pendente,,,
+466,William Randal Cremer,Pessoa,Peace,1903,,,,,,limite_api,perfil_pendente,,,
+6,"Marie Curie, née Skłodowska",Pessoa,Physics,1903,,,,,,limite_api,perfil_pendente,,,
+5,Pierre Curie,Pessoa,Physics,1903,,,,,,limite_api,perfil_pendente,,,
+573,Frédéric Mistral,Pessoa,Literature,1904,,,,,,limite_api,perfil_pendente,,,
+574,José Echegaray y Eizaguirre,Pessoa,Literature,1904,,,,,,limite_api,perfil_pendente,,,
+467,Institute of International Law,Organização,Peace,1904,,,,,,organizacao,organizacao,,,
+8,Lord Rayleigh (John William Strutt),Pessoa,Physics,1904,,,,,,limite_api,perfil_pendente,,,
+296,Ivan Petrovich Pavlov,Pessoa,Physiology or Medicine,1904,,,,,,limite_api,perfil_pendente,,,
+164,Johann Friedrich Wilhelm Adolf von Baeyer,Pessoa,Chemistry,1905,,,,,,sem_resultado,perfil_pendente,,,
+468,"Baroness Bertha Sophie Felicita von Suttner, née Countess Kinsky von Chinic und Tettau",Pessoa,Peace,1905,,,,,,limite_api,perfil_pendente,,,
+9,Philipp Eduard Anton von Lenard,Pessoa,Physics,1905,,,,A5089200801, | artigo OpenAlex: W2150938918,identificado,revisar_nome_ou_contagem,Philipp Lenard,2059,2026-12-06
+165,Henri Moissan,Pessoa,Chemistry,1906,,,,,,limite_api,perfil_pendente,,,
+576,Giosuè Carducci,Pessoa,Literature,1906,,,,,,limite_api,perfil_pendente,,,
+470,Theodore Roosevelt Jr.,Pessoa,Peace,1906,,,,,,limite_api,perfil_pendente,,,
+10,Joseph John Thomson,Pessoa,Physics,1906,,,,,,limite_api,perfil_pendente,,,
+298,Camillo Golgi,Pessoa,Physiology or Medicine,1906,,,,,,limite_api,perfil_pendente,,,
+299,Santiago Ramón y Cajal,Pessoa,Physiology or Medicine,1906,,,,,,limite_api,perfil_pendente,,,
+166,Eduard Buchner,Pessoa,Chemistry,1907,,,,,,limite_api,perfil_pendente,,,
+577,Rudyard Kipling,Pessoa,Literature,1907,,,,,,limite_api,perfil_pendente,,,
+471,Ernesto Teodoro Moneta,Pessoa,Peace,1907,,,,,,limite_api,perfil_pendente,,,
+472,Louis Renault,Pessoa,Peace,1907,,,,,,limite_api,perfil_pendente,,,
+11,Albert Abraham Michelson,Pessoa,Physics,1907,,,,,,revisar,perfil_pendente,,,
+474,Fredrik Bajer,Pessoa,Peace,1908,,,,,,limite_api,perfil_pendente,,,
+473,Klas Pontus Arnoldson,Pessoa,Peace,1908,,,,,,limite_api,perfil_pendente,,,
+301,Ilya Ilyich Mechnikov,Pessoa,Physiology or Medicine,1908,,,,,,limite_api,perfil_pendente,,,
+168,Wilhelm Ostwald,Pessoa,Chemistry,1909,,,,,,limite_api,perfil_pendente,,,
+475,Auguste Marie François Beernaert,Pessoa,Peace,1909,,,,,,limite_api,perfil_pendente,,,
+476,"Paul Henri Benjamin Balluet d'Estournelles de Constant, Baron de Constant de Rebecque",Pessoa,Peace,1909,,,,,,limite_api,perfil_pendente,,,
+14,Karl Ferdinand Braun,Pessoa,Physics,1909,,,,,,limite_api,perfil_pendente,,,
+303,Emil Theodor Kocher,Pessoa,Physiology or Medicine,1909,,,,,,limite_api,perfil_pendente,,,
+477,Permanent International Peace Bureau,Organização,Peace,1910,,,,,,organizacao,organizacao,,,
+581,Count Maurice (Mooris) Polidore Marie Bernhard Maeterlinck,Pessoa,Literature,1911,,,,,,limite_api,perfil_pendente,,,
+479,Alfred Hermann Fried,Pessoa,Peace,1911,,,,,,revisar,perfil_pendente,,,
+305,Allvar Gullstrand,Pessoa,Physiology or Medicine,1911,,,,A5066444378,,candidato_nome,perfil_pendente,,,
+173,Paul Sabatier,Pessoa,Chemistry,1912,,,,,,limite_api,perfil_pendente,,,
+172,Victor Grignard,Pessoa,Chemistry,1912,,,,,,limite_api,perfil_pendente,,,
+582,Gerhart Johann Robert Hauptmann,Pessoa,Literature,1912,,,,,,limite_api,perfil_pendente,,,
+480,Elihu Root,Pessoa,Peace,1912,,,,,,limite_api,perfil_pendente,,,
+17,Nils Gustaf Dalén,Pessoa,Physics,1912,,,,,,limite_api,perfil_pendente,,,
+306,Alexis Carrel,Pessoa,Physiology or Medicine,1912,,,,, | artigo OpenAlex: W2067983941 W2294441179,conflito,perfil_pendente,,,
+583,Rabindranath Tagore,Pessoa,Literature,1913,,,,,,limite_api,perfil_pendente,,,
+481,Henri La Fontaine,Pessoa,Peace,1913,,,,,,limite_api,perfil_pendente,,,
+18,Heike Kamerlingh Onnes,Pessoa,Physics,1913,,,,,,limite_api,perfil_pendente,,,
+307,Charles Robert Richet,Pessoa,Physiology or Medicine,1913,,,,,,limite_api,perfil_pendente,,,
+308,Robert Bárány,Pessoa,Physiology or Medicine,1914,,,,,,limite_api,perfil_pendente,,,
+585,Carl Gustaf Verner von Heidenstam,Pessoa,Literature,1916,,,,,,limite_api,perfil_pendente,,,
+586,Karl Adolph Gjellerup,Pessoa,Literature,1917,,,,,,limite_api,perfil_pendente,,,
+482,International Committee of the Red Cross,Organização,Peace,1917,,,,,,organizacao,organizacao,,,
+23,Max Karl Ernst Ludwig Planck,Pessoa,Physics,1918,,,,A5112767797, | artigo OpenAlex: W2047210381,identificado,revisar_nome_ou_contagem,Max Planck,7116,2026-12-06
+588,Carl Friedrich Georg Spitteler,Pessoa,Literature,1919,,,,,,limite_api,perfil_pendente,,,
+483,Thomas Woodrow Wilson,Pessoa,Peace,1919,,,,,,limite_api,perfil_pendente,,,
+589,Knut Pedersen Hamsun,Pessoa,Literature,1920,,,,,,limite_api,perfil_pendente,,,
+485,Karl Hjalmar Branting,Pessoa,Peace,1921,,,,,,limite_api,perfil_pendente,,,
+592,Jacinto Benavente,Pessoa,Literature,1922,,,,,,limite_api,perfil_pendente,,,
+487,Fridtjof Nansen,Pessoa,Peace,1922,,,,,,limite_api,perfil_pendente,,,
+312,Otto Fritz Meyerhof,Pessoa,Physiology or Medicine,1922,,,,A5024378293, | artigo OpenAlex: W2073406286,identificado,revisar_nome_ou_contagem,Otto Meyerhof,4715,2026-12-06
+593,William Butler Yeats,Pessoa,Literature,1923,,,,,,limite_api,perfil_pendente,,,
+594,Władysław Stanisław Reymont,Pessoa,Literature,1924,,,,,,limite_api,perfil_pendente,,,
+29,Karl Manne Georg Siegbahn,Pessoa,Physics,1924,,,,,,limite_api,perfil_pendente,,,
+596,George Bernard Shaw,Pessoa,Literature,1925,,,,,,limite_api,perfil_pendente,,,
+489,Charles Gates Dawes,Pessoa,Peace,1925,,,,,,limite_api,perfil_pendente,,,
+31,Gustav Ludwig Hertz,Pessoa,Physics,1925,,,,,,limite_api,perfil_pendente,,,
+597,Grazia Deledda,Pessoa,Literature,1926,,,,,,limite_api,perfil_pendente,,,
+490,Aristide Briand,Pessoa,Peace,1926,,,,,,limite_api,perfil_pendente,,,
+491,Gustav Stresemann,Pessoa,Peace,1926,,,,,,limite_api,perfil_pendente,,,
+316,Johannes Andreas Grib Fibiger,Pessoa,Physiology or Medicine,1926,,,,,,limite_api,perfil_pendente,,,
+184,Heinrich Otto Wieland,Pessoa,Chemistry,1927,,,,A5085975174, | artigo OpenAlex: W2314460680,identificado,revisar_nome_ou_contagem,Heinrich Wieland,7869,2026-12-06
+600,Henri Bergson,Pessoa,Literature,1927,,,,,,limite_api,perfil_pendente,,,
+492,Ferdinand Buisson,Pessoa,Peace,1927,,,,,,limite_api,perfil_pendente,,,
+493,Ludwig Quidde,Pessoa,Peace,1927,,,,,,limite_api,perfil_pendente,,,
+317,Julius Wagner-Jauregg,Pessoa,Physiology or Medicine,1927,,,,,,limite_api,perfil_pendente,,,
+185,Adolf Otto Reinhold Windaus,Pessoa,Chemistry,1928,,,,A5006651410, | artigo OpenAlex: W2031036703,identificado,revisar_nome_ou_contagem,A. Windaus,4359,2026-12-06
+601,Sigrid Undset,Pessoa,Literature,1928,,,,,,limite_api,perfil_pendente,,,
+318,Charles Jules Henri Nicolle,Pessoa,Physiology or Medicine,1928,,,,,,limite_api,perfil_pendente,,,
+187,Hans Karl August Simon von Euler-Chelpin,Pessoa,Chemistry,1929,,,,,,limite_api,perfil_pendente,,,
+602,Thomas Mann,Pessoa,Literature,1929,,,,,,limite_api,perfil_pendente,,,
+36,Prince Louis-Victor Pierre Raymond de Broglie,Pessoa,Physics,1929,,,,A5081108187, | artigo OpenAlex: W2607848409,identificado,revisar_nome_ou_contagem,Louis de Broglie,6679,2026-12-06
+319,Christiaan Eijkman,Pessoa,Physiology or Medicine,1929,,,,,,limite_api,perfil_pendente,,,
+603,Sinclair Lewis,Pessoa,Literature,1930,,,,,,limite_api,perfil_pendente,,,
+495,Lars Olof Jonathan (Nathan) Söderblom,Pessoa,Peace,1930,,,,,,limite_api,perfil_pendente,,,
+321,Karl Landsteiner,Pessoa,Physiology or Medicine,1930,,,,,,limite_api,perfil_pendente,,,
+189,Carl Bosch,Pessoa,Chemistry,1931,,,,,,limite_api,perfil_pendente,,,
+190,Friedrich Bergius,Pessoa,Chemistry,1931,,,,,,limite_api,perfil_pendente,,,
+604,Erik Axel Karlfeldt,Pessoa,Literature,1931,,,,,,limite_api,perfil_pendente,,,
+496,Jane Addams,Pessoa,Peace,1931,,,,,,limite_api,perfil_pendente,,,
+497,Nicholas Murray Butler,Pessoa,Peace,1931,,,,,,limite_api,perfil_pendente,,,
+605,John Galsworthy,Pessoa,Literature,1932,,,,,,limite_api,perfil_pendente,,,
+606,Ivan Alekseyevich Bunin,Pessoa,Literature,1933,,,,,,limite_api,perfil_pendente,,,
+498,Sir Norman Angell (Ralph Lane),Pessoa,Peace,1933,,,,,,limite_api,perfil_pendente,,,
+607,Luigi Pirandello,Pessoa,Literature,1934,,,,,,limite_api,perfil_pendente,,,
+194,Irène Joliot-Curie,Pessoa,Chemistry,1935,,,,A5108697296, | artigo OpenAlex: W2090325778,identificado,revisar_nome_ou_contagem,Irène Curie,442,2026-12-06
+195,Petrus (Peter) Josephus Wilhelmus Debye,Pessoa,Chemistry,1936,,,,A5110078059, | artigo OpenAlex: W1972128701,identificado,revisar_nome_ou_contagem,Peter J. W. Debye,16705,2026-12-06
+608,Eugene Gladstone O'Neill,Pessoa,Literature,1936,,,,,,limite_api,perfil_pendente,,,
+501,Carlos Saavedra Lamas,Pessoa,Peace,1936,,,,,,limite_api,perfil_pendente,,,
+330,Sir Henry Hallett Dale,Pessoa,Physiology or Medicine,1936,,,,A5108799079, | artigo OpenAlex: W1991113258,identificado,revisar_nome_ou_contagem,Henry Hallett Dale,12129,2026-12-06
+196,Walter Norman Haworth,Pessoa,Chemistry,1937,,,,, | artigo OpenAlex: W2031570059 W2080334091,conflito,perfil_pendente,,,
+609,Roger Martin du Gard,Pessoa,Literature,1937,,,,,,limite_api,perfil_pendente,,,
+332,Albert von Szent-Györgyi Nagyrápolt,Pessoa,Physiology or Medicine,1937,,,,,,sem_resultado,perfil_pendente,,,
+503,Nansen International Office for Refugees,Organização,Peace,1938,,,,,,organizacao,organizacao,,,
+333,Corneille Jean François Heymans,Pessoa,Physiology or Medicine,1938,,,,A5039587600, | artigo OpenAlex: W2010138269,identificado,revisar_nome_ou_contagem,Corneille Heymans,2196,2026-12-06
+199,Adolf Friedrich Johann Butenandt,Pessoa,Chemistry,1939,,,,A5009038900, | artigo OpenAlex: W2324702483,identificado,revisar_nome_ou_contagem,Adolf Butenandt,8124,2026-12-06
+613,Frans Eemil Sillanpää,Pessoa,Literature,1939,,,,,,limite_api,perfil_pendente,,,
+335,Henrik Carl Peter Dam,Pessoa,Physiology or Medicine,1943,,,,A5030633672, | artigo OpenAlex: W1967136383,identificado,revisar_nome_ou_contagem,Henrik Dam,10190,2026-12-06
+615,Gabriela Mistral,Pessoa,Literature,1945,,,,,,limite_api,perfil_pendente,,,
+505,Cordell Hull,Pessoa,Peace,1945,,,,,,limite_api,perfil_pendente,,,
+341,Sir Howard Walter Florey,Pessoa,Physiology or Medicine,1945,,,,A5110290731, | artigo OpenAlex: W1978291525,identificado,revisar_nome_ou_contagem,Howard Walter Florey,9078,2026-12-06
+617,Hermann Hesse,Pessoa,Literature,1946,,,,,,limite_api,perfil_pendente,,,
+506,Emily Greene Balch,Pessoa,Peace,1946,,,,,,limite_api,perfil_pendente,,,
+507,John Raleigh Mott,Pessoa,Peace,1946,,,,,,limite_api,perfil_pendente,,,
+207,Sir Robert Robinson,Pessoa,Chemistry,1947,,,,A5070955738, | artigo OpenAlex: W2099423666,identificado,revisar_nome_ou_contagem,Robert Charles Robinson,17196,2026-12-06
+618,André Paul Guillaume Gide,Pessoa,Literature,1947,,,,A5088024323,,candidato_nome,perfil_pendente,,,
+509,American Friends Service Committee,Organização,Peace,1947,,,,,,organizacao,organizacao,,,
+508,Friends Service Council,Organização,Peace,1947,,,,,,organizacao,organizacao,,,
+52,Sir Edward Victor Appleton,Pessoa,Physics,1947,,,,A5029915518, | artigo OpenAlex: W2089912494,identificado,revisar_nome_ou_contagem,Edward Victor Appleton,4132,2026-12-06
+344,"Gerty Theresa Cori, née Radnitz",Pessoa,Physiology or Medicine,1947,,,,A5003134752, | artigo OpenAlex: W1792813549,identificado,revisar_nome_ou_contagem,Gerty T. Cori,9029,2026-12-06
+619,Thomas Stearns Eliot,Pessoa,Literature,1948,,,,,,limite_api,perfil_pendente,,,
+510,"John Boyd Orr, Baron Boyd-Orr of Brechin Mearn",Pessoa,Peace,1949,,,,,,limite_api,perfil_pendente,,,
+348,António Caetano de Abreu Freire Egas Moniz,Pessoa,Physiology or Medicine,1949,,,,A5026190596, | artigo OpenAlex: W2068610106,identificado,revisar_nome_ou_contagem,Egas Moniz,771,2026-12-06
+512,Léon Jouhaux,Pessoa,Peace,1951,,,,,,limite_api,perfil_pendente,,,
+57,Ernest Thomas Sinton Walton,Pessoa,Physics,1951,,,,A5080894409, | artigo OpenAlex: W2062734533,identificado,revisar_nome_ou_contagem,E. T. S. Walton,1339,2026-12-06
+56,Sir John Douglas Cockcroft,Pessoa,Physics,1951,,,,A5041782118, | artigo OpenAlex: W2062734533,identificado,revisar_nome_ou_contagem,John Douglas Cockcroft,1858,2026-12-06
+214,Archer John Porter Martin,Pessoa,Chemistry,1952,,,,A5109559371, | artigo OpenAlex: W1965103059,identificado,revisar_nome_ou_contagem,A. J. P. Martin,11034,2026-12-06
+215,Richard Laurence Millington Synge,Pessoa,Chemistry,1952,,,,A5110303273, | artigo OpenAlex: W1965103059,identificado,revisar_nome_ou_contagem,R. L. M. Synge,6306,2026-12-06
+623,François Mauriac,Pessoa,Literature,1952,,,,,,limite_api,perfil_pendente,,,
+513,Albert Schweitzer,Pessoa,Peace,1952,,,,,,revisar,perfil_pendente,,,
+624,Sir Winston Leonard Spencer Churchill,Pessoa,Literature,1953,,,,,,limite_api,perfil_pendente,,,
+514,George Catlett Marshall,Pessoa,Peace,1953,,,,,,limite_api,perfil_pendente,,,
+625,Ernest Miller Hemingway,Pessoa,Literature,1954,,,,,,limite_api,perfil_pendente,,,
+515,Office of the United Nations High Commissioner for Refugees,Organização,Peace,1954,,,,,,organizacao,organizacao,,,
+218,Vincent du Vigneaud,Pessoa,Chemistry,1955,,,,,,limite_api,perfil_pendente,,,
+626,Halldór Kiljan Laxness,Pessoa,Literature,1955,,,,,,limite_api,perfil_pendente,,,
+359,Axel Hugo Theodor Theorell,Pessoa,Physiology or Medicine,1955,,,,A5073804103, | artigo OpenAlex: W1972493785,identificado,revisar_nome_ou_contagem,Hugo Theorell,12932,2026-12-06
+220,Nikolay Nikolaevich Semenov,Pessoa,Chemistry,1956,,,,,,limite_api,perfil_pendente,,,
+360,André Frédéric Cournand,Pessoa,Physiology or Medicine,1956,,,,A5108588998, | artigo OpenAlex: W2466595599,identificado,revisar_nome_ou_contagem,A. Cournand,12185,2026-12-06
+361,Werner Forssmann,Pessoa,Physiology or Medicine,1956,,,,,,limite_api,perfil_pendente,,,
+221,Lord (Alexander R.) Todd,Pessoa,Chemistry,1957,,,,A5114014625, | artigo OpenAlex: W2107777153,identificado,revisar_nome_ou_contagem,Alexander Robertus Todd,8139,2026-12-06
+628,Albert Camus,Pessoa,Literature,1957,,,,,,revisar,perfil_pendente,,,
+68,Chen Ning Yang,Pessoa,Physics,1957,,,,A5077047830, | artigo OpenAlex: W2157338954,identificado,revisar_nome_ou_contagem,C. N. Yang,3661,2026-12-06
+69,Tsung-Dao (T.D.) Lee,Pessoa,Physics,1957,,,,A5065102787, | artigo OpenAlex: W2157338954,identificado,revisar_nome_ou_contagem,T.D. Lee,10558,2026-12-06
+629,Boris Leonidovich Pasternak,Pessoa,Literature,1958,,,,,,limite_api,perfil_pendente,,,
+71,Igor Yevgenyevich Tamm,Pessoa,Physics,1958,,,,A5033389221, | artigo OpenAlex: W2599073804,identificado,revisar_nome_ou_contagem,Ig. Tamm,3295,2026-12-06
+721,Il´ja Mikhailovich Frank,Pessoa,Physics,1958,,,,A5049807778, | artigo OpenAlex: W1773401776,identificado,revisar_nome_ou_contagem,I.M. Frank,1736,2026-12-06
+70,Pavel Alekseyevich Cherenkov,Pessoa,Physics,1958,,,,A5060050699, | artigo OpenAlex: W27808873,identificado,revisar_nome_ou_contagem,P.A. Cherenkov,1082,2026-12-06
+630,Salvatore Quasimodo,Pessoa,Literature,1959,,,,,,limite_api,perfil_pendente,,,
+519,Albert John Lutuli,Pessoa,Peace,1960,,,,,,sem_resultado,perfil_pendente,,,
+225,Melvin Calvin,Pessoa,Chemistry,1961,,,,A5108445623, | artigo OpenAlex: W1990139631,identificado,revisar_nome_ou_contagem,M. Calvin,12095,2026-12-06
+633,Ivo Andrić,Pessoa,Literature,1961,,,,,,limite_api,perfil_pendente,,,
+520,Dag Hjalmar Agne Carl Hammarskjöld,Pessoa,Peace,1961,,,,,,limite_api,perfil_pendente,,,
+371,Georg von Békésy,Pessoa,Physiology or Medicine,1961,,,,,,limite_api,perfil_pendente,,,
+634,John Steinbeck,Pessoa,Literature,1962,,,,,,limite_api,perfil_pendente,,,
+373,James Dewey Watson,Pessoa,Physiology or Medicine,1962,,,,, | artigo OpenAlex: W2077423161 W2126466006,conflito,perfil_pendente,,,
+635,Giorgos Seferis,Pessoa,Literature,1963,,,,,,limite_api,perfil_pendente,,,
+523,League of Red Cross Societies,Organização,Peace,1963,,,,,,organizacao,organizacao,,,
+78,Eugene Paul Wigner,Pessoa,Physics,1963,,,,, | artigo OpenAlex: W2031147858 W2049635189,conflito,perfil_pendente,,,
+83,Aleksandr Mikhailovich Prokhorov,Pessoa,Physics,1964,,,,A5024180588, | artigo OpenAlex: W1990323799,identificado,revisar_nome_ou_contagem,A M Prokhorov,5290,2026-12-06
+82,Nicolay Gennadiyevich Basov,Pessoa,Physics,1964,,,,, | artigo OpenAlex: W1963488123 W1967113751 W1970233468,conflito,perfil_pendente,,,
+638,Mikhail Aleksandrovich Sholokhov,Pessoa,Literature,1965,,,,,,limite_api,perfil_pendente,,,
+525,United Nations Children's Fund,Organização,Peace,1965,,,,,,organizacao,organizacao,,,
+640,Nelly Sachs,Pessoa,Literature,1966,,,,,,limite_api,perfil_pendente,,,
+642,Yasunari Kawabata,Pessoa,Literature,1968,,,,,,limite_api,perfil_pendente,,,
+526,René Cassin,Pessoa,Peace,1968,,,,,,limite_api,perfil_pendente,,,
+678,Jan Tinbergen,Pessoa,Economic Sciences,1969,,,,,,limite_api,perfil_pendente,,,
+677,Ragnar Frisch,Pessoa,Economic Sciences,1969,,,,,,limite_api,perfil_pendente,,,
+643,Samuel Beckett,Pessoa,Literature,1969,,,,,,limite_api,perfil_pendente,,,
+527,International Labour Organization,Organização,Peace,1969,,,,,,organizacao,organizacao,,,
+644,Aleksandr Isayevich Solzhenitsyn,Pessoa,Literature,1970,,,,,,sem_resultado,perfil_pendente,,,
+528,Norman Ernest Borlaug,Pessoa,Peace,1970,,,,,,limite_api,perfil_pendente,,,
+92,Louis Eugène Félix Néel,Pessoa,Physics,1970,,,,A5027927828, | artigo OpenAlex: W2131096145,identificado,revisar_nome_ou_contagem,Louis Néel,13233,2026-12-06
+394,Sir Bernard Katz,Pessoa,Physiology or Medicine,1970,,,,A5114225142, | artigo OpenAlex: W2117059432,identificado,revisar_nome_ou_contagem,B. Katz,41670,2026-12-06
+680,Simon Kuznets,Pessoa,Economic Sciences,1971,,,,,,limite_api,perfil_pendente,,,
+645,Pablo Neruda,Pessoa,Literature,1971,,,,,,limite_api,perfil_pendente,,,
+529,Willy Brandt,Pessoa,Peace,1971,,,,,,limite_api,perfil_pendente,,,
+647,Heinrich Böll,Pessoa,Literature,1972,,,,,,limite_api,perfil_pendente,,,
+244,Ernst Otto Fischer,Pessoa,Chemistry,1973,,,,A5056929612, | artigo OpenAlex: W1972315278,identificado,revisar_nome_ou_contagem,Emil Fischer,18227,2026-12-06
+245,Geoffrey Wilkinson,Pessoa,Chemistry,1973,,,,,,limite_api,perfil_pendente,,,
+683,Wassily Wassilyevich Leontief,Pessoa,Economic Sciences,1973,,,,,,limite_api,perfil_pendente,,,
+530,Henry Alfred Kissinger,Pessoa,Peace,1973,,,,,,limite_api,perfil_pendente,,,
+400,Karl von Frisch,Pessoa,Physiology or Medicine,1973,,,,,,limite_api,perfil_pendente,,,
+402,Nikolaas Tinbergen,Pessoa,Physiology or Medicine,1973,,,,,,limite_api,perfil_pendente,,,
+685,Friedrich August von Hayek,Pessoa,Economic Sciences,1974,,,,,,limite_api,perfil_pendente,,,
+684,Gunnar Myrdal,Pessoa,Economic Sciences,1974,,,,,,limite_api,perfil_pendente,,,
+649,Eyvind Johnson,Pessoa,Literature,1974,,,,,,limite_api,perfil_pendente,,,
+650,Harry Martinson,Pessoa,Literature,1974,,,,,,limite_api,perfil_pendente,,,
+100,Sir Martin Ryle,Pessoa,Physics,1974,,,,A5111688454, | artigo OpenAlex: W2736366768,identificado,revisar_nome_ou_contagem,M. Ryle,3887,2026-12-06
+534,Andrei Dmitrievich Sakharov,Pessoa,Peace,1975,,,,,,limite_api,perfil_pendente,,,
+688,Milton Friedman,Pessoa,Economic Sciences,1976,,,,,,limite_api,perfil_pendente,,,
+652,Saul Bellow,Pessoa,Literature,1976,,,,,,limite_api,perfil_pendente,,,
+250,Ilya Romanovich Prigogine,Pessoa,Chemistry,1977,,,,A5034255098, | artigo OpenAlex: W2047085243,identificado,revisar_nome_ou_contagem,Ilya Prigogine,30362,2026-12-06
+537,Amnesty International,Organização,Peace,1977,,,,,,organizacao,organizacao,,,
+108,Sir Nevill Francis Mott,Pessoa,Physics,1977,,,,A5109562332, | artigo OpenAlex: W2312751557,identificado,revisar_nome_ou_contagem,N. F. Mott,68365,2026-12-06
+411,Roger Guillemin,Pessoa,Physiology or Medicine,1977,,,,,,limite_api,perfil_pendente,,,
+654,Isaac Bashevis Singer,Pessoa,Literature,1978,,,,,,limite_api,perfil_pendente,,,
+538,Mohamed Anwar al-Sadat,Pessoa,Peace,1978,,,,,,limite_api,perfil_pendente,,,
+539,Menachem Begin,Pessoa,Peace,1978,,,,,,limite_api,perfil_pendente,,,
+110,Pyotr Leonidovich Kapitsa,Pessoa,Physics,1978,,,,,,limite_api,perfil_pendente,,,
+692,Theodore W. Schultz,Pessoa,Economic Sciences,1979,,,,,,limite_api,perfil_pendente,,,
+655,Odysseus Elytis,Pessoa,Literature,1979,,,,,,limite_api,perfil_pendente,,,
+255,Walter Gilbert,Pessoa,Chemistry,1980,,,,, | artigo OpenAlex: W2083622405 W2095672270,conflito,perfil_pendente,,,
+694,Lawrence R. Klein,Pessoa,Economic Sciences,1980,,,,,,limite_api,perfil_pendente,,,
+657,Czesław Miłosz,Pessoa,Literature,1980,,,,,,limite_api,perfil_pendente,,,
+541,Adolfo Pérez Esquivel,Pessoa,Peace,1980,,,,,,revisar,perfil_pendente,,,
+419,Baruj Benacerraf,Pessoa,Physiology or Medicine,1980,,,,,,limite_api,perfil_pendente,,,
+421,George D. Snell,Pessoa,Physiology or Medicine,1980,,,,,,limite_api,perfil_pendente,,,
+658,Elias Canetti,Pessoa,Literature,1981,,,,,,limite_api,perfil_pendente,,,
+659,Gabriel García Márquez,Pessoa,Literature,1982,,,,,,limite_api,perfil_pendente,,,
+544,Alfonso García Robles,Pessoa,Peace,1982,,,,,,revisar,perfil_pendente,,,
+426,Bengt I. Samuelsson,Pessoa,Physiology or Medicine,1982,,,,,,limite_api,perfil_pendente,,,
+425,Sune K. Bergström,Pessoa,Physiology or Medicine,1982,,,,A5112071856, | artigo OpenAlex: W2043258254,identificado,revisar_nome_ou_contagem,S. Bergström,2055,2026-12-06
+660,William Golding,Pessoa,Literature,1983,,,,,,limite_api,perfil_pendente,,,
+261,Robert Bruce Merrifield,Pessoa,Chemistry,1984,,,,,,limite_api,perfil_pendente,,,
+661,Jaroslav Seifert,Pessoa,Literature,1984,,,,,,limite_api,perfil_pendente,,,
+124,Carlo Rubbia,Pessoa,Physics,1984,,,,A5107841807, | artigo OpenAlex: W1996888950,identificado,revisar_nome_ou_contagem,C. Rubbia,28916,2026-12-06
+430,Georges J.F. Köhler,Pessoa,Physiology or Medicine,1984,,,,A5040482719, | artigo OpenAlex: W2030522563,identificado,revisar_nome_ou_contagem,Georges Köhler,34907,2026-12-06
+699,Franco Modigliani,Pessoa,Economic Sciences,1985,,,,,,limite_api,perfil_pendente,,,
+547,International Physicians for the Prevention of Nuclear War,Organização,Peace,1985,,,,,,organizacao,organizacao,,,
+265,Yuan T. Lee,Pessoa,Chemistry,1986,,,,, | artigo OpenAlex: W2010311338 W2038263790,conflito,perfil_pendente,,,
+701,Robert M. Solow,Pessoa,Economic Sciences,1987,,,,,,limite_api,perfil_pendente,,,
+664,Joseph Brodsky,Pessoa,Literature,1987,,,,,,limite_api,perfil_pendente,,,
+702,Maurice Allais,Pessoa,Economic Sciences,1988,,,,,,limite_api,perfil_pendente,,,
+550,United Nations Peacekeeping Forces,Organização,Peace,1988,,,,,,organizacao,organizacao,,,
+703,Trygve Haavelmo,Pessoa,Economic Sciences,1989,,,,,,limite_api,perfil_pendente,,,
+551,The 14th Dalai Lama (Tenzin Gyatso),Pessoa,Peace,1989,,,,,,limite_api,perfil_pendente,,,
+704,Harry M. Markowitz,Pessoa,Economic Sciences,1990,,,,,,limite_api,perfil_pendente,,,
+705,Merton H. Miller,Pessoa,Economic Sciences,1990,,,,,,limite_api,perfil_pendente,,,
+706,William F. Sharpe,Pessoa,Economic Sciences,1990,,,,,,limite_api,perfil_pendente,,,
+667,Octavio Paz,Pessoa,Literature,1990,,,,,,limite_api,perfil_pendente,,,
+140,Richard E. Taylor,Pessoa,Physics,1990,,,,A5103448404, | artigo OpenAlex: W2026217372,identificado,revisar_nome_ou_contagem,R. E. Taylor,2084,2026-12-06
+443,E. Donnall Thomas,Pessoa,Physiology or Medicine,1990,,,,,,limite_api,perfil_pendente,,,
+707,Ronald H. Coase,Pessoa,Economic Sciences,1991,,,,,,limite_api,perfil_pendente,,,
+668,Nadine Gordimer,Pessoa,Literature,1991,,,,,,limite_api,perfil_pendente,,,
+553,Aung San Suu Kyi,Pessoa,Peace,1991,,,,,,limite_api,perfil_pendente,,,
+669,Derek Walcott,Pessoa,Literature,1992,,,,,,limite_api,perfil_pendente,,,
+554,Rigoberta Menchú Tum,Pessoa,Peace,1992,,,,,,limite_api,perfil_pendente,,,
+710,Douglass C. North,Pessoa,Economic Sciences,1993,,,,,,limite_api,perfil_pendente,,,
+709,Robert W. Fogel,Pessoa,Economic Sciences,1993,,,,,,limite_api,perfil_pendente,,,
+670,Toni Morrison,Pessoa,Literature,1993,,,,,,limite_api,perfil_pendente,,,
+555,Nelson Rolihlahla Mandela,Pessoa,Peace,1993,,,,,,limite_api,perfil_pendente,,,
+711,John C. Harsanyi,Pessoa,Economic Sciences,1994,,,,,,limite_api,perfil_pendente,,,
+713,Reinhard Selten,Pessoa,Economic Sciences,1994,,,,,,limite_api,perfil_pendente,,,
+558,Shimon Peres,Pessoa,Peace,1994,,,,,,limite_api,perfil_pendente,,,
+559,Yitzhak Rabin,Pessoa,Peace,1994,,,,,,limite_api,perfil_pendente,,,
+672,Seamus Heaney,Pessoa,Literature,1995,,,,,,limite_api,perfil_pendente,,,
+560,Joseph Rotblat,Pessoa,Peace,1995,,,,,,limite_api,perfil_pendente,,,
+561,Pugwash Conferences on Science and World Affairs,Organização,Peace,1995,,,,,,organizacao,organizacao,,,
+715,James A. Mirrlees,Pessoa,Economic Sciences,1996,,,,,,limite_api,perfil_pendente,,,
+673,Wisława Szymborska,Pessoa,Literature,1996,,,,,,limite_api,perfil_pendente,,,
+562,Carlos Filipe Ximenes Belo,Pessoa,Peace,1996,,,,,,limite_api,perfil_pendente,,,
+149,David M. Lee,Pessoa,Physics,1996,,,,A5079338690, | artigo OpenAlex: W1985120730,identificado,revisar_nome_ou_contagem,D. M. Lee,4240,2026-12-06
+151,Robert C. Richardson,Pessoa,Physics,1996,,,,,,limite_api,perfil_pendente,,,
+456,Rolf M. Zinkernagel,Pessoa,Physiology or Medicine,1996,,,,,,limite_api,perfil_pendente,,,
+718,Myron S. Scholes,Pessoa,Economic Sciences,1997,,,,,,limite_api,perfil_pendente,,,
+717,Robert C. Merton,Pessoa,Economic Sciences,1997,,,,,,limite_api,perfil_pendente,,,
+674,Dario Fo,Pessoa,Literature,1997,,,,,,limite_api,perfil_pendente,,,
+564,International Campaign to Ban Landmines,Organização,Peace,1997,,,,,,organizacao,organizacao,,,
+565,Jody Williams,Pessoa,Peace,1997,,,,,,limite_api,perfil_pendente,,,
+154,William D. Phillips,Pessoa,Physics,1997,,,,,ORCID | artigo OpenAlex: W2082337324,conflito,perfil_pendente,,,
+675,José Saramago,Pessoa,Literature,1998,,,,,,limite_api,perfil_pendente,,,
+676,Günter Grass,Pessoa,Literature,1999,,,,,,limite_api,perfil_pendente,,,
+568,Doctors Without Borders,Organização,Peace,1999,,,,,,organizacao,organizacao,,,
+731,Hideki Shirakawa,Pessoa,Chemistry,2000,,,,,,limite_api,perfil_pendente,,,
+745,A. Michael Spence,Pessoa,Economic Sciences,2001,,,,A5090478201,cruzamento anterior,identificado,revisar_nome_ou_contagem,Michael Spence,44913,2026-12-06
+747,Sir Vidiadhar Surajprasad Naipaul,Pessoa,Literature,2001,,,,,,limite_api,perfil_pendente,,,
+749,Kofi Atta Annan,Pessoa,Peace,2001,,,,,,limite_api,perfil_pendente,,,
+748,United Nations,Organização,Peace,2001,,,,,,organizacao,organizacao,,,
+737,Sir Paul M. Nurse,Pessoa,Physiology or Medicine,2001,,,,A5019124036,ORCID | artigo OpenAlex: W2000146554,identificado,revisar_nome_ou_contagem,Paul Nurse,59634,2026-12-06
+761,Imre Kertész,Pessoa,Literature,2002,,,,,,limite_api,perfil_pendente,,,
+762,James Earl Carter,Pessoa,Peace,2002,,,,,,limite_api,perfil_pendente,,,
+773,Shirin Ebadi,Pessoa,Peace,2003,,,,,,limite_api,perfil_pendente,,,
+767,Vitaly Lazarevich Ginzburg,Pessoa,Physics,2003,,,,, | artigo OpenAlex: W1990042776 W1965398505,conflito,perfil_pendente,,,
+765,Sir Peter Mansfield,Pessoa,Physiology or Medicine,2003,,,,, | artigo OpenAlex: W1968487736 W1966184321,conflito,perfil_pendente,,,
+787,Edward C. Prescott,Pessoa,Economic Sciences,2004,,,,,,limite_api,perfil_pendente,,,
+786,Finn E. Kydland,Pessoa,Economic Sciences,2004,,,,,,limite_api,perfil_pendente,,,
+782,Elfriede Jelinek,Pessoa,Literature,2004,,,,,,limite_api,perfil_pendente,,,
+800,Thomas C. Schelling,Pessoa,Economic Sciences,2005,,,,,,limite_api,perfil_pendente,,,
+801,Harold Pinter,Pessoa,Literature,2005,,,,,,limite_api,perfil_pendente,,,
+797,International Atomic Energy Agency,Organização,Peace,2005,,,,,,organizacao,organizacao,,,
+808,Orhan Pamuk,Pessoa,Literature,2006,,,,,,limite_api,perfil_pendente,,,
+810,Grameen Bank,Organização,Peace,2006,,,,,,organizacao,organizacao,,,
+821,Eric S. Maskin,Pessoa,Economic Sciences,2007,,,,,,limite_api,perfil_pendente,,,
+820,Leonid Hurwicz,Pessoa,Economic Sciences,2007,,,,,,limite_api,perfil_pendente,,,
+822,Roger B. Myerson,Pessoa,Economic Sciences,2007,,,,,,limite_api,perfil_pendente,,,
+819,Albert Arnold (Al) Gore  Jr.,Pessoa,Peace,2007,,,,,,sem_resultado,perfil_pendente,,,
+818,Intergovernmental Panel on Climate Change,Organização,Peace,2007,,,,,,organizacao,organizacao,,,
+829,Osamu Shimomura,Pessoa,Chemistry,2008,,,,,,limite_api,perfil_pendente,,,
+833,Martti Ahtisaari,Pessoa,Peace,2008,,,,,,limite_api,perfil_pendente,,,
+827,Makoto Kobayashi,Pessoa,Physics,2008,,,,A5103184163, | artigo OpenAlex: W2169090745,identificado,revisar_nome_ou_contagem,M. Kobayashi,15865,2026-12-06
+847,Oliver E. Williamson,Pessoa,Economic Sciences,2009,,,,,,limite_api,perfil_pendente,,,
+845,Barack Hussein Obama,Pessoa,Peace,2009,,,,,,limite_api,perfil_pendente,,,
+838,Charles Kuen Kao,Pessoa,Physics,2009,,,,A5110453151, | artigo OpenAlex: W2159795626,identificado,revisar_nome_ou_contagem,K. C. Kao,4370,2026-12-06
+839,Willard S. Boyle,Pessoa,Physics,2009,,,,A5037172492, | artigo OpenAlex: W2113742150,identificado,revisar_nome_ou_contagem,W. S. Boyle,2772,2026-12-06
+853,Akira Suzuki,Pessoa,Chemistry,2010,,,,A5100637449, | artigo OpenAlex: W2061343703,identificado,revisar_nome_ou_contagem,Akira K. Suzuki,18202,2026-12-06
+857,Dale T. Mortensen,Pessoa,Economic Sciences,2010,,,,,,limite_api,perfil_pendente,,,
+856,Peter A. Diamond,Pessoa,Economic Sciences,2010,,,,,,limite_api,perfil_pendente,,,
+854,Mario Vargas Llosa,Pessoa,Literature,2010,,,,,,limite_api,perfil_pendente,,,
+848,Robert G. Edwards,Pessoa,Physiology or Medicine,2010,,,,A5102829123, | artigo OpenAlex: W2069463805,identificado,revisar_nome_ou_contagem,Robert Edwards,7479,2026-12-06
+867,Dan Shechtman,Pessoa,Chemistry,2011,,,,A5111977262, | artigo OpenAlex: W1970562080,identificado,revisar_nome_ou_contagem,Daniel Shechtman,10725,2026-12-06
+873,Christopher A. Sims,Pessoa,Economic Sciences,2011,,,,,,limite_api,perfil_pendente,,,
+868,Tomas Tranströmer,Pessoa,Literature,2011,,,,,,limite_api,perfil_pendente,,,
+869,Ellen Johnson Sirleaf,Pessoa,Peace,2011,,,,,,limite_api,perfil_pendente,,,
+870,Leymah Gbowee,Pessoa,Peace,2011,,,,,,limite_api,perfil_pendente,,,
+871,Tawakkol Karman,Pessoa,Peace,2011,,,,,,limite_api,perfil_pendente,,,
+883,Lloyd S. Shapley,Pessoa,Economic Sciences,2012,,,,,,limite_api,perfil_pendente,,,
+881,European Union,Organização,Peace,2012,,,,,,organizacao,organizacao,,,
+877,David J. Wineland,Pessoa,Physics,2012,,,,,ORCID | artigo OpenAlex: W2081210383 W2040136860,conflito,perfil_pendente,,,
+891,Arieh Warshel,Pessoa,Chemistry,2013,,,,,ORCID | artigo OpenAlex: W2004303971 W1979313952,conflito,perfil_pendente,,,
+894,Eugene F. Fama,Pessoa,Economic Sciences,2013,,,,,,limite_api,perfil_pendente,,,
+893,Organisation for the Prohibition of Chemical Weapons,Organização,Peace,2013,,,,,,organizacao,organizacao,,,
+915,Jean Tirole,Pessoa,Economic Sciences,2014,,,,,,limite_api,perfil_pendente,,,
+912,Patrick Modiano,Pessoa,Literature,2014,,,,,,limite_api,perfil_pendente,,,
+913,Kailash Satyarthi,Pessoa,Peace,2014,,,,,,limite_api,perfil_pendente,,,
+914,Malala Yousafzai,Pessoa,Peace,2014,,,,,,limite_api,perfil_pendente,,,
+925,National Dialogue Quartet,Organização,Peace,2015,,,,,,organizacao,organizacao,,,
+932,Sir J. Fraser Stoddart,Pessoa,Chemistry,2016,,,,A5027688873,estudo de premios; ORCID | artigo OpenAlex: W2095637444,identificado,revisar_nome_ou_contagem,James Fraser Stoddart,159365,2026-12-06
+937,Bob Dylan,Pessoa,Literature,2016,,,,,,limite_api,perfil_pendente,,,
+947,Kazuo Ishiguro,Pessoa,Literature,2017,,,,,,limite_api,perfil_pendente,,,
+948,International Campaign to Abolish Nuclear Weapons,Organização,Peace,2017,,,,,,organizacao,organizacao,,,
+942,Barry C. Barish,Pessoa,Physics,2017,,,,,estudo de premios; ORCID,conflito,perfil_pendente,,,
+979,Olga Tokarczuk,Pessoa,Literature,2018,,,,,,limite_api,perfil_pendente,,,
+967,Nadia Murad Basee Taha,Pessoa,Peace,2018,,,,,,limite_api,perfil_pendente,,,
+983,Esther Duflo,Pessoa,Economic Sciences,2019,,,,,estudo de premios; ORCID; cruzamento anterior,conflito,perfil_pendente,,,
+980,Peter Handke,Pessoa,Literature,2019,,,,,,limite_api,perfil_pendente,,,
+981,Abiy Ahmed Ali,Pessoa,Peace,2019,,,,,,sem_resultado,perfil_pendente,,,
+971,Sir Peter J. Ratcliffe,Pessoa,Physiology or Medicine,2019,,,,A5064727417,estudo de premios; ORCID,identificado,revisar_nome_ou_contagem,Peter John Ratcliffe,87319,2026-12-06
+993,Louise Glück,Pessoa,Literature,2020,,,,,,limite_api,perfil_pendente,,,
+994,World Food Programme,Organização,Peace,2020,,,,,,organizacao,organizacao,,,
+1004,Abdulrazak Gurnah,Pessoa,Literature,2021,,,,,,revisar,perfil_pendente,,,
+1006,Dmitry Andreyevich Muratov,Pessoa,Peace,2021,,,,,,limite_api,perfil_pendente,,,
+1005,Maria Ressa,Pessoa,Peace,2021,,,,,,limite_api,perfil_pendente,,,
+1017,Annie Ernaux,Pessoa,Literature,2022,,,,,,limite_api,perfil_pendente,,,
+1018,Ales Bialiatski ,Pessoa,Peace,2022,,,,A5120670746,,candidato_nome,perfil_pendente,,,
+1020,Center for Civil Liberties,Organização,Peace,2022,,,,,,organizacao,organizacao,,,
+1019,Memorial,Organização,Peace,2022,,,,,,organizacao,organizacao,,,
+1031,Aleksey Yekimov ,Pessoa,Chemistry,2023,,,,A5021920207,estudo de premios,identificado,revisar_nome_ou_contagem,A. I. Ekimov,5555,2026-12-06
+1032,Jon Fosse,Pessoa,Literature,2023,,,,,,limite_api,perfil_pendente,,,
+1033,Narges Mohammadi,Pessoa,Peace,2023,,,,,,limite_api,perfil_pendente,,,
+1045,Simon Henry Roberts Johnson,Pessoa,Economic Sciences,2024,,,,,,limite_api,perfil_pendente,,,
+1043,Nihon Hidankyo,Organização,Peace,2024,,,,,,organizacao,organizacao,,,
+1056,László Krasznahorkai,Pessoa,Literature,2025,,,,,,limite_api,perfil_pendente,,,
+1057,Maria Corina Machado,Pessoa,Peace,2025,,,,,,limite_api,perfil_pendente,,,
+1050,John Clarke,Pessoa,Physics,2025,,,,,,limite_api,perfil_pendente,,,
+1047,Mary E. Brunkow,Pessoa,Physiology or Medicine,2025,,,,,,limite_api,perfil_pendente,,,
+1068,Navanethem Navi Pillay,Pessoa,Peace,2026,,,,,,limite_api,perfil_pendente,,,
